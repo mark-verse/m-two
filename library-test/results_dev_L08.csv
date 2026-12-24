@@ -1,0 +1,17 @@
+strategy,setting,account,risk_pct,trades,signals,too_big,win_rate,net,net_pct,a_day_pct,worst_fall,won_per_1_lost,stopped,days,days_at_1pct,t,avg_R,period,before_costs,costs,a_year,good_years
+L08,"Break of the 20-day high or low, then buy the retest",1000,0.5,42,1064,978,26.2,-53.33,-5.33,-0.002,61.07,0.619,False,2717,0,-1.36,-0.2641,dev,-41.78,11.55,-5.12,2
+L08,"Break of the 20-day high or low, then buy the retest",100000,0.5,472,986,0,33.9,-22818.07,-22.82,-0.0084,25600.77,0.835,False,2717,3,-1.84,-0.1077,dev,-13593.67,9224.4,-2191.51,2
+L09,Failed break of yesterday's high or low,1000,0.5,607,9339,565,36.7,-180.02,-18.0,-0.0066,287.82,0.823,True,2717,8,-2.98,-0.1363,dev,55.05,235.07,-17.29,0
+L09,Failed break of yesterday's high or low,100000,0.5,5509,9340,0,38.0,-84139.52,-84.14,-0.031,97504.08,0.84,False,2717,16,-7.57,-0.1102,dev,24741.46,108880.98,-8080.98,0
+L10,"New high then break of the last low: sell the old high (4-hour, BATUS)",1000,0.5,264,603,194,26.9,-180.03,-18.0,-0.0066,188.3,0.685,True,2717,0,-3.31,-0.2629,dev,-84.03,96.01,-17.29,0
+L10,"New high then break of the last low: sell the old high (4-hour, BATUS)",100000,0.5,996,1346,0,29.8,-45566.89,-45.57,-0.0168,50687.52,0.769,False,2717,1,-5.16,-0.2098,dev,-17854.23,27712.65,-4376.36,4
+L11,Bounce at the daily pivot support or resistance (Person),1000,0.5,582,4402,282,43.0,-179.78,-17.98,-0.0066,209.99,0.793,False,2717,6,-3.03,-0.1195,dev,31.33,211.11,-17.27,0
+L11,Bounce at the daily pivot support or resistance (Person),100000,0.5,3406,4402,0,45.4,-78062.06,-78.06,-0.0287,84655.25,0.774,False,2717,14,-6.62,-0.1069,dev,1082.89,79144.95,-7497.28,1
+L12,10/50 average cross with MACD and RSI agreeing (hourly),1000,0.5,548,4700,0,47.4,-179.01,-17.9,-0.0066,189.49,0.829,False,2717,1,-2.49,-0.1061,dev,35.86,214.86,-17.19,0
+L12,10/50 average cross with MACD and RSI agreeing (hourly),100000,0.5,3357,4640,0,47.6,-79253.26,-79.25,-0.0292,80570.0,0.809,False,2717,2,-5.96,-0.1009,dev,-951.12,78302.14,-7611.69,0
+L13,Pullback in the daily trend by RSI range (Hayden),1000,0.5,424,14208,3218,31.1,-180.04,-18.0,-0.0066,190.13,0.845,True,2717,4,-1.6,-0.1068,dev,-57.75,122.29,-17.29,1
+L13,Pullback in the daily trend by RSI range (Hayden),100000,0.5,1696,10931,0,32.3,-44166.88,-44.17,-0.0163,56861.64,0.897,False,2717,43,-2.0,-0.0673,dev,-3630.03,40536.86,-4241.9,3
+L14,Double bottom or double top (daily),1000,0.5,0,58,58,,0.0,0.0,0.0,0.0,,False,2717,0,,,dev,0.0,0.0,0.0,0
+L14,Double bottom or double top (daily),100000,0.5,39,56,0,66.7,3653.39,3.65,0.0013,1936.77,1.535,False,2717,0,1.32,0.1918,dev,4516.44,863.06,350.88,7
+L15,"Supply and demand zone, first return (4-hour)",1000,0.5,238,510,1,27.7,-179.97,-18.0,-0.0066,193.21,0.663,False,2717,0,-2.74,-0.2328,dev,-92.08,87.9,-17.29,0
+L15,"Supply and demand zone, first return (4-hour)",100000,0.5,469,510,0,26.2,-45182.65,-45.18,-0.0166,47382.84,0.637,False,2717,0,-4.65,-0.2752,dev,-25564.33,19618.31,-4339.46,0

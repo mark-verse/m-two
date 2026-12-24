@@ -1,0 +1,9 @@
+strategy,setting,account,risk_pct,trades,signals,too_big,win_rate,net,net_pct,a_day_pct,worst_fall,won_per_1_lost,stopped,days,days_at_1pct,t,avg_R,period,before_costs,costs,a_year,good_years
+L01,Opening-range breakout after a narrow day (Crabel),1000,0.5,149,271,0,33.6,-101.4,-10.14,-0.0389,109.65,0.638,False,261,3,-2.09,-0.185,lastyear,-40.7,60.7,-101.75,0
+L01,Opening-range breakout after a narrow day (Crabel),100000,0.5,154,271,0,33.1,-11810.21,-11.81,-0.0452,13389.96,0.656,False,261,3,-2.36,-0.2058,lastyear,-4420.58,7389.63,-11850.76,0
+L02,Opening-range breakout every day (control),1000,0.5,419,1551,0,38.9,-90.93,-9.09,-0.0348,110.75,0.878,False,261,10,-1.41,-0.0842,lastyear,74.07,165.0,-91.24,0
+L02,Opening-range breakout every day (control),100000,0.5,453,1551,0,38.9,-7181.06,-7.18,-0.0275,9535.29,0.918,False,261,14,-1.7,-0.0973,lastyear,12346.73,19527.79,-7205.72,0
+L03,"Inside-day breakout, target 2 to 1",1000,0.5,84,230,53,38.1,-39.59,-3.96,-0.0152,52.59,0.782,False,261,1,-0.92,-0.1176,lastyear,-10.05,29.54,-39.73,1
+L03,"Inside-day breakout, target 2 to 1",100000,0.5,106,231,0,37.7,-8075.28,-8.08,-0.0309,10031.43,0.717,False,261,1,-1.56,-0.1659,lastyear,-4007.5,4067.78,-8103.01,0
+L09,Failed break of yesterday's high or low,1000,0.5,283,881,35,32.5,-179.65,-17.96,-0.0688,180.53,0.575,False,261,0,-5.14,-0.2945,lastyear,-73.17,106.48,-180.27,0
+L09,Failed break of yesterday's high or low,100000,0.5,488,881,0,32.8,-30745.02,-30.75,-0.1178,32056.22,0.606,False,261,1,-5.76,-0.253,lastyear,-11640.1,19104.93,-30850.6,0

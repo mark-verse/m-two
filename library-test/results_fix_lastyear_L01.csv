@@ -1,0 +1,7 @@
+strategy,setting,account,risk_pct,trades,signals,too_big,win_rate,net,net_pct,a_day_pct,worst_fall,won_per_1_lost,stopped,days,days_at_1pct,t,avg_R,period,before_costs,costs,a_year,good_years
+L01,Opening-range breakout after a narrow day (Crabel),1000,0.5,36,271,0,41.7,-16.01,-1.6,-0.0061,18.99,0.686,False,261,0,-0.85,-0.1142,lastyear,-9.17,6.84,-16.06,0
+L01,Opening-range breakout after a narrow day (Crabel),100000,0.5,36,271,0,41.7,-1896.96,-1.9,-0.0073,2571.05,0.723,False,261,0,-0.85,-0.1142,lastyear,-968.82,928.14,-1903.48,0
+L02,Opening-range breakout every day (control),1000,0.5,145,1551,1,39.3,-38.73,-3.87,-0.0148,69.04,0.834,False,261,1,-0.75,-0.0663,lastyear,-11.59,27.14,-38.87,0
+L02,Opening-range breakout every day (control),100000,0.5,146,1551,0,39.7,-4095.09,-4.1,-0.0157,8550.15,0.874,False,261,7,-0.75,-0.0654,lastyear,-249.52,3845.57,-4109.15,0
+L03,"Inside-day breakout, target 2 to 1",1000,0.5,50,234,49,46.0,-6.68,-0.67,-0.0026,32.2,0.935,False,261,0,-0.17,-0.0275,lastyear,3.35,10.04,-6.7,0
+L03,"Inside-day breakout, target 2 to 1",100000,0.5,75,233,0,38.7,-7012.66,-7.01,-0.0269,7712.02,0.648,False,261,0,-1.63,-0.1924,lastyear,-5457.23,1555.42,-7036.74,0

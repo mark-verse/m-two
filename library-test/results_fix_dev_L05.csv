@@ -1,0 +1,7 @@
+strategy,setting,account,risk_pct,trades,signals,too_big,win_rate,net,net_pct,a_day_pct,worst_fall,won_per_1_lost,stopped,days,days_at_1pct,t,avg_R,period,before_costs,costs,a_year,good_years
+L05,Bollinger squeeze breakout (4-hour),1000,0.5,179,1192,434,29.6,-42.91,-4.29,-0.0016,108.66,0.9,False,2717,16,-0.22,-0.029,dev,-0.67,42.24,-4.12,4
+L05,Bollinger squeeze breakout (4-hour),100000,0.5,344,1002,0,32.3,-2744.42,-2.74,-0.001,13507.69,0.97,False,2717,32,-0.09,-0.0077,dev,5853.0,8597.42,-263.58,5
+L09,Failed break of yesterday's high or low,1000,0.5,912,9339,877,43.9,-97.51,-9.75,-0.0036,132.26,0.92,False,2717,1,-0.79,-0.0223,dev,52.61,150.12,-9.37,4
+L09,Failed break of yesterday's high or low,100000,0.5,1552,9339,0,45.3,-9143.64,-9.14,-0.0034,20851.13,0.962,False,2717,22,-0.59,-0.0116,dev,20110.17,29253.81,-878.18,4
+L11,Bounce at the daily pivot support or resistance (Person),1000,0.5,392,4402,151,54.3,-98.64,-9.86,-0.0036,118.3,0.784,False,2717,0,-1.9,-0.0671,dev,-39.24,59.4,-9.47,2
+L11,Bounce at the daily pivot support or resistance (Person),100000,0.5,533,4402,0,56.3,-12446.48,-12.45,-0.0046,14174.63,0.822,False,2717,1,-1.74,-0.0495,dev,-2969.39,9477.08,-1195.39,2

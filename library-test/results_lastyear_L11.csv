@@ -1,0 +1,11 @@
+strategy,setting,account,risk_pct,trades,signals,too_big,win_rate,net,net_pct,a_day_pct,worst_fall,won_per_1_lost,stopped,days,days_at_1pct,t,avg_R,period,before_costs,costs,a_year,good_years
+L11,Bounce at the daily pivot support or resistance (Person),1000,0.5,245,392,4,39.2,-179.68,-17.97,-0.0688,189.94,0.51,False,261,1,-4.52,-0.2552,lastyear,-88.43,91.25,-180.3,0
+L11,Bounce at the daily pivot support or resistance (Person),100000,0.5,289,392,0,39.8,-24443.33,-24.44,-0.0937,26019.0,0.523,False,261,1,-4.59,-0.2367,lastyear,-11863.73,12579.6,-24527.27,0
+L12,10/50 average cross with MACD and RSI agreeing (hourly),1000,0.5,274,442,0,47.4,-130.15,-13.02,-0.0499,145.48,0.766,False,261,0,-1.95,-0.1163,lastyear,-30.38,99.78,-130.6,0
+L12,10/50 average cross with MACD and RSI agreeing (hourly),100000,0.5,277,441,0,47.3,-14073.66,-14.07,-0.0539,15297.22,0.784,False,261,0,-2.01,-0.1191,lastyear,-2223.19,11850.47,-14121.99,0
+L13,Pullback in the daily trend by RSI range (Hayden),1000,0.5,119,1106,46,31.9,-59.95,-6.0,-0.023,83.65,0.809,False,261,0,-0.77,-0.0968,lastyear,-23.47,36.48,-60.16,0
+L13,Pullback in the daily trend by RSI range (Hayden),100000,0.5,129,1087,0,30.2,-8695.68,-8.7,-0.0333,12369.65,0.8,False,261,1,-1.16,-0.1388,lastyear,-4130.44,4565.24,-8725.54,0
+L14,Double bottom or double top (daily),1000,0.5,0,7,7,,0.0,0.0,0.0,0.0,,False,261,0,,,lastyear,0.0,0.0,0.0,0
+L14,Double bottom or double top (daily),100000,0.5,5,7,0,60.0,177.86,0.18,0.0007,600.96,1.147,False,261,0,0.14,0.0796,lastyear,329.27,151.42,178.47,1
+L15,"Supply and demand zone, first return (4-hour)",1000,0.5,36,44,0,22.2,-56.21,-5.62,-0.0215,62.38,0.442,False,261,0,-2.2,-0.4798,lastyear,-32.41,23.79,-56.4,0
+L15,"Supply and demand zone, first return (4-hour)",100000,0.5,36,44,0,22.2,-6818.44,-6.82,-0.0261,7369.53,0.454,False,261,0,-2.2,-0.4798,lastyear,-3927.89,2890.54,-6841.85,0

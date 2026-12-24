@@ -1,0 +1,2 @@
+id,pair,entry_time,exit_time,direction,lots,entry,stop,last_stop,target,exit,reason,entry_order,exit_at,usd_per_quote,spread_cost,commission_cost,slippage_cost,interest_cost,profit,risked
+0,GBPUSD,2026-05-10T21:00:00,2026-05-12 07:00:00,buy,0.02,1.35618,1.3541085,1.3541085,,1.3540585,stop,market,inside,1,1,0.14,0.14,0.051039375,-4.434039375,4.283

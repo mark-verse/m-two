@@ -1,0 +1,13 @@
+strategy,setting,account,risk_pct,trades,signals,too_big,win_rate,net,net_pct,a_day_pct,worst_fall,won_per_1_lost,stopped,days,days_at_1pct,t,avg_R,period,before_costs,costs,a_year,good_years
+L04,Bollinger squeeze breakout (daily),1000,0.5,1,19,18,0.0,-4.43,-0.44,-0.0017,21.81,0.0,False,261,0,,-1.0353,lastyear,-3.1,1.33,-4.45,0
+L04,Bollinger squeeze breakout (daily),100000,0.5,6,12,0,50.0,2134.52,2.13,0.0082,2085.92,2.563,False,261,1,0.73,0.7201,lastyear,2276.5,141.99,2141.85,1
+L05,Bollinger squeeze breakout (4-hour),1000,0.5,39,73,4,23.1,-30.09,-3.01,-0.0115,50.03,0.711,False,261,2,-0.65,-0.1508,lastyear,-18.05,12.03,-30.19,0
+L05,Bollinger squeeze breakout (4-hour),100000,0.5,40,70,0,22.5,-3899.5,-3.9,-0.0149,6264.16,0.694,False,261,5,-0.76,-0.1743,lastyear,-2486.15,1413.35,-3912.89,0
+L06,Pin bar at a 20-day low or high (daily),1000,0.5,13,28,14,23.1,-16.18,-1.62,-0.0062,22.4,0.546,False,261,0,-0.81,-0.2858,lastyear,-7.46,8.72,-16.24,0
+L06,Pin bar at a 20-day low or high (daily),100000,0.5,18,28,0,27.8,-1514.79,-1.51,-0.0058,2965.01,0.737,False,261,0,-0.57,-0.1663,lastyear,-262.77,1252.02,-1519.99,0
+L07,Pin bar at a 60-bar low or high (4-hour),1000,0.5,56,87,2,37.5,-0.66,-0.07,-0.0003,53.44,0.995,False,261,0,0.04,0.007,lastyear,24.66,25.32,-0.66,1
+L07,Pin bar at a 60-bar low or high (4-hour),100000,0.5,56,86,0,37.5,437.73,0.44,0.0017,5900.89,1.025,False,261,1,0.13,0.0236,lastyear,3588.13,3150.41,439.23,1
+L08,"Break of the 20-day high or low, then buy the retest",1000,0.5,23,100,33,43.5,-3.78,-0.38,-0.0014,19.38,0.931,False,261,0,-0.06,-0.0143,lastyear,0.73,4.51,-3.79,1
+L08,"Break of the 20-day high or low, then buy the retest",100000,0.5,38,102,0,36.8,-117.71,-0.12,-0.0005,2919.65,0.989,False,261,0,-0.0,-0.0006,lastyear,645.48,763.19,-118.11,1
+L10,"New high then break of the last low: sell the old high (4-hour, BATUS)",1000,0.5,87,143,20,28.7,-48.73,-4.87,-0.0187,85.98,0.747,False,261,1,-1.71,-0.2373,lastyear,-15.48,33.25,-48.9,0
+L10,"New high then break of the last low: sell the old high (4-hour, BATUS)",100000,0.5,90,138,0,30.0,-6538.42,-6.54,-0.0251,11010.65,0.725,False,261,1,-1.59,-0.213,lastyear,-3141.48,3396.94,-6560.88,0
