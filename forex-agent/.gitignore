@@ -1,0 +1,10 @@
+# recorded prices and central bank files are downloaded again by fxlab/dukascopy.py and fxlab/rates.py; only the logs and checks are kept
+data/*
+!data/LOCK_LOG.jsonl
+!data/data_log*.csv
+!data/gaps_*.txt
+!data/*check*.json
+!data/policy_rates.json
+reports/ecb_check.csv
+__pycache__/
+*.pyc

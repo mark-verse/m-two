@@ -1,0 +1,5 @@
+{"utc": "2026-12-23T11:21:50+00:00", "event": "frozen", "legs": [{"strategy": "B", "setting": {"k": 1.5, "stop": 0.75, "last": 14}}], "pairs": ["AUDUSD", "EURUSD", "GBPUSD", "NZDUSD", "USDCAD", "USDJPY"], "target_mode": 0, "round": 1, "label": "exam", "code": "7ebe2fe8ccb0550d7c88f4e0363c7e6cea09ebca6dd4740a579e35e507e040a2"}
+{"utc": "2026-12-23T11:22:02+00:00", "event": "opened", "number": 1}
+{"utc": "2026-12-23T12:38:20+00:00", "event": "run started"}
+{"utc": "2026-12-23T12:38:25+00:00", "event": "provisional result, tick re-check pending", "trades": 204}
+{"utc": "2026-12-23T13:04:21+00:00", "event": "result", "sha256": "e62558c97dc89aa78df15317edde1344cb7960b9614c132629a47deb579b692c"}

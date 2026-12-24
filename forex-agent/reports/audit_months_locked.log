@@ -1,0 +1,33 @@
+OWN MONTH CHECK OF THE LOCKED MONTHS (June 2022 to December 2026). 'all' = every one-minute file on disk.
+
+  pair  month       date side  hours_compared  wrong_hours  all_hours_compared  all_wrong_hours faulty
+AUDUSD 202412 2024-12-12  ASK              24            1                1026                2    yes
+EURUSD 202412 2024-12-12  ASK              24            1                1028                2    yes
+GBPUSD 202412 2024-12-12  ASK              24            1                1028                2    yes
+NZDUSD 202412 2024-12-12  ASK              24            2                1028                4    yes
+USDCAD 202412 2024-12-12  ASK              24            2                1028                4    yes
+USDJPY 202412 2024-12-12  ASK              24            1                1028                2    yes
+
+faulty pair-months: 6; not settled yet: 0 of 330
+AUDUSD: 54 clean or built from minutes, 1 faulty, 0 not here yet; tick proof of rebuilt months: 1 pass, 0 fail, 0 not here yet; finished, hours missing 0.000%
+EURUSD: 54 clean or built from minutes, 1 faulty, 0 not here yet; tick proof of rebuilt months: 1 pass, 0 fail, 0 not here yet; finished, hours missing 0.000%
+GBPUSD: 54 clean or built from minutes, 1 faulty, 0 not here yet; tick proof of rebuilt months: 1 pass, 0 fail, 0 not here yet; finished, hours missing 0.004%
+NZDUSD: 54 clean or built from minutes, 1 faulty, 0 not here yet; tick proof of rebuilt months: 1 pass, 0 fail, 0 not here yet; finished, hours missing 0.011%
+USDCAD: 54 clean or built from minutes, 1 faulty, 0 not here yet; tick proof of rebuilt months: 1 pass, 0 fail, 0 not here yet; finished, hours missing 0.007%
+USDJPY: 54 clean or built from minutes, 1 faulty, 0 not here yet; tick proof of rebuilt months: 1 pass, 0 fail, 0 not here yet; finished, hours missing 0.000%
+own list saved: /home/user/m-two/forex-agent/audit/months_locked.csv
+
+AUDUSD: list EQUAL, 54 months, 0 differ; hour counts differ in 0 months
+AUDUSD: hours EQUAL {'mine': 93311, 'theirs': 93311, 'outside_dates': 0, 'twice': 0, 'only_mine': 0, 'only_theirs': 0, 'only_theirs_server_weekend': 0, 'hours_that_differ': 0}
+EURUSD: list EQUAL, 54 months, 0 differ; hour counts differ in 0 months
+EURUSD: hours EQUAL {'mine': 93320, 'theirs': 93320, 'outside_dates': 0, 'twice': 0, 'only_mine': 0, 'only_theirs': 0, 'only_theirs_server_weekend': 0, 'hours_that_differ': 0}
+GBPUSD: list EQUAL, 54 months, 0 differ; hour counts differ in 0 months
+GBPUSD: hours EQUAL {'mine': 93309, 'theirs': 93309, 'outside_dates': 0, 'twice': 0, 'only_mine': 0, 'only_theirs': 0, 'only_theirs_server_weekend': 0, 'hours_that_differ': 0}
+NZDUSD: list EQUAL, 54 months, 0 differ; hour counts differ in 0 months
+NZDUSD: hours EQUAL {'mine': 93290, 'theirs': 93290, 'outside_dates': 0, 'twice': 0, 'only_mine': 0, 'only_theirs': 0, 'only_theirs_server_weekend': 0, 'hours_that_differ': 0}
+USDCAD: list EQUAL, 54 months, 0 differ; hour counts differ in 0 months
+USDCAD: hours EQUAL {'mine': 93308, 'theirs': 93308, 'outside_dates': 0, 'twice': 0, 'only_mine': 0, 'only_theirs': 0, 'only_theirs_server_weekend': 0, 'hours_that_differ': 0}
+USDJPY: list EQUAL, 54 months, 0 differ; hour counts differ in 0 months
+USDJPY: hours EQUAL {'mine': 93313, 'theirs': 93318, 'outside_dates': 0, 'twice': 0, 'only_mine': 0, 'only_theirs': 0, 'only_theirs_server_weekend': 5, 'hours_that_differ': 0}
+
+ALL COMPARISONS EQUAL

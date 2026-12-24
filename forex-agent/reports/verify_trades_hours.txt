@@ -1,0 +1,58 @@
+T {'N': 20, 'stop': 1.5, 'exit': 'trail'} trades checked: 1353 problems: 0
+T {'N': 20, 'stop': 1.5, 'exit': 'time'} trades checked: 1896 problems: 0
+T {'N': 20, 'stop': 2.0, 'exit': 'trail'} trades checked: 1235 problems: 0
+T {'N': 20, 'stop': 2.0, 'exit': 'time'} trades checked: 1783 problems: 0
+T {'N': 55, 'stop': 1.5, 'exit': 'trail'} trades checked: 850 problems: 0
+T {'N': 55, 'stop': 1.5, 'exit': 'time'} trades checked: 1347 problems: 0
+T {'N': 55, 'stop': 2.0, 'exit': 'trail'} trades checked: 776 problems: 0
+T {'N': 55, 'stop': 2.0, 'exit': 'time'} trades checked: 1298 problems: 0
+T {'N': 120, 'stop': 1.5, 'exit': 'trail'} trades checked: 511 problems: 0
+T {'N': 120, 'stop': 1.5, 'exit': 'time'} trades checked: 1033 problems: 0
+T {'N': 120, 'stop': 2.0, 'exit': 'trail'} trades checked: 443 problems: 0
+T {'N': 120, 'stop': 2.0, 'exit': 'time'} trades checked: 990 problems: 0
+T {'N': 240, 'stop': 1.5, 'exit': 'trail'} trades checked: 262 problems: 0
+T {'N': 240, 'stop': 1.5, 'exit': 'time'} trades checked: 744 problems: 0
+T {'N': 240, 'stop': 2.0, 'exit': 'trail'} trades checked: 242 problems: 0
+T {'N': 240, 'stop': 2.0, 'exit': 'time'} trades checked: 716 problems: 0
+R {'tf': 1440, 'k': 2.0, 'adx_on': False, 'stop': 1.0} trades checked: 432 problems: 0
+R {'tf': 1440, 'k': 2.0, 'adx_on': False, 'stop': 1.5} trades checked: 387 problems: 0
+R {'tf': 1440, 'k': 2.0, 'adx_on': True, 'stop': 1.0} trades checked: 353 problems: 0
+R {'tf': 1440, 'k': 2.0, 'adx_on': True, 'stop': 1.5} trades checked: 317 problems: 0
+R {'tf': 1440, 'k': 2.5, 'adx_on': False, 'stop': 1.0} trades checked: 204 problems: 0
+R {'tf': 1440, 'k': 2.5, 'adx_on': False, 'stop': 1.5} trades checked: 194 problems: 0
+R {'tf': 1440, 'k': 2.5, 'adx_on': True, 'stop': 1.0} trades checked: 157 problems: 0
+R {'tf': 1440, 'k': 2.5, 'adx_on': True, 'stop': 1.5} trades checked: 149 problems: 0
+R {'tf': 240, 'k': 2.0, 'adx_on': False, 'stop': 1.0} trades checked: 2513 problems: 0
+R {'tf': 240, 'k': 2.0, 'adx_on': False, 'stop': 1.5} trades checked: 2202 problems: 0
+R {'tf': 240, 'k': 2.0, 'adx_on': True, 'stop': 1.0} trades checked: 1940 problems: 0
+R {'tf': 240, 'k': 2.0, 'adx_on': True, 'stop': 1.5} trades checked: 1717 problems: 0
+R {'tf': 240, 'k': 2.5, 'adx_on': False, 'stop': 1.0} trades checked: 1488 problems: 0
+R {'tf': 240, 'k': 2.5, 'adx_on': False, 'stop': 1.5} trades checked: 1345 problems: 0
+R {'tf': 240, 'k': 2.5, 'adx_on': True, 'stop': 1.0} trades checked: 1094 problems: 0
+R {'tf': 240, 'k': 2.5, 'adx_on': True, 'stop': 1.5} trades checked: 997 problems: 0
+F {'k': 1.5, 'stop': 0.35, 'exit': 'london7'} trades checked: 1310 problems: 0
+F {'k': 1.5, 'stop': 0.35, 'exit': 'evening'} trades checked: 1310 problems: 0
+F {'k': 1.5, 'stop': 0.5, 'exit': 'london7'} trades checked: 1318 problems: 0
+F {'k': 1.5, 'stop': 0.5, 'exit': 'evening'} trades checked: 1318 problems: 0
+F {'k': 2.0, 'stop': 0.35, 'exit': 'london7'} trades checked: 663 problems: 0
+F {'k': 2.0, 'stop': 0.35, 'exit': 'evening'} trades checked: 663 problems: 0
+F {'k': 2.0, 'stop': 0.5, 'exit': 'london7'} trades checked: 664 problems: 0
+F {'k': 2.0, 'stop': 0.5, 'exit': 'evening'} trades checked: 664 problems: 0
+B {'k': 1.0, 'stop': 0.5, 'last': 14} trades checked: 2316 problems: 0
+B {'k': 1.0, 'stop': 0.5, 'last': 16} trades checked: 2923 problems: 0
+B {'k': 1.0, 'stop': 0.75, 'last': 14} trades checked: 2291 problems: 0
+B {'k': 1.0, 'stop': 0.75, 'last': 16} trades checked: 2853 problems: 0
+B {'k': 1.5, 'stop': 0.5, 'last': 14} trades checked: 939 problems: 0
+B {'k': 1.5, 'stop': 0.5, 'last': 16} trades checked: 1405 problems: 0
+B {'k': 1.5, 'stop': 0.75, 'last': 14} trades checked: 928 problems: 0
+B {'k': 1.5, 'stop': 0.75, 'last': 16} trades checked: 1388 problems: 0
+B {'k': 2.0, 'stop': 0.5, 'last': 14} trades checked: 370 problems: 0
+B {'k': 2.0, 'stop': 0.5, 'last': 16} trades checked: 583 problems: 0
+B {'k': 2.0, 'stop': 0.75, 'last': 14} trades checked: 365 problems: 0
+B {'k': 2.0, 'stop': 0.75, 'last': 16} trades checked: 573 problems: 0
+T server hour of entries: {2: 2453, 4: 3074, 8: 2632, 12: 4610, 16: 5069, 20: 5963}
+R server hour of entries: {2: 4327, 4: 1593, 8: 1629, 12: 2852, 16: 4170, 20: 4375}
+F server hour of entries: {3: 11454}
+B server hour of entries: {9: 4474, 10: 2317, 11: 2343, 12: 2495, 13: 1949, 14: 1708, 15: 2103, 16: 4236, 17: 1886, 18: 2044, 19: 105}
+TOTAL trades checked 79861 problems 0
+

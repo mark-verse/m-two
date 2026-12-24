@@ -1,0 +1,1 @@
+signals in the year: 28 | trades checked: 16 | direction or stop differs: 0

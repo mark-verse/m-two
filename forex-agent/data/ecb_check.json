@@ -1,0 +1,64 @@
+{
+ "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+JPY+AUD+CAD+NZD.EUR.SP00.A",
+ "rows": 15984,
+ "first": "2012-01-02",
+ "last": "2022-05-31",
+ "downloaded_utc": "2026-12-23 11:44",
+ "sha256": "8e5091737be332f25a429d291b7c7e5eea1f29ee7d61a5d8e6b5207de7e37951",
+ "pairs": {
+  "EURUSD": {
+   "days": 2664,
+   "days_without_our_candle": 0,
+   "inside": 2663,
+   "outside_over_5_pips": 0,
+   "outside_over_20_pips": 0,
+   "worst_pips": 0.5,
+   "average_from_middle_pips": -0.27
+  },
+  "GBPUSD": {
+   "days": 2664,
+   "days_without_our_candle": 0,
+   "inside": 2656,
+   "outside_over_5_pips": 0,
+   "outside_over_20_pips": 0,
+   "worst_pips": 1.3,
+   "average_from_middle_pips": 0.39
+  },
+  "AUDUSD": {
+   "days": 2664,
+   "days_without_our_candle": 0,
+   "inside": 2659,
+   "outside_over_5_pips": 2,
+   "outside_over_20_pips": 2,
+   "worst_pips": 89.9,
+   "average_from_middle_pips": 0.01
+  },
+  "NZDUSD": {
+   "days": 2664,
+   "days_without_our_candle": 0,
+   "inside": 2661,
+   "outside_over_5_pips": 2,
+   "outside_over_20_pips": 1,
+   "worst_pips": 31.8,
+   "average_from_middle_pips": 0.02
+  },
+  "USDJPY": {
+   "days": 2664,
+   "days_without_our_candle": 0,
+   "inside": 2645,
+   "outside_over_5_pips": 1,
+   "outside_over_20_pips": 0,
+   "worst_pips": 8.2,
+   "average_from_middle_pips": 0.1
+  },
+  "USDCAD": {
+   "days": 2664,
+   "days_without_our_candle": 0,
+   "inside": 2657,
+   "outside_over_5_pips": 0,
+   "outside_over_20_pips": 0,
+   "worst_pips": 2.6,
+   "average_from_middle_pips": -0.32
+  }
+ }
+}

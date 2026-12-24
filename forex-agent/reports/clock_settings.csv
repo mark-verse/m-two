@@ -1,0 +1,5 @@
+strategy,setting,B_trades,B_bets,B_net_usd,B_profit_factor,B_max_drawdown_usd,B_max_drawdown_pct,B_hit_820,B_score,B_too_big_share,B_result,A_trades,A_bets,A_net_usd,A_profit_factor,A_max_drawdown_usd,A_max_drawdown_pct,A_hit_820,A_score,A_too_big_share,A_result
+C,"{'legs': 'both', 'stop_pips': 30}",5406,5406,72.95,1.0099,408.79,27.79,False,0.1784,0.0,ok,5406,5406,13990.46,1.0114,66195.44,37.15,False,0.2114,0.0,ok
+C,"{'legs': 'both', 'stop_pips': 40}",5407,5407,304.22,1.0546,247.61,16.07,False,1.2287,0.0,ok,5407,5407,40392.96,1.0394,50845.47,26.85,False,0.7944,0.0,ok
+C,"{'legs': 'second', 'stop_pips': 30}",2701,2701,-87.55,0.9624,211.32,18.92,False,-0.4143,0.0,ok,2701,2701,-14842.09,0.9627,35074.73,29.4,False,-0.4232,0.0,ok
+C,"{'legs': 'second', 'stop_pips': 40}",2701,2701,31.04,1.0135,197.53,16.23,False,0.1571,0.0,ok,2701,2701,2601.05,1.0082,28068.35,21.72,False,0.0927,0.0,ok

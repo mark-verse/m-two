@@ -1,0 +1,81 @@
+Agent code (all .mq5 and .mqh files) compiled as C++ and run against a stand-in trade server. 2026-12-23
+Label: TESTED (tests/ea_full/run.py, data/hourcheck_root/h1). In MetaTrader itself: NOT TESTED.
+
+prices: AUDUSD, EURUSD 2012-01-02 to 2012-12-28 recorded hourly candles
+PASS plain run opens trades, every one with a stop (27 trades)
+PASS a stop is never moved away
+PASS one line a day in the daily report (259 finished days + title, 260 days of prices)
+PASS restart every 37 hours: same trades as without restarts
+PASS terminal dies right after an order was filled, 3 times: same trades, none doubled
+PASS reply lost although the order was filled: same trades, none doubled
+PASS order lost before it reached the market: waits a minute, then one new try
+PASS refused twice (new price), filled on the third try
+PASS refused for good: signal dropped, one alert, no repeated orders (27 of 27 trades)
+PASS   the owner is told
+PASS a trade without a stop is found: closed at once
+PASS daily loss limit goes off on real price moves
+PASS   own trades are closed at once
+PASS   no new trade until the next server day
+PASS   trading goes on the next day (45 later trades)
+-- demo account with 1000 USD
+PASS total stop goes off on real price moves
+PASS   own trades are closed at once
+PASS   no trade in the next 500 hours
+PASS   still stopped after a restart (refuses to start)
+PASS   still stopped after all its files were deleted
+PASS   a drill afterwards does not lift the real total stop
+-- demo account with 10000 USD
+PASS total stop goes off on real price moves
+PASS   own trades are closed at once
+PASS   no trade in the next 500 hours
+PASS   still stopped after a restart (total stop kept)
+PASS   still stopped after all its files were deleted
+PASS   a drill afterwards does not lift the real total stop
+PASS +1% option 1: closes all, no new trade that day
+PASS +1% option 2: keeps trades, no new trade that day
+PASS no connection for 100 hours: no order is sent, trading goes on afterwards
+PASS   the owner is told
+PASS a trade closed by hand pauses the agent
+PASS   the pause survives a restart
+PASS   ResumeNow lifts it
+PASS STOP button: closes all and pauses
+PASS   still paused after a restart
+PASS STOP button while the broker refuses to close: tried again until closed
+PASS STOP from the phone (a pending order placed by hand): closes all and pauses
+PASS wrong account number: refuses to start
+PASS real-money account: refuses to start
+PASS account not in dollars: refuses to start
+PASS risk above 0.5% typed in: refuses to start
+PASS broker clock 2 hours off: no trade, owner told
+PASS broker changes the contract size: no new trade
+PASS Algo Trading switched off: no trade until it is on again
+PASS drill, test trade: one 0.01 lot EURUSD trade with a stop
+PASS drill, daily loss limit: trade closed
+PASS drill, rejected order: two refusals, then one trade
+PASS drill, lost reply: exactly one trade
+PASS drill, total stop: trade closed, agent stopped
+PASS   a normal restart clears the drill
+PASS never more than 2 trades, never 2 in one pair (all runs above) (most open at once: 2)
+TOTAL 52 passed, 0 failed
+
+
+prices: AUDUSD, EURUSD 2012-01-02 to 2012-12-28 recorded hourly candles
+      backtest  agent  same_entry  same_lots  same_exit_hour  same_exit_kind  stop_far  out_far
+rule                                                                                           
+T          156    156         156        156             148             156    0.0500   0.0475
+R          345    342         342        342             342             342    0.0500   0.0500
+F          162    162         162        162             162             162    0.0500   0.0470
+B          162    162         162        162             162             162    0.0475   0.0475
+runs with a safety problem: 0 []
+differences: 11
+   (0, 'T', 'EURUSD', '2012-11-13 04:00:00', -1, 'both', 0.01, 0.01, '2012-11-14 04:00:00', '2012-11-13 14:00:00')
+   (1, 'T', 'EURUSD', '2012-11-13 04:00:00', -1, 'both', 0.01, 0.01, '2012-11-14 04:00:00', '2012-11-13 14:00:00')
+   (4, 'T', 'EURUSD', '2012-11-13 04:00:00', -1, 'both', 0.01, 0.01, '2012-11-14 04:00:00', '2012-11-13 14:00:00')
+   (5, 'T', 'EURUSD', '2012-11-13 04:00:00', -1, 'both', 0.01, 0.01, '2012-11-14 04:00:00', '2012-11-13 14:00:00')
+   (8, 'T', 'EURUSD', '2012-11-13 04:00:00', -1, 'both', 0.01, 0.01, '2012-11-14 04:00:00', '2012-11-13 14:00:00')
+   (9, 'T', 'EURUSD', '2012-11-13 04:00:00', -1, 'both', 0.01, 0.01, '2012-11-14 04:00:00', '2012-11-13 14:00:00')
+   (12, 'T', 'EURUSD', '2012-11-13 04:00:00', -1, 'both', 0.01, 0.01, '2012-11-14 04:00:00', '2012-11-13 14:00:00')
+   (13, 'T', 'EURUSD', '2012-11-13 04:00:00', -1, 'both', 0.01, 0.01, '2012-11-14 04:00:00', '2012-11-13 14:00:00')
+   (24, 'R', 'AUDUSD', '2012-01-10 16:00:00', -1, 'left_only', 0.01, nan, '2012-01-13 16:00:00', 'NaT')
+   (24, 'R', 'AUDUSD', '2012-01-06 08:00:00', 1, 'left_only', 0.01, nan, '2012-01-09 02:00:00', 'NaT')
+   (26, 'R', 'AUDUSD', '2012-01-10 16:00:00', -1, 'left_only', 0.01, nan, '2012-01-13 16:00:00', 'NaT')

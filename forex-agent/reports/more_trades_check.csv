@@ -1,0 +1,29 @@
+strategy,setting,trades,trades_a_year,profit_usd,profit_a_year_usd,worst_fall_pct,more_trades,more_profit,smaller_or_equal_fall,wins_all_three
+T,"N 20, stop 1.5, exit trail",515,49.4,-178.82,-17.17,19.49,yes,no,no,no
+T,"N 20, stop 1.5, exit time",1116,107.2,-180.05,-17.29,20.66,yes,no,no,no
+T,"N 20, stop 2.0, exit trail",490,47.0,-178.03,-17.09,17.88,yes,no,no,no
+T,"N 20, stop 2.0, exit time",800,76.8,-85.36,-8.20,12.52,yes,no,no,no
+T,"N 55, stop 1.5, exit trail",682,65.5,-41.88,-4.02,17.13,yes,no,no,no
+T,"N 55, stop 1.5, exit time",1019,97.8,-27.00,-2.59,16.78,yes,no,no,no
+T,"N 55, stop 2.0, exit trail",364,35.0,-119.98,-11.52,20.38,no,no,no,no
+T,"N 55, stop 2.0, exit time",509,48.9,-72.86,-7.00,10.40,yes,no,no,no
+T,"N 120, stop 1.5, exit trail",430,41.3,-55.64,-5.34,32.84,yes,no,no,no
+T,"N 120, stop 1.5, exit time",592,56.8,-179.91,-17.27,22.56,yes,no,no,no
+T,"N 120, stop 2.0, exit trail",206,19.8,-29.27,-2.81,17.00,no,no,no,no
+T,"N 120, stop 2.0, exit time",379,36.4,-74.72,-7.17,9.87,no,no,no,no
+T,"N 240, stop 1.5, exit trail",248,23.8,368.70,35.40,19.55,no,yes,no,no
+T,"N 240, stop 1.5, exit time",537,51.6,59.58,5.72,13.03,yes,no,no,no
+T,"N 240, stop 2.0, exit trail",148,14.2,172.20,16.53,13.32,no,yes,no,no
+T,"N 240, stop 2.0, exit time",287,27.6,38.00,3.65,5.46,no,no,no,no
+B,"k 1.0, stop 0.5, last 14",1757,168.7,-20.43,-1.96,16.17,yes,no,no,no
+B,"k 1.0, stop 0.5, last 16",486,46.7,-178.48,-17.14,19.49,yes,no,no,no
+B,"k 1.0, stop 0.75, last 14",1076,103.3,104.70,10.05,6.96,yes,no,no,no
+B,"k 1.0, stop 0.75, last 16",1341,128.8,97.11,9.32,6.56,yes,no,no,no
+B,"k 1.5, stop 0.5, last 14",749,71.9,94.68,9.09,7.03,yes,no,no,no
+B,"k 1.5, stop 0.5, last 16",1108,106.4,60.80,5.84,9.72,yes,no,no,no
+B,"k 1.5, stop 0.75, last 14 (today's B)",396,38.0,108.28,10.40,3.52,no,no,yes,no
+B,"k 1.5, stop 0.75, last 16",589,56.6,90.91,8.73,3.65,yes,no,no,no
+B,"k 2.0, stop 0.5, last 14",312,30.0,95.01,9.12,5.01,no,no,no,no
+B,"k 2.0, stop 0.5, last 16",488,46.9,73.98,7.10,6.42,yes,no,no,no
+B,"k 2.0, stop 0.75, last 14",162,15.6,77.97,7.49,2.22,no,no,yes,no
+B,"k 2.0, stop 0.75, last 16",262,25.2,40.47,3.89,3.96,no,no,no,no

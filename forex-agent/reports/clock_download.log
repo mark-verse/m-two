@@ -1,0 +1,285 @@
+EURUSD candles: 6397 files to fetch, 2026-12-23 13:08:47 UTC
+13:10:10 EURUSD candles 0/6397 {'ReadTimeout': 1, 'ConnectionError': 2} pace 0/min, paused 48% of the time, ready in about 146.9 h
+13:11:10 EURUSD candles 54/6397 {'ReadTimeout': 1, 'ConnectionError': 3, 'ok': 54} pace 23/min, paused 43% of the time, ready in about 4.7 h
+13:12:10 EURUSD candles 201/6397 {'ReadTimeout': 1, 'ConnectionError': 3, 'ok': 201, 'http 503': 1} pace 59/min, paused 35% of the time, ready in about 1.7 h
+13:13:33 EURUSD candles 301/6397 {'ReadTimeout': 1, 'ConnectionError': 3, 'ok': 301, 'http 503': 2} pace 63/min, paused 29% of the time, ready in about 1.6 h
+13:14:41 EURUSD candles 305/6397 {'ReadTimeout': 1, 'ConnectionError': 3, 'ok': 305, 'http 503': 2} pace 52/min, paused 23% of the time, ready in about 2.0 h
+13:15:47 EURUSD candles 306/6397 {'ReadTimeout': 2, 'ConnectionError': 3, 'ok': 306, 'http 503': 2, 'ProxyError': 1} pace 44/min, paused 27% of the time, ready in about 2.3 h
+13:17:08 EURUSD candles 306/6397 {'ReadTimeout': 3, 'ConnectionError': 4, 'ok': 306, 'http 503': 2, 'ProxyError': 1} pace 37/min, paused 32% of the time, ready in about 2.8 h
+13:18:38 EURUSD candles 306/6397 {'ReadTimeout': 5, 'ConnectionError': 4, 'ok': 306, 'http 503': 2, 'ProxyError': 1} pace 31/min, paused 38% of the time, ready in about 3.3 h
+13:19:59 EURUSD candles 306/6397 {'ReadTimeout': 5, 'ConnectionError': 4, 'ok': 306, 'http 503': 4, 'ProxyError': 1} pace 27/min, paused 42% of the time, ready in about 3.7 h
+13:21:03 EURUSD candles 306/6397 {'ReadTimeout': 5, 'ConnectionError': 4, 'ok': 306, 'http 503': 6, 'ProxyError': 1} pace 25/min, paused 47% of the time, ready in about 4.1 h
+13:22:22 EURUSD candles 307/6397 {'ReadTimeout': 5, 'ConnectionError': 4, 'ok': 307, 'http 503': 8, 'ProxyError': 1} pace 23/min, paused 49% of the time, ready in about 4.5 h
+13:23:23 EURUSD candles 312/6397 {'ReadTimeout': 5, 'ConnectionError': 4, 'ok': 312, 'http 503': 8, 'ProxyError': 1} pace 21/min, paused 46% of the time, ready in about 4.7 h
+13:24:54 EURUSD candles 313/6397 {'ReadTimeout': 6, 'ConnectionError': 4, 'ok': 313, 'http 503': 9, 'ProxyError': 1} pace 19/min, paused 48% of the time, ready in about 5.2 h
+13:26:24 EURUSD candles 313/6397 {'ReadTimeout': 7, 'ConnectionError': 5, 'ok': 313, 'http 503': 9, 'ProxyError': 1} pace 18/min, paused 49% of the time, ready in about 5.7 h
+13:27:24 EURUSD candles 342/6397 {'ReadTimeout': 8, 'ConnectionError': 5, 'ok': 342, 'http 503': 9, 'ProxyError': 1} pace 18/min, paused 49% of the time, ready in about 5.5 h
+13:28:45 EURUSD candles 413/6397 {'ReadTimeout': 8, 'ConnectionError': 5, 'ok': 413, 'http 503': 11, 'ProxyError': 1} pace 21/min, paused 48% of the time, ready in about 4.8 h
+13:29:57 EURUSD candles 414/6397 {'ReadTimeout': 8, 'ConnectionError': 5, 'ok': 414, 'http 503': 12, 'ProxyError': 1} pace 20/min, paused 47% of the time, ready in about 5.1 h
+13:31:05 EURUSD candles 418/6397 {'ReadTimeout': 8, 'ConnectionError': 5, 'ok': 418, 'http 503': 12, 'ProxyError': 1} pace 19/min, paused 44% of the time, ready in about 5.3 h
+13:32:10 EURUSD candles 423/6397 {'ReadTimeout': 8, 'ConnectionError': 5, 'ok': 423, 'http 503': 12, 'ProxyError': 1} pace 18/min, paused 42% of the time, ready in about 5.5 h
+13:33:30 EURUSD candles 425/6397 {'ReadTimeout': 8, 'ConnectionError': 5, 'ok': 425, 'http 503': 12, 'ProxyError': 2} pace 17/min, paused 41% of the time, ready in about 5.8 h
+13:34:56 EURUSD candles 425/6397 {'ReadTimeout': 8, 'ConnectionError': 7, 'ok': 425, 'http 503': 12, 'ProxyError': 2} pace 16/min, paused 43% of the time, ready in about 6.1 h
+13:36:10 EURUSD candles 426/6397 {'ReadTimeout': 9, 'ConnectionError': 7, 'ok': 426, 'http 503': 12, 'ProxyError': 2} pace 16/min, paused 43% of the time, ready in about 6.4 h
+13:37:11 EURUSD candles 426/6397 {'ReadTimeout': 9, 'ConnectionError': 7, 'ok': 426, 'http 503': 14, 'ProxyError': 2} pace 15/min, paused 45% of the time, ready in about 6.6 h
+13:38:11 EURUSD candles 428/6397 {'ReadTimeout': 9, 'ConnectionError': 7, 'ok': 428, 'http 503': 14, 'ProxyError': 2} pace 15/min, paused 43% of the time, ready in about 6.8 h
+13:39:12 EURUSD candles 432/6397 {'ReadTimeout': 9, 'ConnectionError': 7, 'ok': 432, 'http 503': 14, 'ProxyError': 2} pace 14/min, paused 42% of the time, ready in about 7.0 h
+13:40:47 EURUSD candles 433/6397 {'ReadTimeout': 9, 'ConnectionError': 8, 'ok': 433, 'http 503': 15, 'ProxyError': 2} pace 14/min, paused 43% of the time, ready in about 7.3 h
+13:42:17 EURUSD candles 433/6397 {'ReadTimeout': 10, 'ConnectionError': 9, 'ok': 433, 'http 503': 15, 'ProxyError': 2} pace 13/min, paused 44% of the time, ready in about 7.7 h
+13:43:47 EURUSD candles 433/6397 {'ReadTimeout': 11, 'ConnectionError': 10, 'ok': 433, 'http 503': 15, 'ProxyError': 2} pace 12/min, paused 45% of the time, ready in about 8.0 h
+13:44:48 EURUSD candles 529/6397 {'ReadTimeout': 11, 'ConnectionError': 10, 'ok': 529, 'http 503': 16, 'ProxyError': 2} pace 15/min, paused 45% of the time, ready in about 6.7 h
+13:45:55 EURUSD candles 533/6397 {'ReadTimeout': 11, 'ConnectionError': 10, 'ok': 533, 'http 503': 19, 'ProxyError': 2} pace 14/min, paused 45% of the time, ready in about 6.8 h
+13:47:02 EURUSD candles 533/6397 {'ReadTimeout': 12, 'ConnectionError': 10, 'ok': 533, 'http 503': 20, 'ProxyError': 2} pace 14/min, paused 46% of the time, ready in about 7.0 h
+13:48:32 EURUSD candles 533/6397 {'ReadTimeout': 13, 'ConnectionError': 11, 'ok': 533, 'http 503': 20, 'ProxyError': 2} pace 13/min, paused 47% of the time, ready in about 7.3 h
+13:50:00 EURUSD candles 533/6397 {'ReadTimeout': 14, 'ConnectionError': 12, 'ok': 533, 'http 503': 20, 'ProxyError': 2} pace 13/min, paused 48% of the time, ready in about 7.6 h
+13:51:26 EURUSD candles 534/6397 {'ReadTimeout': 15, 'ConnectionError': 12, 'ok': 534, 'http 503': 21, 'ProxyError': 2} pace 13/min, paused 49% of the time, ready in about 7.8 h
+13:52:26 EURUSD candles 554/6397 {'ReadTimeout': 15, 'ConnectionError': 12, 'ok': 554, 'http 503': 22, 'ProxyError': 2} pace 13/min, paused 49% of the time, ready in about 7.7 h
+13:54:01 EURUSD candles 635/6397 {'ReadTimeout': 16, 'ConnectionError': 12, 'ok': 635, 'http 503': 22, 'ProxyError': 2} pace 14/min, paused 47% of the time, ready in about 6.8 h
+13:55:12 EURUSD candles 636/6397 {'ReadTimeout': 16, 'ConnectionError': 12, 'ok': 636, 'http 503': 25, 'ProxyError': 2} pace 14/min, paused 48% of the time, ready in about 7.0 h
+13:56:24 EURUSD candles 643/6397 {'ReadTimeout': 16, 'ConnectionError': 12, 'ok': 643, 'http 503': 25, 'ProxyError': 2} pace 14/min, paused 47% of the time, ready in about 7.1 h
+13:57:26 EURUSD candles 647/6397 {'ReadTimeout': 16, 'ConnectionError': 12, 'ok': 647, 'http 503': 25, 'ProxyError': 2} pace 13/min, paused 46% of the time, ready in about 7.2 h
+13:58:58 EURUSD candles 648/6397 {'ReadTimeout': 16, 'ConnectionError': 13, 'ok': 648, 'http 503': 26, 'ProxyError': 2} pace 13/min, paused 46% of the time, ready in about 7.4 h
+13:59:58 EURUSD candles 672/6397 {'ReadTimeout': 16, 'ConnectionError': 14, 'ok': 672, 'http 503': 26, 'ProxyError': 2} pace 13/min, paused 46% of the time, ready in about 7.3 h
+14:01:02 EURUSD candles 748/6397 {'ReadTimeout': 16, 'ConnectionError': 14, 'ok': 748, 'http 503': 28, 'ProxyError': 2} pace 14/min, paused 46% of the time, ready in about 6.6 h
+14:02:27 EURUSD candles 748/6397 {'ReadTimeout': 16, 'ConnectionError': 14, 'ok': 748, 'http 503': 31, 'ProxyError': 2} pace 14/min, paused 47% of the time, ready in about 6.8 h
+14:03:41 EURUSD candles 750/6397 {'ReadTimeout': 16, 'ConnectionError': 14, 'ok': 750, 'http 503': 32, 'ProxyError': 2} pace 14/min, paused 47% of the time, ready in about 6.9 h
+14:04:46 EURUSD candles 755/6397 {'ReadTimeout': 16, 'ConnectionError': 14, 'ok': 755, 'http 503': 32, 'ProxyError': 2} pace 13/min, paused 46% of the time, ready in about 7.0 h
+14:06:32 EURUSD candles 756/6397 {'ReadTimeout': 17, 'ConnectionError': 14, 'ok': 756, 'http 503': 32, 'ProxyError': 2} pace 13/min, paused 45% of the time, ready in about 7.2 h
+14:08:00 EURUSD candles 756/6397 {'ReadTimeout': 17, 'ConnectionError': 16, 'ok': 756, 'http 503': 32, 'ProxyError': 2} pace 13/min, paused 46% of the time, ready in about 7.4 h
+14:09:01 EURUSD candles 756/6397 {'ReadTimeout': 17, 'ConnectionError': 16, 'ok': 756, 'http 503': 34, 'ProxyError': 2} pace 13/min, paused 47% of the time, ready in about 7.5 h
+14:10:01 EURUSD candles 852/6397 {'ReadTimeout': 17, 'ConnectionError': 16, 'ok': 852, 'http 503': 35, 'ProxyError': 2} pace 14/min, paused 47% of the time, ready in about 6.6 h
+14:11:14 EURUSD candles 956/6397 {'ReadTimeout': 17, 'ConnectionError': 16, 'ok': 956, 'http 503': 37, 'ProxyError': 2} pace 15/min, paused 47% of the time, ready in about 5.9 h
+14:12:26 EURUSD candles 958/6397 {'ReadTimeout': 17, 'ConnectionError': 16, 'ok': 958, 'http 503': 40, 'ProxyError': 2} pace 15/min, paused 47% of the time, ready in about 6.0 h
+14:13:27 EURUSD candles 964/6397 {'ReadTimeout': 17, 'ConnectionError': 16, 'ok': 964, 'http 503': 40, 'ProxyError': 2} pace 15/min, paused 46% of the time, ready in about 6.1 h
+14:14:38 EURUSD candles 970/6397 {'ReadTimeout': 17, 'ConnectionError': 16, 'ok': 970, 'http 503': 40, 'ProxyError': 2} pace 15/min, paused 45% of the time, ready in about 6.1 h
+14:15:48 EURUSD candles 973/6397 {'ReadTimeout': 17, 'ConnectionError': 16, 'ok': 973, 'http 503': 41, 'ProxyError': 2} pace 15/min, paused 45% of the time, ready in about 6.2 h
+14:17:04 EURUSD candles 973/6397 {'ReadTimeout': 18, 'ConnectionError': 16, 'ok': 973, 'http 503': 42, 'ProxyError': 2} pace 14/min, paused 46% of the time, ready in about 6.3 h
+14:18:16 EURUSD candles 973/6397 {'ReadTimeout': 18, 'ConnectionError': 16, 'ok': 973, 'http 503': 44, 'ProxyError': 2} pace 14/min, paused 47% of the time, ready in about 6.5 h
+14:19:17 EURUSD candles 1136/6397 {'ReadTimeout': 18, 'ConnectionError': 16, 'ok': 1136, 'http 503': 45, 'ProxyError': 2} pace 16/min, paused 46% of the time, ready in about 5.4 h
+14:20:39 EURUSD candles 1173/6397 {'ReadTimeout': 20, 'ConnectionError': 16, 'ok': 1173, 'http 503': 46, 'ProxyError': 2} pace 16/min, paused 46% of the time, ready in about 5.3 h
+14:21:57 EURUSD candles 1177/6397 {'ReadTimeout': 20, 'ConnectionError': 16, 'ok': 1177, 'http 503': 47, 'ProxyError': 2} pace 16/min, paused 46% of the time, ready in about 5.4 h
+14:23:26 EURUSD candles 1177/6397 {'ReadTimeout': 21, 'ConnectionError': 17, 'ok': 1177, 'http 503': 47, 'ProxyError': 2} pace 16/min, paused 46% of the time, ready in about 5.5 h
+14:24:55 EURUSD candles 1177/6397 {'ReadTimeout': 21, 'ConnectionError': 19, 'ok': 1177, 'http 503': 47, 'ProxyError': 2} pace 15/min, paused 47% of the time, ready in about 5.6 h
+14:25:55 EURUSD candles 1204/6397 {'ReadTimeout': 21, 'ConnectionError': 20, 'ok': 1204, 'http 503': 47, 'ProxyError': 2} pace 16/min, paused 47% of the time, ready in about 5.5 h
+14:27:01 EURUSD candles 1377/6397 {'ReadTimeout': 21, 'ConnectionError': 20, 'ok': 1377, 'http 503': 48, 'ProxyError': 2} pace 18/min, paused 46% of the time, ready in about 4.8 h
+14:28:07 EURUSD candles 1378/6397 {'ReadTimeout': 21, 'ConnectionError': 20, 'ok': 1378, 'http 503': 50, 'ProxyError': 2} pace 17/min, paused 46% of the time, ready in about 4.8 h
+14:29:10 EURUSD candles 1382/6397 {'ReadTimeout': 21, 'ConnectionError': 20, 'ok': 1382, 'http 503': 50, 'ProxyError': 2} pace 17/min, paused 46% of the time, ready in about 4.9 h
+14:30:12 EURUSD candles 1386/6397 {'ReadTimeout': 21, 'ConnectionError': 20, 'ok': 1386, 'http 503': 50, 'ProxyError': 2} pace 17/min, paused 45% of the time, ready in about 4.9 h
+14:31:14 EURUSD candles 1390/6397 {'ReadTimeout': 21, 'ConnectionError': 20, 'ok': 1390, 'http 503': 50, 'ProxyError': 2} pace 17/min, paused 45% of the time, ready in about 4.9 h
+14:32:18 EURUSD candles 1394/6397 {'ReadTimeout': 21, 'ConnectionError': 20, 'ok': 1394, 'http 503': 50, 'ProxyError': 2} pace 17/min, paused 44% of the time, ready in about 5.0 h
+14:33:56 EURUSD candles 1397/6397 {'ReadTimeout': 21, 'ConnectionError': 20, 'ok': 1397, 'http 503': 51, 'ProxyError': 2} pace 16/min, paused 44% of the time, ready in about 5.1 h
+14:35:02 EURUSD candles 1497/6397 {'ReadTimeout': 21, 'ConnectionError': 20, 'ok': 1497, 'http 503': 53, 'ProxyError': 2} pace 17/min, paused 43% of the time, ready in about 4.7 h
+14:36:43 EURUSD candles 1598/6397 {'ReadTimeout': 21, 'ConnectionError': 20, 'ok': 1598, 'http 503': 55, 'ProxyError': 2} pace 18/min, paused 43% of the time, ready in about 4.4 h
+14:37:46 EURUSD candles 1601/6397 {'ReadTimeout': 21, 'ConnectionError': 20, 'ok': 1601, 'http 503': 56, 'ProxyError': 2} pace 18/min, paused 43% of the time, ready in about 4.4 h
+14:39:59 EURUSD candles 1605/6397 {'ReadTimeout': 22, 'ConnectionError': 20, 'ok': 1605, 'http 503': 56, 'ProxyError': 2} pace 18/min, paused 42% of the time, ready in about 4.5 h
+14:41:17 EURUSD candles 1605/6397 {'ReadTimeout': 23, 'ConnectionError': 21, 'ok': 1605, 'http 503': 56, 'ProxyError': 2} pace 17/min, paused 42% of the time, ready in about 4.6 h
+14:42:42 EURUSD candles 1605/6397 {'ReadTimeout': 24, 'ConnectionError': 21, 'ok': 1605, 'http 503': 57, 'ProxyError': 2} pace 17/min, paused 43% of the time, ready in about 4.7 h
+14:43:42 EURUSD candles 1700/6397 {'ReadTimeout': 24, 'ConnectionError': 21, 'ok': 1700, 'http 503': 58, 'ProxyError': 2} pace 18/min, paused 43% of the time, ready in about 4.4 h
+14:44:53 EURUSD candles 1705/6397 {'ReadTimeout': 24, 'ConnectionError': 21, 'ok': 1705, 'http 503': 60, 'ProxyError': 2} pace 18/min, paused 43% of the time, ready in about 4.4 h
+14:46:13 EURUSD candles 1710/6397 {'ReadTimeout': 24, 'ConnectionError': 21, 'ok': 1710, 'http 503': 60, 'ProxyError': 2} pace 18/min, paused 42% of the time, ready in about 4.5 h
+14:47:51 EURUSD candles 1710/6397 {'ReadTimeout': 26, 'ConnectionError': 21, 'ok': 1710, 'http 503': 61, 'ProxyError': 2} pace 17/min, paused 43% of the time, ready in about 4.5 h
+14:48:58 EURUSD candles 1713/6397 {'ReadTimeout': 26, 'ConnectionError': 21, 'ok': 1713, 'http 503': 61, 'ProxyError': 2} pace 17/min, paused 42% of the time, ready in about 4.6 h
+14:50:36 EURUSD candles 1714/6397 {'ReadTimeout': 27, 'ConnectionError': 21, 'ok': 1714, 'http 503': 62, 'ProxyError': 2} pace 17/min, paused 43% of the time, ready in about 4.6 h
+14:51:36 EURUSD candles 1810/6397 {'ReadTimeout': 27, 'ConnectionError': 21, 'ok': 1810, 'http 503': 63, 'ProxyError': 2} pace 18/min, paused 43% of the time, ready in about 4.3 h
+14:52:54 EURUSD candles 1814/6397 {'ReadTimeout': 27, 'ConnectionError': 21, 'ok': 1814, 'http 503': 65, 'ProxyError': 2} pace 17/min, paused 42% of the time, ready in about 4.4 h
+14:53:59 EURUSD candles 1818/6397 {'ReadTimeout': 27, 'ConnectionError': 21, 'ok': 1818, 'http 503': 65, 'ProxyError': 2} pace 17/min, paused 42% of the time, ready in about 4.4 h
+14:55:00 EURUSD candles 1821/6397 {'ReadTimeout': 27, 'ConnectionError': 21, 'ok': 1821, 'http 503': 65, 'ProxyError': 2} pace 17/min, paused 42% of the time, ready in about 4.4 h
+14:56:14 EURUSD candles 1825/6397 {'ReadTimeout': 27, 'ConnectionError': 21, 'ok': 1825, 'http 503': 65, 'ProxyError': 2} pace 17/min, paused 41% of the time, ready in about 4.5 h
+14:57:34 EURUSD candles 1827/6397 {'ReadTimeout': 27, 'ConnectionError': 21, 'ok': 1827, 'http 503': 67, 'ProxyError': 2} pace 17/min, paused 41% of the time, ready in about 4.5 h
+14:58:48 EURUSD candles 1827/6397 {'ReadTimeout': 28, 'ConnectionError': 21, 'ok': 1827, 'http 503': 68, 'ProxyError': 2} pace 17/min, paused 42% of the time, ready in about 4.6 h
+15:00:08 EURUSD candles 1827/6397 {'ReadTimeout': 28, 'ConnectionError': 21, 'ok': 1827, 'http 503': 70, 'ProxyError': 2} pace 16/min, paused 42% of the time, ready in about 4.6 h
+15:01:09 EURUSD candles 1827/6397 {'ReadTimeout': 28, 'ConnectionError': 21, 'ok': 1827, 'http 503': 72, 'ProxyError': 2} pace 16/min, paused 43% of the time, ready in about 4.7 h
+15:02:20 EURUSD candles 1830/6397 {'ReadTimeout': 28, 'ConnectionError': 21, 'ok': 1830, 'http 503': 73, 'ProxyError': 2} pace 16/min, paused 43% of the time, ready in about 4.7 h
+15:04:00 EURUSD candles 1834/6397 {'ReadTimeout': 28, 'ConnectionError': 21, 'ok': 1834, 'http 503': 73, 'ProxyError': 2} pace 16/min, paused 42% of the time, ready in about 4.8 h
+15:05:13 EURUSD candles 1835/6397 {'ReadTimeout': 28, 'ConnectionError': 21, 'ok': 1835, 'http 503': 75, 'ProxyError': 2} pace 16/min, paused 42% of the time, ready in about 4.8 h
+15:06:43 EURUSD candles 1835/6397 {'ReadTimeout': 30, 'ConnectionError': 21, 'ok': 1835, 'http 503': 75, 'ProxyError': 2} pace 16/min, paused 43% of the time, ready in about 4.9 h
+15:07:43 EURUSD candles 1876/6397 {'ReadTimeout': 30, 'ConnectionError': 22, 'ok': 1876, 'http 503': 75, 'ProxyError': 2} pace 16/min, paused 43% of the time, ready in about 4.8 h
+EURUSD candles: 4461 files to fetch, 2026-12-23 16:53:11 UTC
+16:54:11 EURUSD candles 3/4461 {'ConnectionError': 1, 'http 503': 1, 'ok': 3} pace 3/min, paused 38% of the time, ready in about 24.9 h
+16:55:11 EURUSD candles 118/4461 {'ConnectionError': 1, 'http 503': 3, 'ok': 118} pace 59/min, paused 38% of the time, ready in about 1.2 h
+16:56:57 EURUSD candles 201/4461 {'ConnectionError': 1, 'http 503': 4, 'ok': 201} pace 53/min, paused 25% of the time, ready in about 1.3 h
+16:58:17 EURUSD candles 201/4461 {'ConnectionError': 2, 'http 503': 5, 'ok': 201, 'ReadTimeout': 1} pace 39/min, paused 35% of the time, ready in about 1.8 h
+16:59:45 EURUSD candles 201/4461 {'ConnectionError': 4, 'http 503': 5, 'ok': 201, 'ReadTimeout': 1} pace 31/min, paused 42% of the time, ready in about 2.3 h
+17:01:15 EURUSD candles 201/4461 {'ConnectionError': 4, 'http 503': 5, 'ok': 201, 'ReadTimeout': 3} pace 25/min, paused 47% of the time, ready in about 2.9 h
+17:02:15 EURUSD candles 228/4461 {'ConnectionError': 5, 'http 503': 5, 'ok': 228, 'ReadTimeout': 3} pace 25/min, paused 47% of the time, ready in about 2.8 h
+17:03:25 EURUSD candles 302/4461 {'ConnectionError': 5, 'http 503': 6, 'ok': 302, 'ReadTimeout': 3} pace 29/min, paused 43% of the time, ready in about 2.4 h
+17:04:35 EURUSD candles 402/4461 {'ConnectionError': 5, 'http 503': 8, 'ok': 402, 'ReadTimeout': 3} pace 35/min, paused 42% of the time, ready in about 1.9 h
+17:05:37 EURUSD candles 403/4461 {'ConnectionError': 5, 'http 503': 10, 'ok': 403, 'ReadTimeout': 3} pace 32/min, paused 43% of the time, ready in about 2.1 h
+17:06:52 EURUSD candles 407/4461 {'ConnectionError': 5, 'http 503': 10, 'ok': 407, 'ReadTimeout': 3} pace 30/min, paused 39% of the time, ready in about 2.3 h
+17:07:57 EURUSD candles 407/4461 {'ConnectionError': 6, 'http 503': 11, 'ok': 407, 'ReadTimeout': 3} pace 28/min, paused 42% of the time, ready in about 2.5 h
+17:09:23 EURUSD candles 407/4461 {'ConnectionError': 8, 'http 503': 11, 'ok': 407, 'ReadTimeout': 3} pace 25/min, paused 44% of the time, ready in about 2.7 h
+17:10:50 EURUSD candles 407/4461 {'ConnectionError': 9, 'http 503': 12, 'ok': 407, 'ReadTimeout': 3} pace 23/min, paused 46% of the time, ready in about 2.9 h
+17:12:10 EURUSD candles 407/4461 {'ConnectionError': 9, 'http 503': 14, 'ok': 407, 'ReadTimeout': 3} pace 21/min, paused 48% of the time, ready in about 3.2 h
+17:13:32 EURUSD candles 407/4461 {'ConnectionError': 9, 'http 503': 16, 'ok': 407, 'ReadTimeout': 3} pace 20/min, paused 50% of the time, ready in about 3.4 h
+17:14:33 EURUSD candles 411/4461 {'ConnectionError': 9, 'http 503': 16, 'ok': 411, 'ReadTimeout': 3} pace 19/min, paused 48% of the time, ready in about 3.5 h
+17:15:40 EURUSD candles 414/4461 {'ConnectionError': 9, 'http 503': 16, 'ok': 414, 'ReadTimeout': 3} pace 18/min, paused 45% of the time, ready in about 3.7 h
+17:16:56 EURUSD candles 414/4461 {'ConnectionError': 9, 'http 503': 17, 'ok': 414, 'ReadTimeout': 4} pace 17/min, paused 47% of the time, ready in about 3.9 h
+17:18:26 EURUSD candles 414/4461 {'ConnectionError': 9, 'http 503': 17, 'ok': 414, 'ReadTimeout': 6} pace 16/min, paused 48% of the time, ready in about 4.1 h
+17:19:26 EURUSD candles 537/4461 {'ConnectionError': 9, 'http 503': 18, 'ok': 537, 'ReadTimeout': 6} pace 20/min, paused 47% of the time, ready in about 3.2 h
+17:20:27 EURUSD candles 732/4461 {'ConnectionError': 9, 'http 503': 18, 'ok': 732, 'ReadTimeout': 6} pace 27/min, paused 45% of the time, ready in about 2.3 h
+17:21:44 EURUSD candles 815/4461 {'ConnectionError': 9, 'http 503': 19, 'ok': 815, 'ReadTimeout': 6} pace 29/min, paused 44% of the time, ready in about 2.1 h
+17:22:45 EURUSD candles 819/4461 {'ConnectionError': 9, 'http 503': 19, 'ok': 819, 'ReadTimeout': 6} pace 28/min, paused 42% of the time, ready in about 2.2 h
+17:23:46 EURUSD candles 823/4461 {'ConnectionError': 9, 'http 503': 19, 'ok': 823, 'ReadTimeout': 6} pace 27/min, paused 41% of the time, ready in about 2.3 h
+17:24:59 EURUSD candles 825/4461 {'ConnectionError': 10, 'http 503': 20, 'ok': 825, 'ReadTimeout': 6} pace 26/min, paused 41% of the time, ready in about 2.3 h
+17:26:07 EURUSD candles 829/4461 {'ConnectionError': 10, 'http 503': 21, 'ok': 829, 'ReadTimeout': 6} pace 25/min, paused 41% of the time, ready in about 2.4 h
+17:27:36 EURUSD candles 829/4461 {'ConnectionError': 11, 'http 503': 21, 'ok': 829, 'ReadTimeout': 7} pace 24/min, paused 42% of the time, ready in about 2.5 h
+17:28:36 EURUSD candles 976/4461 {'ConnectionError': 11, 'http 503': 22, 'ok': 976, 'ReadTimeout': 7} pace 28/min, paused 41% of the time, ready in about 2.1 h
+17:29:45 EURUSD candles 1129/4461 {'ConnectionError': 11, 'http 503': 23, 'ok': 1129, 'ReadTimeout': 7} pace 31/min, paused 40% of the time, ready in about 1.8 h
+17:30:46 EURUSD candles 1131/4461 {'ConnectionError': 11, 'http 503': 24, 'ok': 1131, 'ReadTimeout': 7} pace 30/min, paused 40% of the time, ready in about 1.8 h
+17:31:50 EURUSD candles 1137/4461 {'ConnectionError': 11, 'http 503': 24, 'ok': 1137, 'ReadTimeout': 7} pace 29/min, paused 39% of the time, ready in about 1.9 h
+17:32:53 EURUSD candles 1140/4461 {'ConnectionError': 11, 'http 503': 25, 'ok': 1140, 'ReadTimeout': 7} pace 29/min, paused 38% of the time, ready in about 1.9 h
+17:34:14 EURUSD candles 1140/4461 {'ConnectionError': 12, 'http 503': 25, 'ok': 1140, 'ReadTimeout': 8} pace 28/min, paused 39% of the time, ready in about 2.0 h
+17:35:43 EURUSD candles 1140/4461 {'ConnectionError': 14, 'http 503': 25, 'ok': 1140, 'ReadTimeout': 8} pace 27/min, paused 40% of the time, ready in about 2.1 h
+17:36:43 EURUSD candles 1310/4461 {'ConnectionError': 14, 'http 503': 25, 'ok': 1310, 'ReadTimeout': 8} pace 30/min, paused 39% of the time, ready in about 1.7 h
+17:37:43 EURUSD candles 1467/4461 {'ConnectionError': 14, 'http 503': 25, 'ok': 1467, 'ReadTimeout': 8} pace 33/min, paused 38% of the time, ready in about 1.5 h
+17:38:59 EURUSD candles 1540/4461 {'ConnectionError': 15, 'http 503': 25, 'ok': 1540, 'ReadTimeout': 9} pace 34/min, paused 38% of the time, ready in about 1.4 h
+17:40:07 EURUSD candles 1540/4461 {'ConnectionError': 17, 'http 503': 25, 'ok': 1540, 'ReadTimeout': 9} pace 33/min, paused 38% of the time, ready in about 1.5 h
+17:41:34 EURUSD candles 1540/4461 {'ConnectionError': 18, 'http 503': 25, 'ok': 1540, 'ReadTimeout': 10} pace 32/min, paused 39% of the time, ready in about 1.5 h
+17:43:04 EURUSD candles 1540/4461 {'ConnectionError': 19, 'http 503': 25, 'ok': 1540, 'ReadTimeout': 11} pace 31/min, paused 40% of the time, ready in about 1.6 h
+17:44:26 EURUSD candles 1540/4461 {'ConnectionError': 20, 'http 503': 26, 'ok': 1540, 'ReadTimeout': 11} pace 30/min, paused 41% of the time, ready in about 1.6 h
+17:45:47 EURUSD candles 1640/4461 {'ConnectionError': 20, 'http 503': 28, 'ok': 1640, 'ReadTimeout': 11} pace 31/min, paused 41% of the time, ready in about 1.5 h
+17:46:48 EURUSD candles 1642/4461 {'ConnectionError': 20, 'http 503': 29, 'ok': 1642, 'ReadTimeout': 11} pace 31/min, paused 40% of the time, ready in about 1.5 h
+17:47:51 EURUSD candles 1644/4461 {'ConnectionError': 20, 'http 503': 30, 'ok': 1644, 'ReadTimeout': 11} pace 30/min, paused 40% of the time, ready in about 1.6 h
+17:48:58 EURUSD candles 1648/4461 {'ConnectionError': 20, 'http 503': 30, 'ok': 1648, 'ReadTimeout': 11} pace 30/min, paused 40% of the time, ready in about 1.6 h
+17:50:12 EURUSD candles 1648/4461 {'ConnectionError': 20, 'http 503': 31, 'ok': 1648, 'ReadTimeout': 12} pace 29/min, paused 40% of the time, ready in about 1.6 h
+17:51:42 EURUSD candles 1648/4461 {'ConnectionError': 20, 'http 503': 31, 'ok': 1648, 'ReadTimeout': 14} pace 28/min, paused 41% of the time, ready in about 1.7 h
+17:52:50 EURUSD candles 1649/4461 {'ConnectionError': 20, 'http 503': 32, 'ok': 1649, 'ReadTimeout': 14} pace 28/min, paused 41% of the time, ready in about 1.7 h
+17:53:50 EURUSD candles 1839/4461 {'ConnectionError': 20, 'http 503': 32, 'ok': 1839, 'ReadTimeout': 14} pace 30/min, paused 40% of the time, ready in about 1.4 h
+17:55:03 EURUSD candles 1851/4461 {'ConnectionError': 20, 'http 503': 32, 'ok': 1851, 'ReadTimeout': 14} pace 30/min, paused 40% of the time, ready in about 1.5 h
+17:56:19 EURUSD candles 1855/4461 {'ConnectionError': 20, 'http 503': 33, 'ok': 1855, 'ReadTimeout': 14} pace 29/min, paused 39% of the time, ready in about 1.5 h
+17:57:28 EURUSD candles 1859/4461 {'ConnectionError': 20, 'http 503': 33, 'ok': 1859, 'ReadTimeout': 14} pace 29/min, paused 38% of the time, ready in about 1.5 h
+17:58:36 EURUSD candles 1860/4461 {'ConnectionError': 20, 'http 503': 33, 'ok': 1860, 'ReadTimeout': 15, 'ProxyError': 1} pace 28/min, paused 39% of the time, ready in about 1.5 h
+17:59:56 EURUSD candles 1860/4461 {'ConnectionError': 21, 'http 503': 33, 'ok': 1860, 'ReadTimeout': 16, 'ProxyError': 1} pace 28/min, paused 39% of the time, ready in about 1.6 h
+18:00:56 EURUSD candles 1878/4461 {'ConnectionError': 22, 'http 503': 33, 'ok': 1878, 'ReadTimeout': 16, 'ProxyError': 1} pace 28/min, paused 39% of the time, ready in about 1.6 h
+18:01:56 EURUSD candles 2063/4461 {'ConnectionError': 22, 'http 503': 33, 'ok': 2063, 'ReadTimeout': 16, 'ProxyError': 1} pace 30/min, paused 39% of the time, ready in about 1.3 h
+18:03:11 EURUSD candles 2160/4461 {'ConnectionError': 22, 'http 503': 35, 'ok': 2160, 'ReadTimeout': 16, 'ProxyError': 1} pace 31/min, paused 38% of the time, ready in about 1.2 h
+18:04:23 EURUSD candles 2161/4461 {'ConnectionError': 22, 'http 503': 37, 'ok': 2161, 'ReadTimeout': 16, 'ProxyError': 1} pace 30/min, paused 39% of the time, ready in about 1.3 h
+18:05:42 EURUSD candles 2167/4461 {'ConnectionError': 22, 'http 503': 37, 'ok': 2167, 'ReadTimeout': 16, 'ProxyError': 1} pace 30/min, paused 38% of the time, ready in about 1.3 h
+18:07:10 EURUSD candles 2167/4461 {'ConnectionError': 22, 'http 503': 37, 'ok': 2167, 'ReadTimeout': 17, 'ProxyError': 1} pace 29/min, paused 38% of the time, ready in about 1.3 h
+18:08:40 EURUSD candles 2167/4461 {'ConnectionError': 23, 'http 503': 37, 'ok': 2167, 'ReadTimeout': 18, 'ProxyError': 1} pace 29/min, paused 38% of the time, ready in about 1.3 h
+18:09:40 EURUSD candles 2197/4461 {'ConnectionError': 23, 'http 503': 37, 'ok': 2197, 'ReadTimeout': 19, 'ProxyError': 1} pace 29/min, paused 39% of the time, ready in about 1.3 h
+18:10:43 EURUSD candles 2267/4461 {'ConnectionError': 23, 'http 503': 39, 'ok': 2267, 'ReadTimeout': 19, 'ProxyError': 1} pace 29/min, paused 39% of the time, ready in about 1.3 h
+18:12:15 EURUSD candles 2268/4461 {'ConnectionError': 23, 'http 503': 41, 'ok': 2268, 'ReadTimeout': 19, 'ProxyError': 1} pace 29/min, paused 39% of the time, ready in about 1.3 h
+18:13:24 EURUSD candles 2273/4461 {'ConnectionError': 23, 'http 503': 41, 'ok': 2273, 'ReadTimeout': 19, 'ProxyError': 1} pace 28/min, paused 38% of the time, ready in about 1.3 h
+18:14:48 EURUSD candles 2273/4461 {'ConnectionError': 23, 'http 503': 41, 'ok': 2273, 'ReadTimeout': 20, 'ProxyError': 2} pace 28/min, paused 39% of the time, ready in about 1.3 h
+18:16:18 EURUSD candles 2273/4461 {'ConnectionError': 24, 'http 503': 41, 'ok': 2273, 'ReadTimeout': 21, 'ProxyError': 2} pace 27/min, paused 39% of the time, ready in about 1.3 h
+18:17:30 EURUSD candles 2276/4461 {'ConnectionError': 24, 'http 503': 41, 'ok': 2276, 'ReadTimeout': 21, 'ProxyError': 2} pace 27/min, paused 39% of the time, ready in about 1.3 h
+18:18:50 EURUSD candles 2276/4461 {'ConnectionError': 24, 'http 503': 43, 'ok': 2276, 'ReadTimeout': 21, 'ProxyError': 2} pace 27/min, paused 39% of the time, ready in about 1.4 h
+18:20:17 EURUSD candles 2276/4461 {'ConnectionError': 24, 'http 503': 45, 'ok': 2276, 'ReadTimeout': 21, 'ProxyError': 2} pace 26/min, paused 40% of the time, ready in about 1.4 h
+18:21:26 EURUSD candles 2281/4461 {'ConnectionError': 24, 'http 503': 45, 'ok': 2281, 'ReadTimeout': 21, 'ProxyError': 2} pace 26/min, paused 39% of the time, ready in about 1.4 h
+18:22:41 EURUSD candles 2286/4461 {'ConnectionError': 24, 'http 503': 45, 'ok': 2286, 'ReadTimeout': 21, 'ProxyError': 2} pace 26/min, paused 39% of the time, ready in about 1.4 h
+18:23:41 EURUSD candles 2289/4461 {'ConnectionError': 24, 'http 503': 45, 'ok': 2289, 'ReadTimeout': 21, 'ProxyError': 2} pace 25/min, paused 38% of the time, ready in about 1.4 h
+18:25:17 EURUSD candles 2289/4461 {'ConnectionError': 24, 'http 503': 45, 'ok': 2289, 'ReadTimeout': 22, 'ProxyError': 3} pace 25/min, paused 39% of the time, ready in about 1.5 h
+18:26:17 EURUSD candles 2309/4461 {'ConnectionError': 24, 'http 503': 46, 'ok': 2309, 'ReadTimeout': 22, 'ProxyError': 3} pace 25/min, paused 39% of the time, ready in about 1.4 h
+18:27:17 EURUSD candles 2435/4461 {'ConnectionError': 24, 'http 503': 47, 'ok': 2435, 'ReadTimeout': 22, 'ProxyError': 3} pace 26/min, paused 38% of the time, ready in about 1.3 h
+18:28:43 EURUSD candles 2489/4461 {'ConnectionError': 24, 'http 503': 47, 'ok': 2489, 'ReadTimeout': 23, 'ProxyError': 3} pace 26/min, paused 38% of the time, ready in about 1.3 h
+18:29:51 EURUSD candles 2493/4461 {'ConnectionError': 24, 'http 503': 48, 'ok': 2493, 'ReadTimeout': 23, 'ProxyError': 3} pace 26/min, paused 38% of the time, ready in about 1.3 h
+18:30:59 EURUSD candles 2498/4461 {'ConnectionError': 24, 'http 503': 48, 'ok': 2498, 'ReadTimeout': 23, 'ProxyError': 3} pace 26/min, paused 37% of the time, ready in about 1.3 h
+18:32:19 EURUSD candles 2502/4461 {'ConnectionError': 24, 'http 503': 48, 'ok': 2502, 'ReadTimeout': 23, 'ProxyError': 3} pace 25/min, paused 37% of the time, ready in about 1.3 h
+18:33:34 EURUSD candles 2503/4461 {'ConnectionError': 24, 'http 503': 49, 'ok': 2503, 'ReadTimeout': 24, 'ProxyError': 3} pace 25/min, paused 37% of the time, ready in about 1.3 h
+18:34:50 EURUSD candles 2503/4461 {'ConnectionError': 24, 'http 503': 51, 'ok': 2503, 'ReadTimeout': 24, 'ProxyError': 3} pace 25/min, paused 38% of the time, ready in about 1.3 h
+18:35:53 EURUSD candles 2503/4461 {'ConnectionError': 24, 'http 503': 52, 'ok': 2503, 'ReadTimeout': 24, 'ProxyError': 3} pace 24/min, paused 38% of the time, ready in about 1.3 h
+18:37:00 EURUSD candles 2504/4461 {'ConnectionError': 24, 'http 503': 53, 'ok': 2504, 'ReadTimeout': 24, 'ProxyError': 3} pace 24/min, paused 38% of the time, ready in about 1.4 h
+18:38:12 EURUSD candles 2506/4461 {'ConnectionError': 24, 'http 503': 54, 'ok': 2506, 'ReadTimeout': 24, 'ProxyError': 3} pace 24/min, paused 38% of the time, ready in about 1.4 h
+18:39:42 EURUSD candles 2506/4461 {'ConnectionError': 25, 'http 503': 54, 'ok': 2506, 'ReadTimeout': 25, 'ProxyError': 3} pace 24/min, paused 38% of the time, ready in about 1.4 h
+18:41:12 EURUSD candles 2506/4461 {'ConnectionError': 26, 'http 503': 54, 'ok': 2506, 'ReadTimeout': 26, 'ProxyError': 3} pace 23/min, paused 39% of the time, ready in about 1.4 h
+18:42:43 EURUSD candles 2506/4461 {'ConnectionError': 26, 'http 503': 54, 'ok': 2506, 'ReadTimeout': 28, 'ProxyError': 3} pace 23/min, paused 39% of the time, ready in about 1.4 h
+18:43:43 EURUSD candles 2554/4461 {'ConnectionError': 26, 'http 503': 54, 'ok': 2554, 'ReadTimeout': 29, 'ProxyError': 3} pace 23/min, paused 39% of the time, ready in about 1.4 h
+18:45:11 EURUSD candles 2606/4461 {'ConnectionError': 27, 'http 503': 56, 'ok': 2606, 'ReadTimeout': 29, 'ProxyError': 3} pace 23/min, paused 39% of the time, ready in about 1.3 h
+18:46:16 EURUSD candles 2607/4461 {'ConnectionError': 27, 'http 503': 58, 'ok': 2607, 'ReadTimeout': 29, 'ProxyError': 3} pace 23/min, paused 40% of the time, ready in about 1.3 h
+18:47:23 EURUSD candles 2612/4461 {'ConnectionError': 27, 'http 503': 58, 'ok': 2612, 'ReadTimeout': 29, 'ProxyError': 3} pace 23/min, paused 39% of the time, ready in about 1.3 h
+18:48:31 EURUSD candles 2615/4461 {'ConnectionError': 27, 'http 503': 58, 'ok': 2615, 'ReadTimeout': 29, 'ProxyError': 3} pace 23/min, paused 39% of the time, ready in about 1.4 h
+18:49:45 EURUSD candles 2618/4461 {'ConnectionError': 27, 'http 503': 59, 'ok': 2618, 'ReadTimeout': 29, 'ProxyError': 3} pace 22/min, paused 39% of the time, ready in about 1.4 h
+18:51:15 EURUSD candles 2618/4461 {'ConnectionError': 28, 'http 503': 59, 'ok': 2618, 'ReadTimeout': 30, 'ProxyError': 3} pace 22/min, paused 39% of the time, ready in about 1.4 h
+18:52:49 EURUSD candles 2618/4461 {'ConnectionError': 28, 'http 503': 61, 'ok': 2618, 'ReadTimeout': 30, 'ProxyError': 3} pace 22/min, paused 39% of the time, ready in about 1.4 h
+EURUSD candles: 1843 files to fetch, 2026-12-24 02:00:01 UTC
+02:01:02 EURUSD candles 2/1843 {'ReadTimeout': 1, 'ok': 2} pace 2/min, paused 16% of the time, ready in about 15.5 h
+02:02:16 EURUSD candles 8/1843 {'ReadTimeout': 1, 'ok': 8} pace 4/min, paused 7% of the time, ready in about 8.6 h
+02:03:23 EURUSD candles 12/1843 {'ReadTimeout': 1, 'ok': 12, 'http 503': 1} pace 4/min, paused 11% of the time, ready in about 8.6 h
+02:04:28 EURUSD candles 13/1843 {'ReadTimeout': 1, 'ok': 13, 'http 503': 2, 'ConnectionError': 1} pace 3/min, paused 23% of the time, ready in about 10.5 h
+02:05:42 EURUSD candles 13/1843 {'ReadTimeout': 2, 'ok': 13, 'http 503': 3, 'ConnectionError': 1} pace 2/min, paused 35% of the time, ready in about 13.4 h
+02:06:43 EURUSD candles 110/1843 {'ReadTimeout': 2, 'ok': 110, 'http 503': 4, 'ConnectionError': 1} pace 16/min, paused 37% of the time, ready in about 1.8 h
+02:08:25 EURUSD candles 114/1843 {'ReadTimeout': 3, 'ok': 114, 'http 503': 4, 'ConnectionError': 1} pace 14/min, paused 32% of the time, ready in about 2.1 h
+02:09:25 EURUSD candles 114/1843 {'ReadTimeout': 5, 'ok': 114, 'http 503': 4, 'ConnectionError': 1} pace 12/min, paused 34% of the time, ready in about 2.4 h
+02:10:40 EURUSD candles 119/1843 {'ReadTimeout': 5, 'ok': 119, 'http 503': 4, 'ConnectionError': 1} pace 11/min, paused 30% of the time, ready in about 2.6 h
+02:11:47 EURUSD candles 123/1843 {'ReadTimeout': 5, 'ok': 123, 'http 503': 4, 'ConnectionError': 1} pace 10/min, paused 27% of the time, ready in about 2.7 h
+02:12:50 EURUSD candles 123/1843 {'ReadTimeout': 5, 'ok': 123, 'http 503': 5, 'ConnectionError': 2} pace 10/min, paused 31% of the time, ready in about 3.0 h
+02:14:14 EURUSD candles 123/1843 {'ReadTimeout': 5, 'ok': 123, 'http 503': 6, 'ConnectionError': 3} pace 9/min, paused 35% of the time, ready in about 3.3 h
+02:15:20 EURUSD candles 124/1843 {'ReadTimeout': 5, 'ok': 124, 'http 503': 7, 'ConnectionError': 3} pace 8/min, paused 36% of the time, ready in about 3.5 h
+02:16:21 EURUSD candles 124/1843 {'ReadTimeout': 5, 'ok': 124, 'http 503': 9, 'ConnectionError': 3} pace 8/min, paused 40% of the time, ready in about 3.8 h
+02:17:22 EURUSD candles 130/1843 {'ReadTimeout': 5, 'ok': 130, 'http 503': 9, 'ConnectionError': 3} pace 7/min, paused 38% of the time, ready in about 3.8 h
+02:18:26 EURUSD candles 136/1843 {'ReadTimeout': 5, 'ok': 136, 'http 503': 9, 'ConnectionError': 3} pace 7/min, paused 35% of the time, ready in about 3.9 h
+02:19:29 EURUSD candles 140/1843 {'ReadTimeout': 5, 'ok': 140, 'http 503': 9, 'ConnectionError': 3} pace 7/min, paused 33% of the time, ready in about 3.9 h
+02:20:39 EURUSD candles 143/1843 {'ReadTimeout': 5, 'ok': 143, 'http 503': 10, 'ConnectionError': 3} pace 7/min, paused 34% of the time, ready in about 4.1 h
+02:21:53 EURUSD candles 143/1843 {'ReadTimeout': 5, 'ok': 143, 'http 503': 11, 'ConnectionError': 4} pace 7/min, paused 37% of the time, ready in about 4.3 h
+02:23:16 EURUSD candles 243/1843 {'ReadTimeout': 5, 'ok': 243, 'http 503': 13, 'ConnectionError': 4} pace 10/min, paused 36% of the time, ready in about 2.6 h
+02:24:25 EURUSD candles 244/1843 {'ReadTimeout': 5, 'ok': 244, 'http 503': 15, 'ConnectionError': 4} pace 10/min, paused 37% of the time, ready in about 2.7 h
+02:25:32 EURUSD candles 250/1843 {'ReadTimeout': 5, 'ok': 250, 'http 503': 15, 'ConnectionError': 4} pace 10/min, paused 35% of the time, ready in about 2.7 h
+02:26:51 EURUSD candles 256/1843 {'ReadTimeout': 5, 'ok': 256, 'http 503': 15, 'ConnectionError': 4} pace 10/min, paused 34% of the time, ready in about 2.8 h
+02:27:54 EURUSD candles 260/1843 {'ReadTimeout': 5, 'ok': 260, 'http 503': 15, 'ConnectionError': 4} pace 9/min, paused 32% of the time, ready in about 2.8 h
+02:28:56 EURUSD candles 264/1843 {'ReadTimeout': 5, 'ok': 264, 'http 503': 15, 'ConnectionError': 4} pace 9/min, paused 31% of the time, ready in about 2.9 h
+02:30:10 EURUSD candles 264/1843 {'ReadTimeout': 5, 'ok': 264, 'http 503': 16, 'ConnectionError': 5} pace 9/min, paused 33% of the time, ready in about 3.0 h
+02:31:10 EURUSD candles 438/1843 {'ReadTimeout': 5, 'ok': 438, 'http 503': 16, 'ConnectionError': 5} pace 14/min, paused 32% of the time, ready in about 1.7 h
+02:32:21 EURUSD candles 465/1843 {'ReadTimeout': 5, 'ok': 465, 'http 503': 18, 'ConnectionError': 5} pace 14/min, paused 32% of the time, ready in about 1.6 h
+02:33:23 EURUSD candles 470/1843 {'ReadTimeout': 5, 'ok': 470, 'http 503': 18, 'ConnectionError': 5} pace 14/min, paused 31% of the time, ready in about 1.6 h
+02:34:24 EURUSD candles 475/1843 {'ReadTimeout': 5, 'ok': 475, 'http 503': 18, 'ConnectionError': 5} pace 14/min, paused 30% of the time, ready in about 1.7 h
+02:35:57 EURUSD candles 478/1843 {'ReadTimeout': 5, 'ok': 478, 'http 503': 19, 'ConnectionError': 6} pace 13/min, paused 31% of the time, ready in about 1.7 h
+02:37:11 EURUSD candles 478/1843 {'ReadTimeout': 5, 'ok': 478, 'http 503': 20, 'ConnectionError': 7} pace 13/min, paused 32% of the time, ready in about 1.8 h
+02:38:31 EURUSD candles 478/1843 {'ReadTimeout': 5, 'ok': 478, 'http 503': 22, 'ConnectionError': 7} pace 12/min, paused 34% of the time, ready in about 1.8 h
+02:39:31 EURUSD candles 575/1843 {'ReadTimeout': 5, 'ok': 575, 'http 503': 23, 'ConnectionError': 7} pace 15/min, paused 34% of the time, ready in about 1.5 h
+02:40:39 EURUSD candles 678/1843 {'ReadTimeout': 5, 'ok': 678, 'http 503': 25, 'ConnectionError': 7} pace 17/min, paused 34% of the time, ready in about 1.2 h
+02:41:45 EURUSD candles 683/1843 {'ReadTimeout': 5, 'ok': 683, 'http 503': 25, 'ConnectionError': 7} pace 16/min, paused 33% of the time, ready in about 1.2 h
+02:42:57 EURUSD candles 687/1843 {'ReadTimeout': 5, 'ok': 687, 'http 503': 25, 'ConnectionError': 7} pace 16/min, paused 32% of the time, ready in about 1.2 h
+02:44:23 EURUSD candles 689/1843 {'ReadTimeout': 6, 'ok': 689, 'http 503': 26, 'ConnectionError': 7} pace 16/min, paused 33% of the time, ready in about 1.2 h
+02:45:51 EURUSD candles 689/1843 {'ReadTimeout': 7, 'ok': 689, 'http 503': 26, 'ConnectionError': 8} pace 15/min, paused 34% of the time, ready in about 1.3 h
+02:46:51 EURUSD candles 778/1843 {'ReadTimeout': 7, 'ok': 778, 'http 503': 27, 'ConnectionError': 8} pace 17/min, paused 34% of the time, ready in about 1.1 h
+02:47:51 EURUSD candles 857/1843 {'ReadTimeout': 7, 'ok': 857, 'http 503': 28, 'ConnectionError': 8} pace 18/min, paused 34% of the time, ready in about 0.9 h
+02:48:52 EURUSD candles 891/1843 {'ReadTimeout': 7, 'ok': 891, 'http 503': 28, 'ConnectionError': 8} pace 18/min, paused 33% of the time, ready in about 0.9 h
+02:50:11 EURUSD candles 895/1843 {'ReadTimeout': 7, 'ok': 895, 'http 503': 28, 'ConnectionError': 8} pace 18/min, paused 32% of the time, ready in about 0.9 h
+02:51:28 EURUSD candles 901/1843 {'ReadTimeout': 7, 'ok': 901, 'http 503': 28, 'ConnectionError': 8} pace 18/min, paused 31% of the time, ready in about 0.9 h
+02:52:40 EURUSD candles 903/1843 {'ReadTimeout': 7, 'ok': 903, 'http 503': 29, 'ConnectionError': 9} pace 17/min, paused 32% of the time, ready in about 0.9 h
+02:53:49 EURUSD candles 903/1843 {'ReadTimeout': 9, 'ok': 903, 'http 503': 29, 'ConnectionError': 9} pace 17/min, paused 32% of the time, ready in about 0.9 h
+02:54:49 EURUSD candles 939/1843 {'ReadTimeout': 10, 'ok': 939, 'http 503': 29, 'ConnectionError': 9} pace 17/min, paused 32% of the time, ready in about 0.9 h
+02:56:01 EURUSD candles 1103/1843 {'ReadTimeout': 10, 'ok': 1103, 'http 503': 30, 'ConnectionError': 9} pace 20/min, paused 32% of the time, ready in about 0.6 h
+02:57:07 EURUSD candles 1105/1843 {'ReadTimeout': 10, 'ok': 1105, 'http 503': 30, 'ConnectionError': 9} pace 19/min, paused 31% of the time, ready in about 0.6 h
+02:58:11 EURUSD candles 1111/1843 {'ReadTimeout': 10, 'ok': 1111, 'http 503': 30, 'ConnectionError': 9} pace 19/min, paused 31% of the time, ready in about 0.6 h
+02:59:17 EURUSD candles 1116/1843 {'ReadTimeout': 10, 'ok': 1116, 'http 503': 30, 'ConnectionError': 9} pace 19/min, paused 30% of the time, ready in about 0.6 h
+03:00:25 EURUSD candles 1120/1843 {'ReadTimeout': 10, 'ok': 1120, 'http 503': 30, 'ConnectionError': 9} pace 19/min, paused 30% of the time, ready in about 0.6 h
+03:01:34 EURUSD candles 1123/1843 {'ReadTimeout': 10, 'ok': 1123, 'http 503': 31, 'ConnectionError': 9} pace 18/min, paused 29% of the time, ready in about 0.7 h
+03:02:35 EURUSD candles 1181/1843 {'ReadTimeout': 10, 'ok': 1181, 'http 503': 31, 'ConnectionError': 10} pace 19/min, paused 29% of the time, ready in about 0.6 h
+03:04:11 EURUSD candles 1323/1843 {'ReadTimeout': 10, 'ok': 1323, 'http 503': 33, 'ConnectionError': 10} pace 21/min, paused 29% of the time, ready in about 0.4 h
+03:05:26 EURUSD candles 1325/1843 {'ReadTimeout': 11, 'ok': 1325, 'http 503': 33, 'ConnectionError': 10} pace 20/min, paused 29% of the time, ready in about 0.4 h
+03:06:27 EURUSD candles 1331/1843 {'ReadTimeout': 11, 'ok': 1331, 'http 503': 33, 'ConnectionError': 10} pace 20/min, paused 28% of the time, ready in about 0.4 h
+03:07:28 EURUSD candles 1334/1843 {'ReadTimeout': 11, 'ok': 1334, 'http 503': 33, 'ConnectionError': 10} pace 20/min, paused 28% of the time, ready in about 0.4 h
+03:08:50 EURUSD candles 1340/1843 {'ReadTimeout': 11, 'ok': 1340, 'http 503': 33, 'ConnectionError': 10} pace 19/min, paused 27% of the time, ready in about 0.4 h
+03:10:26 EURUSD candles 1340/1843 {'ReadTimeout': 12, 'ok': 1340, 'http 503': 34, 'ConnectionError': 11} pace 19/min, paused 28% of the time, ready in about 0.4 h
+03:11:32 EURUSD candles 1440/1843 {'ReadTimeout': 12, 'ok': 1440, 'http 503': 35, 'ConnectionError': 11} pace 20/min, paused 28% of the time, ready in about 0.3 h
+03:12:34 EURUSD candles 1540/1843 {'ReadTimeout': 12, 'ok': 1540, 'http 503': 37, 'ConnectionError': 11} pace 21/min, paused 28% of the time, ready in about 0.2 h
+03:13:41 EURUSD candles 1543/1843 {'ReadTimeout': 12, 'ok': 1543, 'http 503': 37, 'ConnectionError': 11} pace 21/min, paused 28% of the time, ready in about 0.2 h
+03:14:50 EURUSD candles 1549/1843 {'ReadTimeout': 12, 'ok': 1549, 'http 503': 37, 'ConnectionError': 11} pace 21/min, paused 28% of the time, ready in about 0.2 h
+03:15:58 EURUSD candles 1554/1843 {'ReadTimeout': 12, 'ok': 1554, 'http 503': 37, 'ConnectionError': 11} pace 20/min, paused 27% of the time, ready in about 0.2 h
+03:17:35 EURUSD candles 1554/1843 {'ReadTimeout': 13, 'ok': 1554, 'http 503': 38, 'ConnectionError': 12} pace 20/min, paused 28% of the time, ready in about 0.2 h
+03:18:36 EURUSD candles 1571/1843 {'ReadTimeout': 14, 'ok': 1571, 'http 503': 38, 'ConnectionError': 12} pace 20/min, paused 28% of the time, ready in about 0.2 h
+03:19:44 EURUSD candles 1654/1843 {'ReadTimeout': 14, 'ok': 1654, 'http 503': 40, 'ConnectionError': 12} pace 21/min, paused 28% of the time, ready in about 0.2 h
+03:20:57 EURUSD candles 1655/1843 {'ReadTimeout': 14, 'ok': 1655, 'http 503': 42, 'ConnectionError': 12} pace 20/min, paused 29% of the time, ready in about 0.2 h
+03:21:59 EURUSD candles 1658/1843 {'ReadTimeout': 14, 'ok': 1658, 'http 503': 43, 'ConnectionError': 12} pace 20/min, paused 29% of the time, ready in about 0.2 h
+03:23:01 EURUSD candles 1663/1843 {'ReadTimeout': 14, 'ok': 1663, 'http 503': 43, 'ConnectionError': 12} pace 20/min, paused 29% of the time, ready in about 0.1 h
+03:24:27 EURUSD candles 1663/1843 {'ReadTimeout': 15, 'ok': 1663, 'http 503': 43, 'ConnectionError': 12, 'ProxyError': 1} pace 20/min, paused 29% of the time, ready in about 0.2 h
+03:26:05 EURUSD candles 1665/1843 {'ReadTimeout': 16, 'ok': 1665, 'http 503': 43, 'ConnectionError': 12, 'ProxyError': 1} pace 19/min, paused 29% of the time, ready in about 0.2 h
+03:27:09 EURUSD candles 1667/1843 {'ReadTimeout': 16, 'ok': 1667, 'http 503': 44, 'ConnectionError': 12, 'ProxyError': 1} pace 19/min, paused 30% of the time, ready in about 0.2 h
+03:28:32 EURUSD candles 1667/1843 {'ReadTimeout': 16, 'ok': 1667, 'http 503': 46, 'ConnectionError': 12, 'ProxyError': 1} pace 19/min, paused 30% of the time, ready in about 0.2 h
+03:29:37 EURUSD candles 1668/1843 {'ReadTimeout': 16, 'ok': 1668, 'http 503': 47, 'ConnectionError': 12, 'ProxyError': 1} pace 19/min, paused 30% of the time, ready in about 0.2 h
+03:30:40 EURUSD candles 1671/1843 {'ReadTimeout': 16, 'ok': 1671, 'http 503': 47, 'ConnectionError': 12, 'ProxyError': 1} pace 18/min, paused 30% of the time, ready in about 0.2 h
+03:31:48 EURUSD candles 1677/1843 {'ReadTimeout': 16, 'ok': 1677, 'http 503': 47, 'ConnectionError': 12, 'ProxyError': 1} pace 18/min, paused 30% of the time, ready in about 0.2 h
+03:32:51 EURUSD candles 1679/1843 {'ReadTimeout': 16, 'ok': 1679, 'http 503': 48, 'ConnectionError': 12, 'ProxyError': 1} pace 18/min, paused 30% of the time, ready in about 0.2 h
+03:34:20 EURUSD candles 1679/1843 {'ReadTimeout': 16, 'ok': 1679, 'http 503': 48, 'ConnectionError': 14, 'ProxyError': 1} pace 18/min, paused 30% of the time, ready in about 0.2 h
+03:35:36 EURUSD candles 1679/1843 {'ReadTimeout': 17, 'ok': 1679, 'http 503': 49, 'ConnectionError': 14, 'ProxyError': 1} pace 18/min, paused 31% of the time, ready in about 0.2 h
+03:36:37 EURUSD candles 1779/1843 {'ReadTimeout': 17, 'ok': 1779, 'http 503': 51, 'ConnectionError': 14, 'ProxyError': 1} pace 18/min, paused 31% of the time, ready in about 0.1 h
+03:38:15 EURUSD candles 1779/1843 {'ReadTimeout': 17, 'ok': 1779, 'http 503': 53, 'ConnectionError': 15, 'ProxyError': 1} pace 18/min, paused 32% of the time, ready in about 0.1 h
+03:39:20 EURUSD candles 1785/1843 {'ReadTimeout': 17, 'ok': 1785, 'http 503': 53, 'ConnectionError': 15, 'ProxyError': 1} pace 18/min, paused 31% of the time, ready in about 0.1 h
+03:40:24 EURUSD candles 1790/1843 {'ReadTimeout': 17, 'ok': 1790, 'http 503': 53, 'ConnectionError': 15, 'ProxyError': 1} pace 18/min, paused 31% of the time, ready in about 0.0 h
+03:41:26 EURUSD candles 1794/1843 {'ReadTimeout': 17, 'ok': 1794, 'http 503': 53, 'ConnectionError': 15, 'ProxyError': 1} pace 18/min, paused 31% of the time, ready in about 0.0 h
+03:42:42 EURUSD candles 1794/1843 {'ReadTimeout': 18, 'ok': 1794, 'http 503': 54, 'ConnectionError': 15, 'ProxyError': 1} pace 17/min, paused 31% of the time, ready in about 0.0 h
+03:43:43 EURUSD candles 1794/1843 {'ReadTimeout': 18, 'ok': 1794, 'http 503': 56, 'ConnectionError': 15, 'ProxyError': 1} pace 17/min, paused 32% of the time, ready in about 0.0 h
+03:44:47 EURUSD candles 1794/1843 {'ReadTimeout': 18, 'ok': 1794, 'http 503': 58, 'ConnectionError': 15, 'ProxyError': 1} pace 17/min, paused 33% of the time, ready in about 0.0 h
+03:45:02 EURUSD candles 1843/1843 {'ReadTimeout': 18, 'ok': 1843, 'http 503': 58, 'ConnectionError': 15, 'ProxyError': 1} pace 18/min, paused 33% of the time, ready in about 0.0 h

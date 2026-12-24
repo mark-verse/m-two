@@ -1,0 +1,24 @@
+AUDUSD check ticks: 0 files to fetch, 2026-12-23 05:51:11 UTC
+{'pair': 'AUDUSD', 'ticks_read': 136454, 'hours_checked': 44, 'hours_failed': 5, 'pass': False} [{'hour_utc': '2012-03-14 07:00', 'ticks': 3240, 'worst_difference_pips': 0.3, 'match': False}, {'hour_utc': '2013-03-12 21:00', 'ticks': 1261, 'worst_difference_pips': 0.7, 'match': False}, {'hour_utc': '2013-03-13 01:00', 'ticks': 2675, 'worst_difference_pips': 0.3, 'match': False}, {'hour_utc': '2013-03-13 07:00', 'ticks': 2583, 'worst_difference_pips': 0.5, 'match': False}]
+EURUSD check ticks: 44 files to fetch, 2026-12-23 05:51:12 UTC
+05:52:03 EURUSD check ticks 44/44 {'ConnectionError': 1, 'http 503': 1, 'ok': 44} pace 51/min, paused 44% of the time, ready in about 0.0 h
+{'pair': 'EURUSD', 'ticks_read': 186738, 'hours_checked': 44, 'hours_failed': 0, 'pass': True} []
+GBPUSD check ticks: 44 files to fetch, 2026-12-23 05:52:03 UTC
+05:52:34 GBPUSD check ticks 44/44 {'http 503': 1, 'ok': 44} pace 88/min, paused 33% of the time, ready in about 0.0 h
+{'pair': 'GBPUSD', 'ticks_read': 192221, 'hours_checked': 44, 'hours_failed': 0, 'pass': True} []
+USDJPY check ticks: 44 files to fetch, 2026-12-23 05:52:34 UTC
+05:53:38 USDJPY check ticks 1/44 {'http 503': 3, 'ok': 1} pace 1/min, paused 62% of the time, ready in about 0.8 h
+05:54:45 USDJPY check ticks 4/44 {'http 503': 4, 'ok': 4} pace 2/min, paused 47% of the time, ready in about 0.4 h
+05:55:52 USDJPY check ticks 8/44 {'http 503': 4, 'ok': 8} pace 2/min, paused 31% of the time, ready in about 0.2 h
+05:56:59 USDJPY check ticks 12/44 {'http 503': 4, 'ok': 12} pace 3/min, paused 23% of the time, ready in about 0.2 h
+05:58:28 USDJPY check ticks 13/44 {'http 503': 5, 'ok': 13, 'ReadTimeout': 1} pace 2/min, paused 34% of the time, ready in about 0.2 h
+05:59:28 USDJPY check ticks 39/44 {'http 503': 5, 'ok': 39, 'ReadTimeout': 1, 'ConnectionError': 1} pace 6/min, paused 36% of the time, ready in about 0.0 h
+05:59:30 USDJPY check ticks 44/44 {'http 503': 5, 'ok': 44, 'ReadTimeout': 1, 'ConnectionError': 1} pace 6/min, paused 36% of the time, ready in about 0.0 h
+{'pair': 'USDJPY', 'ticks_read': 172243, 'hours_checked': 44, 'hours_failed': 1, 'pass': True} [{'hour_utc': '2012-03-13 21:00', 'ticks': 740, 'worst_difference_pips': 1.1, 'match': False}]
+USDCAD check ticks: 44 files to fetch, 2026-12-23 05:59:30 UTC
+05:59:49 USDCAD check ticks 44/44 {'ok': 44} pace 138/min, paused 0% of the time, ready in about 0.0 h
+{'pair': 'USDCAD', 'ticks_read': 142740, 'hours_checked': 44, 'hours_failed': 0, 'pass': True} []
+NZDUSD check ticks: 44 files to fetch, 2026-12-23 05:59:49 UTC
+06:00:55 NZDUSD check ticks 0/44 {'http 503': 3} pace 0/min, paused 60% of the time, ready in about 0.8 h
+06:02:17 NZDUSD check ticks 1/44 {'http 503': 5, 'ok': 1} pace 0/min, paused 61% of the time, ready in about 1.8 h
+06:03:24 NZDUSD check ticks 6/44 {'http 503': 5, 'ok': 6} pace 2/min, paused 42% of the time, ready in about 0.4 h

@@ -1,0 +1,95 @@
+data 2012-01-02 to 2022-05-31, 52 settings, code 57fe52506d1e
+[
+ {
+  "mode": "no daily target",
+  "row": {
+   "trades": 296,
+   "bets": 294,
+   "net_usd": 74.69,
+   "profit_factor": 1.2109,
+   "max_drawdown_usd": 33.99,
+   "max_drawdown_pct": 3.37,
+   "hit_820": false,
+   "score": 2.1973,
+   "too_big_share": 0.4762,
+   "result": "ok"
+  },
+  "stress": {
+   "trades": 288,
+   "bets": 286,
+   "net_usd": 45.11,
+   "profit_factor": 1.1259,
+   "max_drawdown_usd": 34.71,
+   "max_drawdown_pct": 3.44,
+   "hit_820": false,
+   "score": 1.2996,
+   "too_big_share": 0.4884,
+   "result": "ok"
+  },
+  "score_2015_2018": 0.6785577424060677,
+  "score_2019_2022": 2.0104618925166062,
+  "gates": true
+ },
+ {
+  "mode": "close all at +1%",
+  "row": {
+   "trades": 297,
+   "bets": 295,
+   "net_usd": 78.14,
+   "profit_factor": 1.2198,
+   "max_drawdown_usd": 33.99,
+   "max_drawdown_pct": 3.37,
+   "hit_820": false,
+   "score": 2.2987,
+   "too_big_share": 0.475,
+   "result": "ok"
+  },
+  "stress": {
+   "trades": 288,
+   "bets": 286,
+   "net_usd": 40.95,
+   "profit_factor": 1.1143,
+   "max_drawdown_usd": 34.71,
+   "max_drawdown_pct": 3.44,
+   "hit_820": false,
+   "score": 1.1796,
+   "too_big_share": 0.4884,
+   "result": "ok"
+  },
+  "score_2015_2018": 0.6662233166387125,
+  "score_2019_2022": 2.1610633421473513,
+  "gates": true,
+  "replaces_default": false
+ },
+ {
+  "mode": "no new trades after +1%",
+  "row": {
+   "trades": 296,
+   "bets": 294,
+   "net_usd": 74.69,
+   "profit_factor": 1.2109,
+   "max_drawdown_usd": 33.99,
+   "max_drawdown_pct": 3.37,
+   "hit_820": false,
+   "score": 2.1973,
+   "too_big_share": 0.4762,
+   "result": "ok"
+  },
+  "stress": {
+   "trades": 288,
+   "bets": 286,
+   "net_usd": 45.11,
+   "profit_factor": 1.1259,
+   "max_drawdown_usd": 34.71,
+   "max_drawdown_pct": 3.44,
+   "hit_820": false,
+   "score": 1.2996,
+   "too_big_share": 0.4884,
+   "result": "ok"
+  },
+  "score_2015_2018": 0.6785577424060677,
+  "score_2019_2022": 2.0104618925166062,
+  "gates": true,
+  "replaces_default": false
+ }
+]

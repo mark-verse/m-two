@@ -1,0 +1,273 @@
+{
+ "pair": "GBPUSD",
+ "ticks_read": 192221,
+ "hours_checked": 44,
+ "hours_failed": 0,
+ "pass": true,
+ "hours": [
+  {
+   "hour_utc": "2012-03-13 21:00",
+   "ticks": 705,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2012-03-14 01:00",
+   "ticks": 1571,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2012-03-14 07:00",
+   "ticks": 3158,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2012-03-14 13:00",
+   "ticks": 4952,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2013-03-12 21:00",
+   "ticks": 1679,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2013-03-13 01:00",
+   "ticks": 1242,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2013-03-13 07:00",
+   "ticks": 4184,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2013-03-13 13:00",
+   "ticks": 7017,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2014-03-11 21:00",
+   "ticks": 534,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2014-03-12 01:00",
+   "ticks": 1171,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2014-03-12 07:00",
+   "ticks": 1931,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2014-03-12 13:00",
+   "ticks": 3210,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2015-03-10 21:00",
+   "ticks": 3026,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2015-03-11 01:00",
+   "ticks": 3974,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2015-03-11 07:00",
+   "ticks": 6204,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2015-03-11 13:00",
+   "ticks": 8472,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2016-03-15 21:00",
+   "ticks": 2195,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2016-03-16 01:00",
+   "ticks": 3552,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2016-03-16 07:00",
+   "ticks": 5700,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2016-03-16 13:00",
+   "ticks": 8080,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2017-03-14 21:00",
+   "ticks": 2305,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2017-03-15 01:00",
+   "ticks": 2230,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2017-03-15 07:00",
+   "ticks": 5302,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2017-03-15 13:00",
+   "ticks": 4422,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2018-03-13 21:00",
+   "ticks": 1738,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2018-03-14 01:00",
+   "ticks": 3113,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2018-03-14 07:00",
+   "ticks": 3312,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2018-03-14 13:00",
+   "ticks": 6312,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2019-03-12 21:00",
+   "ticks": 3302,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2019-03-13 01:00",
+   "ticks": 1924,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2019-03-13 07:00",
+   "ticks": 9764,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2019-03-13 13:00",
+   "ticks": 13508,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2020-03-10 21:00",
+   "ticks": 1418,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2020-03-11 01:00",
+   "ticks": 2801,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2020-03-11 07:00",
+   "ticks": 13408,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2020-03-11 13:00",
+   "ticks": 11128,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2021-03-09 22:00",
+   "ticks": 1139,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2021-03-10 02:00",
+   "ticks": 3049,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2021-03-10 08:00",
+   "ticks": 4636,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2021-03-10 14:00",
+   "ticks": 8855,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2022-03-15 21:00",
+   "ticks": 1116,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2022-03-16 01:00",
+   "ticks": 4637,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2022-03-16 07:00",
+   "ticks": 4496,
+   "worst_difference_pips": 0.0,
+   "match": true
+  },
+  {
+   "hour_utc": "2022-03-16 13:00",
+   "ticks": 5749,
+   "worst_difference_pips": 0.0,
+   "match": true
+  }
+ ]
+}

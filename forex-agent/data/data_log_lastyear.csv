@@ -1,0 +1,2 @@
+source,pair,first_utc,last_utc,files,empty_files,rows,download_date_utc,missing_periods_over_1h_not_weekend,sha256_of_raw_files
+"Dukascopy datafeed, one-minute BID and ASK candle files",EURUSD,2025-12-18 00:00:00,2026-12-18 21:59:00,628,0,373068,2026-12-24,2025-12-25 07:58 to 2025-12-25 22:04; 2025-12-31 21:59 to 2026-01-01 22:04,6d6209fc9ad0c4a427c71e1ac4b003a626872c7c69bf7f2641172e87eda086da

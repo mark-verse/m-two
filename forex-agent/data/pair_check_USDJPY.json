@@ -1,0 +1,20 @@
+{
+ "pair": "USDJPY",
+ "candles": "H1",
+ "h4_expected": 16206,
+ "h4_missing": 0,
+ "h4_missing_share": 0.0,
+ "h4_missing_list": [],
+ "h1_expected": 64824,
+ "h1_missing": 4,
+ "h1_missing_share": 6e-05,
+ "h1_missing_list": [
+  "2012-01-06 23:00",
+  "2012-01-13 23:00",
+  "2012-01-20 23:00",
+  "2012-01-27 23:00"
+ ],
+ "removed_share": 0.0,
+ "removed_share_ok": true,
+ "pass": true
+}

@@ -1,0 +1,14 @@
+[
+ {
+  "url": "https://stats.bis.org/api/v1/data/WS_CBPOL/D.US+XM+GB+JP+AU+CA+NZ/all?startPeriod=2011-12-01&format=csv",
+  "utc": "2026-12-23T02:07:55+00:00",
+  "rows": 31871,
+  "sha256": "0674b52e447110c2e705cc2170ffaa87e18ff96dc0fa48f83f00647ecac2b2fc"
+ },
+ {
+  "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?startPeriod=2011-12-01&format=csvdata",
+  "utc": "2026-12-23T02:08:04+00:00",
+  "rows": 5502,
+  "sha256": "f5a912ccceaa6d0ba6efcd7133b18b3fb2c4f1c60a4637d77204201c736c3e6c"
+ }
+]

@@ -1,0 +1,300 @@
+{
+ "rule": [
+  "B",
+  {
+   "k": 1.5,
+   "stop": 0.75,
+   "last": 14
+  }
+ ],
+ "window": [
+  "2022-06-10",
+  "2026-12-18"
+ ],
+ "D": 0.1316,
+ "runs": {
+  "as run": {
+   "normal": {
+    "trades": 204,
+    "bets": 204,
+    "net": 36.2283754597056,
+    "profit_factor": 1.162777796540935,
+    "dd_usd": 39.93358692212428,
+    "dd_pct": 0.03715218143864057,
+    "hit820": false,
+    "t": 0.6549876930608848,
+    "shuffled_dd": 0.05849310364337157,
+    "by_pair": {
+     "AUDUSD": -2.43362500000189,
+     "EURUSD": -29.582124999995397,
+     "GBPUSD": -1.9966249999993617,
+     "NZDUSD": 15.990249999998507,
+     "USDCAD": -10.350525276851158,
+     "USDJPY": 64.60102573655772
+    },
+    "pair_trades": {
+     "AUDUSD": 53,
+     "EURUSD": 35,
+     "GBPUSD": 4,
+     "NZDUSD": 51,
+     "USDCAD": 35,
+     "USDJPY": 26
+    },
+    "best_pair": "USDJPY",
+    "pf_without_best_pair": 0.8573969524191423,
+    "pf_without_best_5": 0.7724370625204787,
+    "by_half_year": {
+     "2023 H1": 7.7499999999998845,
+     "2023 H2": 2.6258511067749986,
+     "2024 H1": 13.390128655460325,
+     "2024 H2": -10.151298695379442,
+     "2025 H1": 9.45465992619374,
+     "2025 H2": -5.22283295204795,
+     "2026 H1": 19.58395790438111,
+     "2026 H2": -1.20209048567426
+    },
+    "trading_days": 1178,
+    "net_per_day": 0.03075413876036129,
+    "mean_day": 3.1382400253343393e-05,
+    "days_at_1pct": 4,
+    "worst_day": -0.007130516001082721,
+    "signals": 634,
+    "too_big": 267,
+    "too_big_share": 0.42113564668769715,
+    "fragile": [
+     "one half-year made over half the net profit",
+     "profit factor without the best pair is below 1.00",
+     "profit factor without the 5 best trades is below 1.00"
+    ]
+   },
+   "big": {
+    "trades": 358,
+    "bets": 356,
+    "net": 5644.224158012978,
+    "profit_factor": 1.1136674939781235,
+    "dd_usd": 5844.546730981398,
+    "dd_pct": 0.0525070191902358,
+    "hit820": false,
+    "t": 0.7170968903068379,
+    "shuffled_dd": 0.09272745756732316,
+    "by_pair": {
+     "AUDUSD": -165.46462500029708,
+     "EURUSD": 1829.1125000009233,
+     "GBPUSD": -3416.466124999542,
+     "NZDUSD": 121.46587499979069,
+     "USDCAD": 223.55274944861148,
+     "USDJPY": 7052.023783563628
+    },
+    "pair_trades": {
+     "AUDUSD": 67,
+     "EURUSD": 62,
+     "GBPUSD": 50,
+     "NZDUSD": 46,
+     "USDCAD": 36,
+     "USDJPY": 97
+    },
+    "best_pair": "USDJPY",
+    "pf_without_best_pair": 0.9608906324011215,
+    "pf_without_best_5": 0.8825288349581301,
+    "by_half_year": {
+     "2022 H1": 662.3720533268408,
+     "2022 H2": 237.59077743504156,
+     "2023 H1": -1621.4831542869674,
+     "2023 H2": 2259.9006045659444,
+     "2024 H1": 925.6356954981283,
+     "2024 H2": -2416.6830582465554,
+     "2025 H1": 2160.612141399585,
+     "2025 H2": 698.5193679704151,
+     "2026 H1": 2754.416365220308,
+     "2026 H2": -16.656634869626203
+    },
+    "trading_days": 1178,
+    "net_per_day": 4.7913617640178074,
+    "mean_day": 4.932458175610348e-05,
+    "days_at_1pct": 7,
+    "worst_day": -0.009946602209786826,
+    "signals": 634,
+    "too_big": 0,
+    "too_big_share": 0.0,
+    "fragile": [
+     "profit factor without the best pair is below 1.00",
+     "profit factor without the 5 best trades is below 1.00"
+    ]
+   },
+   "stress_net": 7.744596973828266,
+   "big_stress_net": 1753.7480069709272,
+   "wrong_clocks_beaten": 197,
+   "total_bets": 498,
+   "years": {
+    "2026 $1,000": {
+     "trades": 72,
+     "net": 18.381867418706847,
+     "percent": 0.018059567207324424,
+     "profit_factor": 1.2226286834333977
+    },
+    "2026 $100,000": {
+     "trades": 90,
+     "net": 2737.7597303506805,
+     "percent": 0.026604351296853453,
+     "profit_factor": 1.2031624646587296
+    },
+    "2025 $1,000": {
+     "trades": 39,
+     "net": 4.231826974145788,
+     "percent": 0.004174985873025928,
+     "profit_factor": 1.0918720466598377
+    },
+    "2025 $100,000": {
+     "trades": 71,
+     "net": 2859.1315093700005,
+     "percent": 0.028577788392470445,
+     "profit_factor": 1.301507807224081
+    }
+   },
+   "demo_worthy_bars": false,
+   "proven_bars": false
+  },
+  "exits worsened by 0.1316 pips": {
+   "normal": {
+    "trades": 204,
+    "bets": 204,
+    "net": 33.79322560822766,
+    "profit_factor": 1.1509428768824963,
+    "dd_usd": 40.34136373457045,
+    "dd_pct": 0.037602195075861294,
+    "hit820": false,
+    "t": 0.6092181514627959,
+    "shuffled_dd": 0.059581650200386256,
+    "by_pair": {
+     "AUDUSD": -3.131104999999587,
+     "EURUSD": -30.04272500000054,
+     "GBPUSD": -2.049264999999854,
+     "NZDUSD": 15.319090000000724,
+     "USDCAD": -10.683728741489297,
+     "USDJPY": 64.38095934971957
+    },
+    "pair_trades": {
+     "AUDUSD": 53,
+     "EURUSD": 35,
+     "GBPUSD": 4,
+     "NZDUSD": 51,
+     "USDCAD": 35,
+     "USDJPY": 26
+    },
+    "best_pair": "USDJPY",
+    "pf_without_best_pair": 0.8471982813528981,
+    "pf_without_best_5": 0.7631091935770901,
+    "by_half_year": {
+     "2023 H1": 7.68419999999988,
+     "2023 H2": 2.376317034839847,
+     "2024 H1": 13.045369312571475,
+     "2024 H2": -10.609711694560106,
+     "2025 H1": 9.272999966087186,
+     "2025 H2": -5.503144828535007,
+     "2026 H1": 19.29318840539314,
+     "2026 H2": -1.7659925875654028
+    },
+    "trading_days": 1178,
+    "net_per_day": 0.028686948733639778,
+    "mean_day": 2.938828627320249e-05,
+    "days_at_1pct": 4,
+    "worst_day": -0.007161909259490562,
+    "signals": 634,
+    "too_big": 267,
+    "too_big_share": 0.42113564668769715,
+    "fragile": [
+     "one half-year made over half the net profit",
+     "profit factor without the best pair is below 1.00",
+     "profit factor without the 5 best trades is below 1.00"
+    ]
+   },
+   "big": {
+    "trades": 358,
+    "bets": 356,
+    "net": 5274.752034376041,
+    "profit_factor": 1.1059951199702982,
+    "dd_usd": 5871.495393298115,
+    "dd_pct": 0.052910794482315816,
+    "hit820": false,
+    "t": 0.6666951122353014,
+    "shuffled_dd": 0.09403077312033993,
+    "by_pair": {
+     "AUDUSD": -252.89596499996196,
+     "EURUSD": 1769.4163899999653,
+     "GBPUSD": -3469.1962450000283,
+     "NZDUSD": 61.30676500003676,
+     "USDCAD": 173.4260457057963,
+     "USDJPY": 6992.695043670412
+    },
+    "pair_trades": {
+     "AUDUSD": 67,
+     "EURUSD": 62,
+     "GBPUSD": 50,
+     "NZDUSD": 46,
+     "USDCAD": 36,
+     "USDJPY": 97
+    },
+    "best_pair": "USDJPY",
+    "pf_without_best_pair": 0.9524054701810333,
+    "pf_without_best_5": 0.8754698552069156,
+    "by_half_year": {
+     "2022 H1": 660.3473004465743,
+     "2022 H2": 205.80006037858777,
+     "2023 H1": -1650.6402209398416,
+     "2023 H2": 2219.8457051119763,
+     "2024 H1": 889.9999040808789,
+     "2024 H2": -2474.2714934530222,
+     "2025 H1": 2129.0917429311135,
+     "2025 H2": 648.7239264398281,
+     "2026 H1": 2719.8097257187424,
+     "2026 H2": -73.95461633861618
+    },
+    "trading_days": 1178,
+    "net_per_day": 4.4777181955654,
+    "mean_day": 4.6357140693471945e-05,
+    "days_at_1pct": 7,
+    "worst_day": -0.009961631635824753,
+    "signals": 634,
+    "too_big": 0,
+    "too_big_share": 0.0,
+    "fragile": [
+     "one half-year made over half the net profit",
+     "profit factor without the best pair is below 1.00",
+     "profit factor without the 5 best trades is below 1.00"
+    ]
+   },
+   "stress_net": 5.3514483033144415,
+   "big_stress_net": 1355.1405951396591,
+   "wrong_clocks_beaten": 197,
+   "total_bets": 498,
+   "years": {
+    "2026 $1,000": {
+     "trades": 72,
+     "net": 17.52719581782773,
+     "percent": 0.017246661114356722,
+     "profit_factor": 1.2110216120305968
+    },
+    "2026 $100,000": {
+     "trades": 90,
+     "net": 2645.855109380128,
+     "percent": 0.025780800424209917,
+     "profit_factor": 1.1962019171302245
+    },
+    "2025 $1,000": {
+     "trades": 39,
+     "net": 3.769855137552182,
+     "percent": 0.0037233277832824864,
+     "profit_factor": 1.0814199521864252
+    },
+    "2025 $100,000": {
+     "trades": 71,
+     "net": 2777.8156693709416,
+     "percent": 0.02781958527078503,
+     "profit_factor": 1.2923766994473498
+    }
+   },
+   "demo_worthy_bars": false,
+   "proven_bars": false
+  }
+ }
+}

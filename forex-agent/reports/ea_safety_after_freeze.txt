@@ -1,0 +1,76 @@
+prices: AUDUSD, EURUSD, GBPUSD, NZDUSD, USDCAD, USDJPY 2012-01-02 to 2012-12-28 recorded hourly candles
+SHIPPED B 1.5 0.75 14 0
+PASS plain run opens trades, every one with a stop (19 trades)
+PASS a stop is never moved away
+PASS one line a day in the daily report (259 finished days + title, 260 days of prices)
+PASS restart every 37 hours: same trades as without restarts
+PASS terminal dies right after an order was filled, 3 times: same trades, none doubled
+PASS reply lost although the order was filled: same trades, none doubled
+PASS order lost before it reached the market: waits a minute, then one new try
+PASS refused twice (new price), filled on the third try
+PASS refused for good: signal dropped, one alert, no repeated orders (18 of 19 trades)
+PASS   the owner is told
+PASS a trade without a stop is found: closed at once
+PASS daily loss limit goes off on real price moves
+PASS   own trades are closed at once
+PASS   no new trade until the next server day
+PASS   trading goes on the next day (10 later trades)
+-- demo account with 1000 USD
+PASS total stop goes off on real price moves
+PASS   own trades are closed at once
+PASS   no trade in the next 500 hours
+PASS   still stopped after a restart (refuses to start)
+PASS   still stopped after all its files were deleted
+PASS   a drill afterwards does not lift the real total stop
+-- demo account with 10000 USD
+PASS total stop goes off on real price moves
+PASS   own trades are closed at once
+PASS   no trade in the next 500 hours
+PASS   still stopped after a restart (total stop kept)
+PASS   still stopped after all its files were deleted
+PASS   a drill afterwards does not lift the real total stop
+PASS +1% option 1: closes all, no new trade that day
+PASS +1% option 2: keeps trades, no new trade that day
+PASS no connection for 100 hours: no order is sent, trading goes on afterwards
+PASS   the owner is told
+PASS a trade closed by hand pauses the agent
+PASS   the pause survives a restart
+PASS   ResumeNow lifts it
+PASS STOP button: closes all and pauses
+PASS   still paused after a restart
+PASS STOP button while the broker refuses to close: tried again until closed
+PASS STOP from the phone (a pending order placed by hand): closes all and pauses
+PASS wrong account number: refuses to start
+PASS real-money account: refuses to start
+PASS account not in dollars: refuses to start
+PASS risk above 0.5% typed in: refuses to start
+PASS broker clock 2 hours off: no trade, owner told
+PASS broker changes the contract size: no new trade
+PASS Algo Trading switched off: no trade until it is on again
+PASS F7 without a change, half way: same trades
+PASS chart period changed every 37 hours: same trades
+PASS F7, wrong account number: refuses to go on
+PASS F7, risk above 0.5%: refuses to go on
+PASS F7 to the test trade: one trade
+PASS F7 to the rejected order: two refusals, then a second trade
+PASS F7 to the lost reply: exactly one more trade
+PASS F7 to the total stop: closed and stopped
+PASS   F7 to no drill: cleared, limit back at 820
+PASS F7 to the daily loss limit: closed
+PASS   F7 to no drill: limit back at 2%
+PASS F7 does not lift a pause by itself
+PASS   F7 with ResumeNow lifts it
+PASS F7 after a real total stop: the stop went off first (equity -248)
+PASS   F7 to no drill does not lift it
+PASS   no trade in the next 500 hours
+PASS drill, test trade: one 0.01 lot EURUSD trade with a stop
+PASS drill, daily loss limit: trade closed
+PASS drill, rejected order: two refusals, then one trade
+PASS drill, lost reply: exactly one trade
+PASS drill, total stop: trade closed, agent stopped
+PASS   a normal restart clears the drill
+PASS never more than 2 trades, never 2 in one pair (all runs above) (most open at once: 1)
+TOTAL 68 passed, 0 failed
+
+
+PASS the rule in Frozen.mqh is the rule in the lock log: [('B', 1.5, 0.75, 14.0, 0.0)]

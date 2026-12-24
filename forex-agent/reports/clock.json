@@ -1,0 +1,256 @@
+{
+ "round": 1,
+ "candles": "M1",
+ "pairs_used": [
+  "EURUSD"
+ ],
+ "code": "57fe52506d1e",
+ "candles_outside_weekdays": {
+  "candles_outside_weekdays": {
+   "EURUSD": 0
+  }
+ },
+ "strategies": [
+  {
+   "strategy": "C",
+   "picks": {
+    "2015": {
+     "setting": {
+      "legs": "both",
+      "stop_pips": 40
+     },
+     "score": 2.602
+    },
+    "2016": {
+     "setting": {
+      "legs": "both",
+      "stop_pips": 40
+     },
+     "score": 3.633
+    },
+    "2017": {
+     "setting": {
+      "legs": "both",
+      "stop_pips": 40
+     },
+     "score": 4.227
+    },
+    "2018": {
+     "setting": {
+      "legs": "both",
+      "stop_pips": 40
+     },
+     "score": 4.706
+    },
+    "2019": {
+     "setting": {
+      "legs": "both",
+      "stop_pips": 40
+     },
+     "score": 4.584
+    },
+    "2020": {
+     "setting": {
+      "legs": "both",
+      "stop_pips": 40
+     },
+     "score": 3.121
+    },
+    "2021": {
+     "setting": {
+      "legs": "both",
+      "stop_pips": 40
+     },
+     "score": 2.791
+    },
+    "2022": {
+     "setting": {
+      "legs": "both",
+      "stop_pips": 40
+     },
+     "score": 2.4
+    }
+   },
+   "picks_k": {
+    "2015": 1,
+    "2016": 1,
+    "2017": 1,
+    "2018": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1
+   },
+   "row": {
+    "trades": 3848,
+    "bets": 3848,
+    "net_usd": 50.57,
+    "profit_factor": 1.0128,
+    "max_drawdown_usd": 247.61,
+    "max_drawdown_pct": 19.23,
+    "hit_820": false,
+    "score": 0.2042,
+    "too_big_share": 0.0,
+    "result": "ok"
+   },
+   "stress": {
+    "trades": 3478,
+    "bets": 3478,
+    "net_usd": -176.55,
+    "profit_factor": 0.952,
+    "max_drawdown_usd": 353.61,
+    "max_drawdown_pct": 30.06,
+    "hit_820": false,
+    "score": -0.4993,
+    "too_big_share": 0.0,
+    "result": "ok"
+   },
+   "ledgerA": {
+    "trades": 3848,
+    "bets": 3848,
+    "net_usd": 4029.24,
+    "profit_factor": 1.0069,
+    "max_drawdown_usd": 37613.26,
+    "max_drawdown_pct": 26.82,
+    "hit_820": false,
+    "score": 0.1071,
+    "too_big_share": 0.0,
+    "result": "ok"
+   },
+   "G": 60.73524130700929,
+   "wrong_clock_beaten": 179,
+   "yearly": {
+    "2015": 100.56,
+    "2016": 77.44,
+    "2017": 48.91,
+    "2018": -12.41,
+    "2019": -58.43,
+    "2020": -8.31,
+    "2021": -12.47,
+    "2022": -84.72
+   },
+   "positive_years": 3,
+   "skips": {
+    "too_big": 0,
+    "blocked": 0,
+    "open_limit": 0,
+    "room": 0,
+    "leverage_cut_to_zero": 0,
+    "rearm": 0,
+    "spread": 3
+   },
+   "signals": 3851,
+   "no_price": 15,
+   "final": {
+    "k": 1,
+    "setting": {
+     "legs": "both",
+     "stop_pips": 40
+    },
+    "score": 1.2286561368021538
+   },
+   "monthly": [
+    8.91,
+    8.04,
+    8.84,
+    -22.61,
+    -0.96,
+    32.07,
+    -16.95,
+    17.4,
+    56.28,
+    -41.86,
+    24.62,
+    26.7762,
+    37.79,
+    39.87,
+    41.41,
+    -14.84,
+    -17.55,
+    -6.29,
+    -9.14,
+    -19.36,
+    -6.27,
+    11.2,
+    12.81,
+    7.81,
+    28.8,
+    -4.45,
+    -5.57,
+    1.89,
+    -25.4,
+    11.3,
+    23.54,
+    23.64,
+    -13.99,
+    5.71,
+    2.16,
+    1.2822,
+    -33.55,
+    13.84,
+    14.58,
+    16.11,
+    42.3,
+    -34.29,
+    5.71,
+    -16.63,
+    -8.87,
+    7.36,
+    -2.49,
+    -16.48,
+    11.02,
+    -7.79,
+    13.81,
+    -11.7,
+    -10.21,
+    -16.08,
+    3.96,
+    -11.47,
+    -2.04,
+    -19.91,
+    -1.55,
+    -6.4676,
+    8.31,
+    -7.62,
+    71.34,
+    4.01,
+    -29.63,
+    -2.73,
+    -22.74,
+    1.62,
+    2.51,
+    -17.82,
+    -9.26,
+    -6.3,
+    18.79,
+    -2.14,
+    18.57,
+    4.75,
+    -26.49,
+    -5.1,
+    -1.63,
+    -5.63,
+    -5.6,
+    -11.89,
+    2.72,
+    1.18,
+    0.38,
+    -23.52,
+    -39.1,
+    -12.76,
+    -9.72
+   ],
+   "gates": {
+    "1 at least 200 bets": true,
+    "2 net profit above 0": true,
+    "3 drawdown under 20%, 820 not hit": true,
+    "4 stress profit above 0, 820 not hit": false,
+    "5 beats 198 of 200 wrong clocks": false,
+    "final setting exists": true
+   },
+   "qualifies": false
+  }
+ ],
+ "ranking": [],
+ "pairs": []
+}

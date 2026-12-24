@@ -1,0 +1,887 @@
+EURUSD check ticks: 0 files to fetch, 2026-12-23 06:04:19 UTC
+GBPUSD check ticks: 0 files to fetch, 2026-12-23 06:04:19 UTC
+USDJPY check ticks: 0 files to fetch, 2026-12-23 06:04:19 UTC
+USDCAD check ticks: 0 files to fetch, 2026-12-23 06:04:19 UTC
+NZDUSD check ticks: 33 files to fetch, 2026-12-23 06:04:19 UTC
+06:05:44 NZDUSD check ticks 0/33 {'ReadTimeout': 2, 'ConnectionError': 1} pace 0/min, paused 47% of the time, ready in about 0.8 h
+06:07:02 NZDUSD check ticks 0/33 {'ReadTimeout': 2, 'ConnectionError': 3} pace 0/min, paused 55% of the time, ready in about 1.5 h
+06:07:52 NZDUSD check ticks 33/33 {'ReadTimeout': 2, 'ConnectionError': 3, 'http 503': 1, 'ok': 33} pace 9/min, paused 57% of the time, ready in about 0.0 h
+AUDUSD check ticks: 0 files to fetch, 2026-12-23 06:07:52 UTC
+check days: 735 files to fetch, 2026-12-23 06:07:52 UTC
+06:09:05 check days 100/735 {'ok': 100, 'http 503': 2} pace 82/min, paused 31% of the time, ready in about 0.1 h
+06:10:26 check days 100/735 {'ok': 100, 'http 503': 5} pace 39/min, paused 58% of the time, ready in about 0.3 h
+06:11:29 check days 105/735 {'ok': 105, 'http 503': 5} pace 29/min, paused 42% of the time, ready in about 0.4 h
+EURUSD check ticks: 0 files to fetch, 2026-12-23 06:12:05 UTC
+GBPUSD check ticks: 0 files to fetch, 2026-12-23 06:12:05 UTC
+USDJPY check ticks: 0 files to fetch, 2026-12-23 06:12:05 UTC
+USDCAD check ticks: 0 files to fetch, 2026-12-23 06:12:05 UTC
+NZDUSD check ticks: 0 files to fetch, 2026-12-23 06:12:05 UTC
+AUDUSD check ticks: 0 files to fetch, 2026-12-23 06:12:05 UTC
+check days: 628 files to fetch, 2026-12-23 06:12:05 UTC
+06:13:28 check days 0/628 {'ReadTimeout': 1, 'ConnectionError': 2} pace 0/min, paused 48% of the time, ready in about 14.4 h
+06:14:38 check days 3/628 {'ReadTimeout': 1, 'ConnectionError': 2, 'ok': 3, 'http 503': 1} pace 1/min, paused 41% of the time, ready in about 8.8 h
+06:16:06 check days 3/628 {'ReadTimeout': 2, 'ConnectionError': 3, 'ok': 3, 'http 503': 1} pace 1/min, paused 50% of the time, ready in about 14.0 h
+06:17:06 check days 63/628 {'ReadTimeout': 2, 'ConnectionError': 3, 'ok': 63, 'http 503': 2} pace 13/min, paused 50% of the time, ready in about 0.8 h
+06:18:07 check days 104/628 {'ReadTimeout': 2, 'ConnectionError': 3, 'ok': 104, 'http 503': 3} pace 17/min, paused 44% of the time, ready in about 0.5 h
+06:19:20 check days 106/628 {'ReadTimeout': 2, 'ConnectionError': 3, 'ok': 106, 'http 503': 5} pace 15/min, paused 44% of the time, ready in about 0.6 h
+06:20:40 check days 106/628 {'ReadTimeout': 2, 'ConnectionError': 5, 'ok': 106, 'http 503': 5} pace 12/min, paused 47% of the time, ready in about 0.7 h
+06:22:10 check days 106/628 {'ReadTimeout': 3, 'ConnectionError': 6, 'ok': 106, 'http 503': 5} pace 11/min, paused 50% of the time, ready in about 0.8 h
+06:23:40 check days 106/628 {'ReadTimeout': 5, 'ConnectionError': 6, 'ok': 106, 'http 503': 5} pace 9/min, paused 52% of the time, ready in about 1.0 h
+06:24:40 check days 235/628 {'ReadTimeout': 5, 'ConnectionError': 6, 'ok': 235, 'http 503': 6} pace 19/min, paused 49% of the time, ready in about 0.4 h
+06:25:48 check days 406/628 {'ReadTimeout': 5, 'ConnectionError': 6, 'ok': 406, 'http 503': 7} pace 30/min, paused 46% of the time, ready in about 0.1 h
+06:26:49 check days 409/628 {'ReadTimeout': 5, 'ConnectionError': 6, 'ok': 409, 'http 503': 8} pace 28/min, paused 45% of the time, ready in about 0.1 h
+06:27:51 check days 415/628 {'ReadTimeout': 5, 'ConnectionError': 6, 'ok': 415, 'http 503': 8} pace 26/min, paused 42% of the time, ready in about 0.1 h
+06:29:01 check days 420/628 {'ReadTimeout': 5, 'ConnectionError': 6, 'ok': 420, 'http 503': 8} pace 25/min, paused 39% of the time, ready in about 0.1 h
+06:30:11 check days 424/628 {'ReadTimeout': 5, 'ConnectionError': 6, 'ok': 424, 'http 503': 8} pace 23/min, paused 36% of the time, ready in about 0.1 h
+06:31:34 check days 427/628 {'ReadTimeout': 5, 'ConnectionError': 6, 'ok': 427, 'http 503': 8} pace 22/min, paused 34% of the time, ready in about 0.2 h
+06:32:45 check days 427/628 {'ReadTimeout': 5, 'ConnectionError': 7, 'ok': 427, 'http 503': 9} pace 21/min, paused 35% of the time, ready in about 0.2 h
+06:34:02 check days 427/628 {'ReadTimeout': 5, 'ConnectionError': 7, 'ok': 427, 'http 503': 11} pace 19/min, paused 37% of the time, ready in about 0.2 h
+06:35:03 check days 427/628 {'ReadTimeout': 5, 'ConnectionError': 7, 'ok': 427, 'http 503': 13} pace 19/min, paused 40% of the time, ready in about 0.2 h
+06:36:10 check days 432/628 {'ReadTimeout': 5, 'ConnectionError': 7, 'ok': 432, 'http 503': 13} pace 18/min, paused 38% of the time, ready in about 0.2 h
+06:37:34 check days 435/628 {'ReadTimeout': 5, 'ConnectionError': 7, 'ok': 435, 'http 503': 14} pace 17/min, paused 38% of the time, ready in about 0.2 h
+06:38:35 check days 439/628 {'ReadTimeout': 5, 'ConnectionError': 7, 'ok': 439, 'http 503': 14} pace 17/min, paused 37% of the time, ready in about 0.2 h
+06:39:51 check days 439/628 {'ReadTimeout': 6, 'ConnectionError': 7, 'ok': 439, 'http 503': 15} pace 16/min, paused 39% of the time, ready in about 0.2 h
+06:41:02 check days 539/628 {'ReadTimeout': 6, 'ConnectionError': 7, 'ok': 539, 'http 503': 16} pace 19/min, paused 38% of the time, ready in about 0.1 h
+06:42:16 check days 539/628 {'ReadTimeout': 6, 'ConnectionError': 7, 'ok': 539, 'http 503': 19} pace 18/min, paused 39% of the time, ready in about 0.1 h
+06:43:43 check days 539/628 {'ReadTimeout': 6, 'ConnectionError': 8, 'ok': 539, 'http 503': 20} pace 17/min, paused 40% of the time, ready in about 0.1 h
+06:44:59 check days 541/628 {'ReadTimeout': 7, 'ConnectionError': 8, 'ok': 541, 'http 503': 20} pace 16/min, paused 40% of the time, ready in about 0.1 h
+06:46:14 check days 541/628 {'ReadTimeout': 8, 'ConnectionError': 8, 'ok': 541, 'http 503': 21} pace 16/min, paused 42% of the time, ready in about 0.1 h
+06:47:44 check days 541/628 {'ReadTimeout': 9, 'ConnectionError': 9, 'ok': 541, 'http 503': 21} pace 15/min, paused 43% of the time, ready in about 0.1 h
+06:48:44 check days 568/628 {'ReadTimeout': 10, 'ConnectionError': 9, 'ok': 568, 'http 503': 21} pace 15/min, paused 43% of the time, ready in about 0.1 h
+06:49:03 check days 628/628 {'ReadTimeout': 10, 'ConnectionError': 9, 'ok': 628, 'http 503': 21} pace 17/min, paused 42% of the time, ready in about 0.0 h
+EURUSD 2012-01-09: 0 files to fetch, 2026-12-23 06:49:03 UTC
+EURUSD 2012-02-14: 0 files to fetch, 2026-12-23 06:49:03 UTC
+EURUSD 2012-03-14: 0 files to fetch, 2026-12-23 06:49:03 UTC
+EURUSD 2012-04-12: 0 files to fetch, 2026-12-23 06:49:03 UTC
+EURUSD 2012-05-14: 0 files to fetch, 2026-12-23 06:49:03 UTC
+EURUSD 2012-06-12: 0 files to fetch, 2026-12-23 06:49:03 UTC
+EURUSD 2012-07-11: 0 files to fetch, 2026-12-23 06:49:03 UTC
+EURUSD 2012-08-09: 0 files to fetch, 2026-12-23 06:49:03 UTC
+EURUSD 2012-09-10: 0 files to fetch, 2026-12-23 06:49:03 UTC
+EURUSD 2012-10-09: 0 files to fetch, 2026-12-23 06:49:03 UTC
+EURUSD 2012-11-14: 0 files to fetch, 2026-12-23 06:49:03 UTC
+EURUSD 2012-12-13: 0 files to fetch, 2026-12-23 06:49:03 UTC
+EURUSD 2013-01-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2013-02-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2013-03-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2013-04-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2013-05-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2013-06-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2013-07-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2013-08-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2013-09-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2013-10-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2013-11-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2013-12-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2014-01-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2014-02-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2014-03-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2014-04-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2014-05-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2014-06-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2014-07-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2014-08-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2014-09-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2014-10-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2014-11-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2014-12-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2015-01-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2015-02-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2015-03-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2015-04-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2015-05-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2015-06-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2015-07-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2015-08-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2015-09-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2015-10-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2015-11-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2015-12-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2016-01-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2016-02-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2016-03-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2016-04-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2016-05-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2016-06-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2016-07-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2016-08-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2016-09-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2016-10-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2016-11-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2016-12-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2017-01-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2017-02-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2017-03-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2017-04-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2017-05-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2017-06-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2017-07-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2017-08-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2017-09-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2017-10-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2017-11-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2017-12-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2018-01-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2018-02-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2018-03-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2018-04-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2018-05-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2018-06-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2018-07-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2018-08-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2018-09-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2018-10-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2018-11-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2018-12-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2019-01-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2019-02-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2019-03-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2019-04-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2019-05-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2019-06-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2019-07-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2019-08-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2019-09-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2019-10-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2019-11-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2019-12-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2020-01-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2020-02-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2020-03-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2020-04-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2020-05-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2020-06-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2020-07-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2020-08-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2020-09-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2020-10-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2020-11-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2020-12-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2021-01-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2021-02-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2021-03-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2021-04-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2021-05-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2021-06-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2021-07-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2021-08-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2021-09-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2021-10-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2021-11-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2021-12-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2022-01-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2022-02-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2022-03-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2022-04-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+EURUSD 2022-05-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2012-01-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2012-02-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2012-03-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2012-04-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2012-05-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2012-06-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2012-07-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2012-08-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2012-09-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2012-10-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2012-11-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2012-12-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2013-01-14: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2013-02-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2013-03-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2013-04-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2013-05-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2013-06-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2013-07-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2013-08-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2013-09-09: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2013-10-08: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2013-11-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2013-12-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2014-01-13: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2014-02-11: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2014-03-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2014-04-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2014-05-12: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2014-06-10: 0 files to fetch, 2026-12-23 06:49:04 UTC
+GBPUSD 2014-07-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2014-08-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2014-09-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2014-10-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2014-11-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2014-12-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2015-01-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2015-02-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2015-03-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2015-04-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2015-05-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2015-06-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2015-07-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2015-08-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2015-09-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2015-10-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2015-11-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2015-12-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2016-01-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2016-02-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2016-03-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2016-04-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2016-05-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2016-06-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2016-07-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2016-08-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2016-09-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2016-10-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2016-11-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2016-12-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2017-01-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2017-02-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2017-03-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2017-04-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2017-05-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2017-06-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2017-07-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2017-08-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2017-09-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2017-10-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2017-11-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2017-12-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2018-01-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2018-02-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2018-03-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2018-04-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2018-05-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2018-06-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2018-07-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2018-08-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2018-09-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2018-10-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2018-11-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2018-12-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2019-01-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2019-02-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2019-03-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2019-04-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2019-05-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2019-06-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2019-07-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2019-08-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2019-09-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2019-10-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2019-11-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2019-12-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2020-01-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2020-02-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2020-03-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2020-04-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2020-05-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2020-06-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2020-07-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2020-08-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2020-09-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2020-10-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2020-11-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2020-12-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2021-01-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2021-02-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2021-03-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2021-04-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2021-05-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2021-06-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2021-07-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2021-08-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2021-09-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2021-10-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2021-11-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2021-12-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2022-01-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2022-02-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2022-03-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2022-04-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+GBPUSD 2022-05-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2012-01-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2012-02-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2012-03-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2012-04-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2012-05-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2012-06-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2012-07-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2012-08-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2012-09-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2012-10-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2012-11-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2012-12-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2013-01-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2013-02-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2013-03-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2013-04-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2013-05-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2013-06-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2013-07-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2013-08-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2013-09-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2013-10-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2013-11-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2013-12-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2014-01-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2014-02-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2014-03-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2014-04-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2014-05-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2014-06-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2014-07-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2014-08-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2014-09-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2014-10-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2014-11-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2014-12-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2015-01-12: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2015-02-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2015-03-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2015-04-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2015-05-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2015-06-09: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2015-07-08: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2015-08-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2015-09-14: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2015-10-13: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2015-11-11: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2015-12-10: 0 files to fetch, 2026-12-23 06:49:05 UTC
+USDJPY 2016-01-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2016-02-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2016-03-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2016-04-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2016-05-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2016-06-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2016-07-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2016-08-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2016-09-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2016-10-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2016-11-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2016-12-08: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2017-01-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2017-02-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2017-03-08: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2017-04-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2017-05-08: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2017-06-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2017-07-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2017-08-10: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2017-09-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2017-10-10: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2017-11-08: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2017-12-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2018-01-08: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2018-02-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2018-03-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2018-04-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2018-05-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2018-06-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2018-07-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2018-08-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2018-09-10: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2018-10-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2018-11-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2018-12-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2019-01-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2019-02-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2019-03-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2019-04-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2019-05-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2019-06-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2019-07-10: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2019-08-08: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2019-09-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2019-10-08: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2019-11-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2019-12-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2020-01-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2020-02-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2020-03-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2020-04-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2020-05-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2020-06-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2020-07-08: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2020-08-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2020-09-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2020-10-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2020-11-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2020-12-10: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2021-01-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2021-02-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2021-03-10: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2021-04-08: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2021-05-10: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2021-06-08: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2021-07-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2021-08-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2021-09-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2021-10-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2021-11-10: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2021-12-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2022-01-10: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2022-02-08: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2022-03-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2022-04-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDJPY 2022-05-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2012-01-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2012-02-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2012-03-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2012-04-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2012-05-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2012-06-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2012-07-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2012-08-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2012-09-10: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2012-10-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2012-11-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2012-12-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2013-01-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2013-02-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2013-03-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2013-04-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2013-05-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2013-06-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2013-07-10: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2013-08-08: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2013-09-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2013-10-08: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2013-11-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2013-12-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2014-01-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2014-02-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2014-03-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2014-04-10: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2014-05-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2014-06-10: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2014-07-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2014-08-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2014-09-08: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2014-10-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2014-11-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2014-12-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2015-01-12: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2015-02-10: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2015-03-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2015-04-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2015-05-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2015-06-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2015-07-08: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2015-08-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2015-09-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2015-10-13: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2015-11-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2015-12-10: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2016-01-11: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2016-02-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2016-03-09: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2016-04-14: 0 files to fetch, 2026-12-23 06:49:06 UTC
+USDCAD 2016-05-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2016-06-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2016-07-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2016-08-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2016-09-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2016-10-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2016-11-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2016-12-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2017-01-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2017-02-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2017-03-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2017-04-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2017-05-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2017-06-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2017-07-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2017-08-10: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2017-09-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2017-10-10: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2017-11-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2017-12-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2018-01-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2018-02-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2018-03-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2018-04-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2018-05-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2018-06-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2018-07-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2018-08-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2018-09-10: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2018-10-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2018-11-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2018-12-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2019-01-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2019-02-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2019-03-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2019-04-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2019-05-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2019-06-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2019-07-10: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2019-08-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2019-09-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2019-10-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2019-11-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2019-12-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2020-01-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2020-02-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2020-03-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2020-04-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2020-05-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2020-06-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2020-07-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2020-08-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2020-09-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2020-10-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2020-11-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2020-12-10: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2021-01-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2021-02-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2021-03-10: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2021-04-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2021-05-10: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2021-06-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2021-07-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2021-08-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2021-09-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2021-10-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2021-11-10: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2021-12-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2022-01-10: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2022-02-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2022-03-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2022-04-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+USDCAD 2022-05-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2012-01-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2012-02-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2012-03-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2012-04-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2012-05-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2012-06-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2012-07-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2012-08-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2012-09-10: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2012-10-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2012-11-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2012-12-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2013-01-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2013-02-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2013-03-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2013-04-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2013-05-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2013-06-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2013-07-10: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2013-08-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2013-09-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2013-10-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2013-11-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2013-12-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2014-01-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2014-02-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2014-03-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2014-04-10: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2014-05-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2014-06-10: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2014-07-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2014-08-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2014-09-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2014-10-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2014-11-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2014-12-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2015-01-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2015-02-10: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2015-03-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2015-04-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2015-05-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2015-06-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2015-07-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2015-08-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2015-09-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2015-10-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2015-11-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2015-12-10: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2016-01-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2016-02-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2016-03-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2016-04-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2016-05-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2016-06-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2016-07-13: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2016-08-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2016-09-12: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2016-10-11: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2016-11-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2016-12-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2017-01-09: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2017-02-14: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2017-03-08: 0 files to fetch, 2026-12-23 06:49:07 UTC
+NZDUSD 2017-04-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2017-05-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2017-06-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2017-07-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2017-08-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2017-09-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2017-10-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2017-11-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2017-12-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2018-01-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2018-02-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2018-03-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2018-04-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2018-05-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2018-06-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2018-07-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2018-08-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2018-09-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2018-10-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2018-11-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2018-12-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2019-01-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2019-02-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2019-03-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2019-04-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2019-05-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2019-06-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2019-07-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2019-08-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2019-09-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2019-10-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2019-11-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2019-12-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2020-01-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2020-02-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2020-03-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2020-04-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2020-05-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2020-06-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2020-07-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2020-08-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2020-09-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2020-10-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2020-11-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2020-12-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2021-01-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2021-02-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2021-03-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2021-04-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2021-05-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2021-06-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2021-07-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2021-08-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2021-09-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2021-10-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2021-11-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2021-12-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2022-01-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2022-02-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2022-03-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2022-04-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+NZDUSD 2022-05-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2012-01-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2012-02-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2012-03-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2012-04-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2012-05-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2012-06-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2012-07-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2012-08-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2012-09-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2012-10-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2012-11-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2012-12-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2013-01-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2013-02-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2013-03-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2013-04-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2013-05-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2013-06-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2013-07-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2013-08-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2013-09-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2013-10-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2013-11-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2013-12-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2014-01-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2014-02-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2014-03-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2014-04-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2014-05-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2014-06-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2014-07-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2014-08-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2014-09-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2014-10-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2014-11-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2014-12-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2015-01-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2015-02-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2015-03-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2015-04-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2015-05-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2015-06-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2015-07-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2015-08-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2015-09-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2015-10-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2015-11-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2015-12-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2016-01-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2016-02-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2016-03-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2016-04-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2016-05-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2016-06-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2016-07-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2016-08-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2016-09-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2016-10-11: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2016-11-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2016-12-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2017-01-09: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2017-02-14: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2017-03-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2017-04-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2017-05-08: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2017-06-13: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2017-07-12: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2017-08-10: 0 files to fetch, 2026-12-23 06:49:08 UTC
+AUDUSD 2017-09-11: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2017-10-10: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2017-11-08: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2017-12-14: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2018-01-08: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2018-02-13: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2018-03-14: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2018-04-12: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2018-05-14: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2018-06-12: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2018-07-11: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2018-08-09: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2018-09-10: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2018-10-09: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2018-11-14: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2018-12-13: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2019-01-14: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2019-02-12: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2019-03-13: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2019-04-11: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2019-05-13: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2019-06-11: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2019-07-10: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2019-08-08: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2019-09-09: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2019-10-08: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2019-11-13: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2019-12-12: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2020-01-13: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2020-02-11: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2020-03-11: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2020-04-09: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2020-05-11: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2020-06-09: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2020-07-08: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2020-08-13: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2020-09-14: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2020-10-13: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2020-11-11: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2020-12-10: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2021-01-11: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2021-02-09: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2021-03-10: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2021-04-08: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2021-05-10: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2021-06-08: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2021-07-14: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2021-08-12: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2021-09-13: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2021-10-12: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2021-11-10: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2021-12-09: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2022-01-10: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2022-02-08: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2022-03-09: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2022-04-14: 0 files to fetch, 2026-12-23 06:49:09 UTC
+AUDUSD 2022-05-09: 0 files to fetch, 2026-12-23 06:49:09 UTC
+one-minute files of 27 pair-months: 649 files to fetch, 2026-12-23 06:49:16 UTC
+06:50:50 one-minute files of 27 pair-months 1/649 {'http 503': 2, 'ok': 1} pace 1/min, paused 25% of the time, ready in about 16.9 h
+06:51:52 one-minute files of 27 pair-months 5/649 {'http 503': 3, 'ok': 5} pace 2/min, paused 26% of the time, ready in about 5.6 h
+06:53:00 one-minute files of 27 pair-months 10/649 {'http 503': 3, 'ok': 10} pace 3/min, paused 18% of the time, ready in about 4.0 h
+06:54:17 one-minute files of 27 pair-months 10/649 {'http 503': 3, 'ok': 10, 'ProxyError': 1, 'ConnectionError': 1} pace 2/min, paused 30% of the time, ready in about 5.3 h
+06:55:45 one-minute files of 27 pair-months 10/649 {'http 503': 3, 'ok': 10, 'ProxyError': 1, 'ConnectionError': 2, 'ReadTimeout': 1} pace 2/min, paused 39% of the time, ready in about 6.9 h
+06:57:12 one-minute files of 27 pair-months 11/649 {'http 503': 3, 'ok': 11, 'ProxyError': 1, 'ConnectionError': 3, 'ReadTimeout': 1} pace 1/min, paused 38% of the time, ready in about 7.7 h
+06:58:25 one-minute files of 27 pair-months 11/649 {'http 503': 5, 'ok': 11, 'ProxyError': 1, 'ConnectionError': 3, 'ReadTimeout': 1} pace 1/min, paused 44% of the time, ready in about 8.8 h
+06:59:34 one-minute files of 27 pair-months 11/649 {'http 503': 7, 'ok': 11, 'ProxyError': 1, 'ConnectionError': 3, 'ReadTimeout': 1} pace 1/min, paused 49% of the time, ready in about 10.0 h
+07:00:43 one-minute files of 27 pair-months 17/649 {'http 503': 7, 'ok': 17, 'ProxyError': 1, 'ConnectionError': 3, 'ReadTimeout': 1} pace 1/min, paused 44% of the time, ready in about 7.1 h
+07:01:58 one-minute files of 27 pair-months 22/649 {'http 503': 7, 'ok': 22, 'ProxyError': 1, 'ConnectionError': 3, 'ReadTimeout': 1} pace 2/min, paused 39% of the time, ready in about 6.0 h
+07:03:08 one-minute files of 27 pair-months 26/649 {'http 503': 7, 'ok': 26, 'ProxyError': 1, 'ConnectionError': 3, 'ReadTimeout': 1} pace 2/min, paused 36% of the time, ready in about 5.5 h
+07:04:23 one-minute files of 27 pair-months 26/649 {'http 503': 8, 'ok': 26, 'ProxyError': 1, 'ConnectionError': 3, 'ReadTimeout': 2} pace 2/min, paused 40% of the time, ready in about 6.0 h
+07:05:24 one-minute files of 27 pair-months 66/649 {'http 503': 8, 'ok': 66, 'ProxyError': 1, 'ConnectionError': 4, 'ReadTimeout': 2} pace 4/min, paused 40% of the time, ready in about 2.4 h
+07:06:39 one-minute files of 27 pair-months 127/649 {'http 503': 10, 'ok': 127, 'ProxyError': 1, 'ConnectionError': 4, 'ReadTimeout': 2} pace 7/min, paused 40% of the time, ready in about 1.2 h
+07:07:43 one-minute files of 27 pair-months 128/649 {'http 503': 12, 'ok': 128, 'ProxyError': 1, 'ConnectionError': 4, 'ReadTimeout': 2} pace 7/min, paused 41% of the time, ready in about 1.3 h
+07:09:11 one-minute files of 27 pair-months 128/649 {'http 503': 12, 'ok': 128, 'ProxyError': 1, 'ConnectionError': 5, 'ReadTimeout': 3} pace 6/min, paused 43% of the time, ready in about 1.4 h
+07:10:20 one-minute files of 27 pair-months 133/649 {'http 503': 12, 'ok': 133, 'ProxyError': 1, 'ConnectionError': 5, 'ReadTimeout': 3} pace 6/min, paused 40% of the time, ready in about 1.4 h
+07:11:24 one-minute files of 27 pair-months 137/649 {'http 503': 12, 'ok': 137, 'ProxyError': 1, 'ConnectionError': 5, 'ReadTimeout': 3} pace 6/min, paused 38% of the time, ready in about 1.4 h
+07:13:09 one-minute files of 27 pair-months 139/649 {'http 503': 13, 'ok': 139, 'ProxyError': 1, 'ConnectionError': 5, 'ReadTimeout': 4} pace 6/min, paused 40% of the time, ready in about 1.5 h
+07:14:10 one-minute files of 27 pair-months 235/649 {'http 503': 14, 'ok': 235, 'ProxyError': 1, 'ConnectionError': 5, 'ReadTimeout': 4} pace 9/min, paused 40% of the time, ready in about 0.7 h
+07:15:46 one-minute files of 27 pair-months 239/649 {'http 503': 18, 'ok': 239, 'ProxyError': 1, 'ConnectionError': 5, 'ReadTimeout': 4} pace 9/min, paused 42% of the time, ready in about 0.8 h
+07:17:00 one-minute files of 27 pair-months 239/649 {'http 503': 19, 'ok': 239, 'ProxyError': 1, 'ConnectionError': 5, 'ReadTimeout': 5} pace 9/min, paused 43% of the time, ready in about 0.8 h
+07:18:15 one-minute files of 27 pair-months 244/649 {'http 503': 19, 'ok': 244, 'ProxyError': 1, 'ConnectionError': 5, 'ReadTimeout': 5} pace 8/min, paused 41% of the time, ready in about 0.8 h
+07:19:27 one-minute files of 27 pair-months 247/649 {'http 503': 20, 'ok': 247, 'ProxyError': 1, 'ConnectionError': 5, 'ReadTimeout': 5} pace 8/min, paused 42% of the time, ready in about 0.8 h
+07:20:57 one-minute files of 27 pair-months 247/649 {'http 503': 20, 'ok': 247, 'ProxyError': 1, 'ConnectionError': 5, 'ReadTimeout': 7} pace 8/min, paused 43% of the time, ready in about 0.9 h
+07:21:57 one-minute files of 27 pair-months 287/649 {'http 503': 20, 'ok': 287, 'ProxyError': 1, 'ConnectionError': 6, 'ReadTimeout': 7} pace 9/min, paused 43% of the time, ready in about 0.7 h
+07:23:19 one-minute files of 27 pair-months 447/649 {'http 503': 21, 'ok': 447, 'ProxyError': 1, 'ConnectionError': 6, 'ReadTimeout': 7} pace 13/min, paused 42% of the time, ready in about 0.3 h
+07:24:31 one-minute files of 27 pair-months 548/649 {'http 503': 22, 'ok': 548, 'ProxyError': 1, 'ConnectionError': 6, 'ReadTimeout': 7} pace 16/min, paused 41% of the time, ready in about 0.1 h
+07:25:41 one-minute files of 27 pair-months 548/649 {'http 503': 23, 'ok': 548, 'ProxyError': 1, 'ConnectionError': 8, 'ReadTimeout': 7} pace 15/min, paused 41% of the time, ready in about 0.1 h
+07:27:02 one-minute files of 27 pair-months 548/649 {'http 503': 23, 'ok': 548, 'ProxyError': 1, 'ConnectionError': 8, 'ReadTimeout': 9} pace 15/min, paused 42% of the time, ready in about 0.1 h
+07:28:31 one-minute files of 27 pair-months 548/649 {'http 503': 23, 'ok': 548, 'ProxyError': 1, 'ConnectionError': 10, 'ReadTimeout': 9} pace 14/min, paused 43% of the time, ready in about 0.1 h
+07:30:01 one-minute files of 27 pair-months 548/649 {'http 503': 23, 'ok': 548, 'ProxyError': 1, 'ConnectionError': 11, 'ReadTimeout': 10} pace 13/min, paused 44% of the time, ready in about 0.1 h
+07:31:40 one-minute files of 27 pair-months 549/649 {'http 503': 25, 'ok': 549, 'ProxyError': 1, 'ConnectionError': 11, 'ReadTimeout': 10} pace 13/min, paused 45% of the time, ready in about 0.1 h
+07:32:53 one-minute files of 27 pair-months 550/649 {'http 503': 26, 'ok': 550, 'ProxyError': 1, 'ConnectionError': 11, 'ReadTimeout': 10} pace 13/min, paused 45% of the time, ready in about 0.1 h
+07:33:58 one-minute files of 27 pair-months 554/649 {'http 503': 26, 'ok': 554, 'ProxyError': 1, 'ConnectionError': 11, 'ReadTimeout': 10} pace 12/min, paused 43% of the time, ready in about 0.1 h
+07:35:07 one-minute files of 27 pair-months 559/649 {'http 503': 26, 'ok': 559, 'ProxyError': 1, 'ConnectionError': 11, 'ReadTimeout': 10} pace 12/min, paused 42% of the time, ready in about 0.1 h
+07:36:09 one-minute files of 27 pair-months 562/649 {'http 503': 26, 'ok': 562, 'ProxyError': 1, 'ConnectionError': 11, 'ReadTimeout': 10} pace 12/min, paused 41% of the time, ready in about 0.1 h
+07:37:28 one-minute files of 27 pair-months 563/649 {'http 503': 28, 'ok': 563, 'ProxyError': 1, 'ConnectionError': 11, 'ReadTimeout': 10} pace 12/min, paused 42% of the time, ready in about 0.1 h
+07:38:53 one-minute files of 27 pair-months 564/649 {'http 503': 30, 'ok': 564, 'ProxyError': 1, 'ConnectionError': 11, 'ReadTimeout': 10} pace 11/min, paused 43% of the time, ready in about 0.1 h
+07:39:19 one-minute files of 27 pair-months 649/649 {'http 503': 30, 'ok': 649, 'ProxyError': 1, 'ConnectionError': 11, 'ReadTimeout': 10} pace 13/min, paused 43% of the time, ready in about 0.0 h
+EURUSD {'raw_bid_rows': 91296, 'raw_ask_rows': 91296, 'filler_hours_dropped': 26370, 'impossible_bars_dropped': 0, 'crossed_quotes_dropped': 0, 'locked_hours_cut': 3, 'one_side_missing': 0, 'h1_bars': 64923, 'months_rebuilt_from_minutes': []} ['2012-01-01 22:00:00', '2022-05-31 20:00:00']
+GBPUSD {'raw_bid_rows': 91296, 'raw_ask_rows': 91296, 'filler_hours_dropped': 26379, 'impossible_bars_dropped': 0, 'crossed_quotes_dropped': 0, 'locked_hours_cut': 3, 'one_side_missing': 0, 'h1_bars': 64914, 'months_rebuilt_from_minutes': []} ['2012-01-01 22:00:00', '2022-05-31 20:00:00']
+USDJPY {'raw_bid_rows': 89400, 'raw_ask_rows': 89400, 'filler_hours_dropped': 24476, 'impossible_bars_dropped': 0, 'crossed_quotes_dropped': 0, 'locked_hours_cut': 3, 'one_side_missing': 0, 'h1_bars': 64921, 'months_rebuilt_from_minutes': ['201202', '201203', '201204', '201205', '201206', '201211', '201212', '201304', '201707']} ['2012-01-01 21:00:00', '2022-05-31 20:00:00']
+USDCAD {'raw_bid_rows': 91059, 'raw_ask_rows': 91059, 'filler_hours_dropped': 26143, 'impossible_bars_dropped': 0, 'crossed_quotes_dropped': 0, 'locked_hours_cut': 3, 'one_side_missing': 0, 'h1_bars': 64913, 'months_rebuilt_from_minutes': ['201707']} ['2012-01-01 22:00:00', '2022-05-31 20:00:00']
+NZDUSD {'raw_bid_rows': 91059, 'raw_ask_rows': 91059, 'filler_hours_dropped': 26155, 'impossible_bars_dropped': 0, 'crossed_quotes_dropped': 0, 'locked_hours_cut': 3, 'one_side_missing': 0, 'h1_bars': 64901, 'months_rebuilt_from_minutes': ['201707']} ['2012-01-01 22:00:00', '2022-05-31 20:00:00']
+AUDUSD {'raw_bid_rows': 87892, 'raw_ask_rows': 87892, 'filler_hours_dropped': 22974, 'impossible_bars_dropped': 0, 'crossed_quotes_dropped': 0, 'locked_hours_cut': 3, 'one_side_missing': 0, 'h1_bars': 64915, 'months_rebuilt_from_minutes': ['201201', '201202', '201203', '201204', '201205', '201206', '201207', '201208', '201209', '201210', '201211', '201212', '201301', '201303', '201304', '201707']} ['2012-01-01 22:00:00', '2022-05-31 20:00:00']
+USDJPY proof ticks: 8 files to fetch, 2026-12-23 07:39:27 UTC
+07:39:29 USDJPY proof ticks 8/8 {'ok': 8} pace 171/min, paused 0% of the time, ready in about 0.0 h
+USDCAD proof ticks: 1 files to fetch, 2026-12-23 07:39:30 UTC
+07:40:19 USDCAD proof ticks 1/1 {'ok': 1} pace 1/min, paused 0% of the time, ready in about 0.0 h
+NZDUSD proof ticks: 1 files to fetch, 2026-12-23 07:40:19 UTC
+07:41:26 NZDUSD proof ticks 0/1 {'http 503': 1, 'ConnectionError': 2} pace 0/min, paused 59% of the time, ready in about 0.0 h
+07:41:37 NZDUSD proof ticks 1/1 {'http 503': 1, 'ConnectionError': 2, 'ok': 1} pace 1/min, paused 51% of the time, ready in about 0.0 h
+AUDUSD proof ticks: 14 files to fetch, 2026-12-23 07:41:37 UTC
+07:42:49 AUDUSD proof ticks 5/14 {'ok': 5} pace 4/min, paused 0% of the time, ready in about 0.0 h
+07:44:03 AUDUSD proof ticks 9/14 {'ok': 9} pace 4/min, paused 0% of the time, ready in about 0.0 h
+07:45:24 AUDUSD proof ticks 13/14 {'ok': 13} pace 3/min, paused 0% of the time, ready in about 0.0 h
+07:45:54 AUDUSD proof ticks 14/14 {'ok': 14} pace 3/min, paused 0% of the time, ready in about 0.0 h
+EURUSD check ticks: 0 files to fetch, 2026-12-23 07:45:54 UTC
+{'pair': 'EURUSD', 'ticks_read': 186738, 'hours_checked': 44, 'hours_failed': 0, 'pass': True} []
+{'pair': 'EURUSD', 'candles': 'H1', 'h4_expected': 16206, 'h4_missing': 0, 'h4_missing_share': 0.0, 'h1_expected': 64824, 'h1_missing': 1, 'h1_missing_share': 2e-05, 'removed_share': 0.0, 'removed_share_ok': True, 'pass': True}
+GBPUSD check ticks: 0 files to fetch, 2026-12-23 07:45:54 UTC
+{'pair': 'GBPUSD', 'ticks_read': 192221, 'hours_checked': 44, 'hours_failed': 0, 'pass': True} []
+{'pair': 'GBPUSD', 'candles': 'H1', 'h4_expected': 16206, 'h4_missing': 0, 'h4_missing_share': 0.0, 'h1_expected': 64824, 'h1_missing': 0, 'h1_missing_share': 0.0, 'removed_share': 0.0, 'removed_share_ok': True, 'pass': True}
+USDJPY check ticks: 0 files to fetch, 2026-12-23 07:45:54 UTC
+{'pair': 'USDJPY', 'ticks_read': 172243, 'hours_checked': 44, 'hours_failed': 0, 'pass': True} []
+{'pair': 'USDJPY', 'candles': 'H1', 'h4_expected': 16206, 'h4_missing': 0, 'h4_missing_share': 0.0, 'h1_expected': 64824, 'h1_missing': 4, 'h1_missing_share': 6e-05, 'removed_share': 0.0, 'removed_share_ok': True, 'pass': True}
+USDCAD check ticks: 0 files to fetch, 2026-12-23 07:45:54 UTC
+{'pair': 'USDCAD', 'ticks_read': 142740, 'hours_checked': 44, 'hours_failed': 0, 'pass': True} []
+{'pair': 'USDCAD', 'candles': 'H1', 'h4_expected': 16206, 'h4_missing': 0, 'h4_missing_share': 0.0, 'h1_expected': 64824, 'h1_missing': 0, 'h1_missing_share': 0.0, 'removed_share': 0.0, 'removed_share_ok': True, 'pass': True}
+NZDUSD check ticks: 0 files to fetch, 2026-12-23 07:45:55 UTC
+{'pair': 'NZDUSD', 'ticks_read': 116427, 'hours_checked': 44, 'hours_failed': 0, 'pass': True} []
+{'pair': 'NZDUSD', 'candles': 'H1', 'h4_expected': 16206, 'h4_missing': 0, 'h4_missing_share': 0.0, 'h1_expected': 64824, 'h1_missing': 3, 'h1_missing_share': 5e-05, 'removed_share': 0.0, 'removed_share_ok': True, 'pass': True}
+AUDUSD check ticks: 0 files to fetch, 2026-12-23 07:45:55 UTC
+{'pair': 'AUDUSD', 'ticks_read': 136454, 'hours_checked': 44, 'hours_failed': 0, 'pass': True} []
+{'pair': 'AUDUSD', 'candles': 'H1', 'h4_expected': 16206, 'h4_missing': 0, 'h4_missing_share': 0.0, 'h1_expected': 64824, 'h1_missing': 0, 'h1_missing_share': 0.0, 'removed_share': 0.0, 'removed_share_ok': True, 'pass': True}
+  pair  months  hours compared  wrong hours  faulty months  stays  rebuilt proof failed
+EURUSD     125            3000            0              0   True        0       0 of 0
+GBPUSD     125            3000            0              0   True        0       0 of 0
+USDJPY     125            3000           15              9   True        9       0 of 9
+USDCAD     125            3000            1              1   True        1       0 of 1
+NZDUSD     125            3000            1              1   True        1       0 of 1
+AUDUSD     125            3000          134             16   True       16      0 of 16
+faulty: {'USDJPY': ['201202', '201203', '201204', '201205', '201206', '201211', '201212', '201304', '201707'], 'USDCAD': ['201707'], 'NZDUSD': ['201707'], 'AUDUSD': ['201201', '201202', '201203', '201204', '201205', '201206', '201207', '201208', '201209', '201210', '201211', '201212', '201301', '201303', '201304', '201707']}
+pairs: {'EURUSD': {'pass': True, 'why': ''}, 'GBPUSD': {'pass': True, 'why': ''}, 'USDJPY': {'pass': True, 'why': ''}, 'USDCAD': {'pass': True, 'why': ''}, 'NZDUSD': {'pass': True, 'why': ''}, 'AUDUSD': {'pass': True, 'why': ''}}

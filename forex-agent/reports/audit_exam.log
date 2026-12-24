@@ -1,0 +1,88 @@
+THE LOCKED EXAM, REPEATED BY THE AUDITOR
+TESTED ON RECORDED HOURLY PRICES. 204 TRADES RE-CHECKED ON REAL TICKS (average correction +0.1316 pips).
+rule B setting 7 {'k': 1.5, 'stop': 0.75, 'last': 14}, 2022-06-10 to 2026-12-18, six pairs, no daily target
+
+joined development run: 294 bets, final equity $1,074.69
+
+=== as run ===
+net profit $+36.23, final equity $1,036.23
+9.4 DEMO-WORTHY
+  FAIL  profit factor at least 1.20: 1.162778
+  pass  worst drawdown under 20%, $820 never hit: 3.7152% ($39.93), $820 hit: no
+  pass  at least 100 locked bets: 204 (204 trades)
+  pass  at least 300 bets in total: 498
+  pass  net profit above $0 with stress costs: $+7.74, $820 hit: no
+9.5 PROVEN
+  FAIL  t at least 2.00: 0.6550
+  pass  at least 200 unseen bets: 204
+  pass  shuffled worst drawdown, 95th percentile, under 20%: 5.8493%
+  -> bars of 9.4 NOT met, bars of 9.5 NOT met
+9.6
+  wrong clocks beaten (information only): 197 of 200
+  average trading day +0.0031% ($+0.0308) against the target of 1.0000%; 4 of 1178 days reached 1%; worst day -0.71%
+  by half-year: 2023 H1 +7.75, 2023 H2 +2.63, 2024 H1 +13.39, 2024 H2 -10.15, 2025 H1 +9.45, 2025 H2 -5.22, 2026 H1 +19.58, 2026 H2 -1.20
+  by pair: AUDUSD -2.43 (53), EURUSD -29.58 (35), GBPUSD -2.00 (4), NZDUSD +15.99 (51), USDCAD -10.35 (35), USDJPY +64.60 (26)
+  profit factor without the best pair (USDJPY): 0.8574, without the 5 best trades: 0.7724
+  signals 634, too big 267 (42.1%) POOR FIT FOR $1,000
+  FRAGILE: one half-year made over half the net profit; profit factor without the best pair is below 1.00; profit factor without the 5 best trades is below 1.00
+  settings tried: 56 planned, 52 run, and 2 daily-behaviour options (contest round 1)
+$100,000 account: net $+5,644.22, profit factor 1.1137, worst drawdown 5.25%, 358 trades, stress $+1,753.75
+9.7 (slices of the same run)
+  2026 $1,000: 72 trades, net $+18.38 (+1.81%), profit factor 1.2226
+  2026 $100,000: 90 trades, net $+2,737.76 (+2.66%), profit factor 1.2032
+  2025 $1,000: 39 trades, net $+4.23 (+0.42%), profit factor 1.0919
+  2025 $100,000: 71 trades, net $+2,859.13 (+2.86%), profit factor 1.3015
+
+=== exits worsened by 0.1316 pips ===
+net profit $+33.79, final equity $1,033.79
+9.4 DEMO-WORTHY
+  FAIL  profit factor at least 1.20: 1.150943
+  pass  worst drawdown under 20%, $820 never hit: 3.7602% ($40.34), $820 hit: no
+  pass  at least 100 locked bets: 204 (204 trades)
+  pass  at least 300 bets in total: 498
+  pass  net profit above $0 with stress costs: $+5.35, $820 hit: no
+9.5 PROVEN
+  FAIL  t at least 2.00: 0.6092
+  pass  at least 200 unseen bets: 204
+  pass  shuffled worst drawdown, 95th percentile, under 20%: 5.9582%
+  -> bars of 9.4 NOT met, bars of 9.5 NOT met
+9.6
+  wrong clocks beaten (information only): 197 of 200
+  average trading day +0.0029% ($+0.0287) against the target of 1.0000%; 4 of 1178 days reached 1%; worst day -0.72%
+  by half-year: 2023 H1 +7.68, 2023 H2 +2.38, 2024 H1 +13.05, 2024 H2 -10.61, 2025 H1 +9.27, 2025 H2 -5.50, 2026 H1 +19.29, 2026 H2 -1.77
+  by pair: AUDUSD -3.13 (53), EURUSD -30.04 (35), GBPUSD -2.05 (4), NZDUSD +15.32 (51), USDCAD -10.68 (35), USDJPY +64.38 (26)
+  profit factor without the best pair (USDJPY): 0.8472, without the 5 best trades: 0.7631
+  signals 634, too big 267 (42.1%) POOR FIT FOR $1,000
+  FRAGILE: one half-year made over half the net profit; profit factor without the best pair is below 1.00; profit factor without the 5 best trades is below 1.00
+  settings tried: 56 planned, 52 run, and 2 daily-behaviour options (contest round 1)
+$100,000 account: net $+5,274.75, profit factor 1.1060, worst drawdown 5.29%, 358 trades, stress $+1,355.14
+9.7 (slices of the same run)
+  2026 $1,000: 72 trades, net $+17.53 (+1.72%), profit factor 1.2110
+  2026 $100,000: 90 trades, net $+2,645.86 (+2.58%), profit factor 1.1962
+  2025 $1,000: 39 trades, net $+3.77 (+0.37%), profit factor 1.0814
+  2025 $100,000: 71 trades, net $+2,777.82 (+2.78%), profit factor 1.2924
+
+--- 7.12 against ../reports/exam_trades_uncorrected.csv: $1,000, normal costs
+trades: main 204, audit 204
+match on pair, direction, entry hour:            100.00%
+match on pair, direction, entry and exit hour:   100.00%
+largest price difference (exits compared only when in the same hour): 0.000000 = 0.0000 pips, EURUSD 2024-03-28 10:00
+trades with different lots: 0; largest difference in net: $0.0000
+final equity: main $1,036.23, audit $1,036.23, difference $0.00
+PROTOCOL 7.12 (at least 99% on pair, direction, entry hour; equity within $5): PASS
+--- 7.12 against ../reports/exam_trades.csv: $1,000, corrected
+trades: main 204, audit 204
+match on pair, direction, entry hour:            100.00%
+match on pair, direction, entry and exit hour:   100.00%
+largest price difference (exits compared only when in the same hour): 0.000000 = 0.0000 pips, EURUSD 2024-03-28 10:00
+trades with different lots: 0; largest difference in net: $0.0000
+final equity: main $1,033.79, audit $1,033.79, difference $0.00
+PROTOCOL 7.12 (at least 99% on pair, direction, entry hour; equity within $5): PASS
+  saved /home/user/m-two/forex-agent/audit/exam_trades_normal.csv
+  saved /home/user/m-two/forex-agent/audit/exam_trades_stress.csv
+  saved /home/user/m-two/forex-agent/audit/exam_trades_big.csv
+  saved /home/user/m-two/forex-agent/audit/exam_trades_big_stress.csv
+  saved /home/user/m-two/forex-agent/audit/exam_trades_corrected_normal.csv
+  saved /home/user/m-two/forex-agent/audit/exam_trades_corrected_stress.csv
+  saved /home/user/m-two/forex-agent/audit/exam_trades_corrected_big.csv
+  saved /home/user/m-two/forex-agent/audit/exam_trades_corrected_big_stress.csv

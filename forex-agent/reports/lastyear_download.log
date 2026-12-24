@@ -1,0 +1,20 @@
+EURUSD candles: 585 files to fetch, 2026-12-24 14:43:37 UTC
+14:44:55 EURUSD candles 5/585 {'ok': 5} pace 4/min, paused 0% of the time, ready in about 2.5 h
+14:46:12 EURUSD candles 9/585 {'ok': 9} pace 3/min, paused 0% of the time, ready in about 2.8 h
+14:47:36 EURUSD candles 11/585 {'ok': 11, 'http 503': 1, 'ReadTimeout': 1} pace 3/min, paused 10% of the time, ready in about 3.5 h
+14:48:36 EURUSD candles 16/585 {'ok': 16, 'http 503': 2, 'ReadTimeout': 2} pace 3/min, paused 21% of the time, ready in about 2.9 h
+14:49:41 EURUSD candles 111/585 {'ok': 111, 'http 503': 4, 'ReadTimeout': 2} pace 18/min, paused 23% of the time, ready in about 0.4 h
+14:50:47 EURUSD candles 112/585 {'ok': 112, 'http 503': 6, 'ReadTimeout': 2} pace 16/min, paused 29% of the time, ready in about 0.5 h
+14:51:48 EURUSD candles 114/585 {'ok': 114, 'http 503': 7, 'ReadTimeout': 2} pace 14/min, paused 31% of the time, ready in about 0.6 h
+14:52:59 EURUSD candles 117/585 {'ok': 117, 'http 503': 8, 'ReadTimeout': 2} pace 13/min, paused 32% of the time, ready in about 0.6 h
+14:54:32 EURUSD candles 121/585 {'ok': 121, 'http 503': 8, 'ReadTimeout': 2} pace 11/min, paused 28% of the time, ready in about 0.7 h
+14:55:37 EURUSD candles 123/585 {'ok': 123, 'http 503': 9, 'ReadTimeout': 2} pace 10/min, paused 29% of the time, ready in about 0.8 h
+14:56:52 EURUSD candles 123/585 {'ok': 123, 'http 503': 10, 'ReadTimeout': 3} pace 9/min, paused 34% of the time, ready in about 0.8 h
+14:58:24 EURUSD candles 223/585 {'ok': 223, 'http 503': 12, 'ReadTimeout': 3} pace 15/min, paused 33% of the time, ready in about 0.4 h
+14:59:31 EURUSD candles 324/585 {'ok': 324, 'http 503': 13, 'ReadTimeout': 3} pace 20/min, paused 32% of the time, ready in about 0.2 h
+15:00:37 EURUSD candles 326/585 {'ok': 326, 'http 503': 13, 'ReadTimeout': 3} pace 19/min, paused 30% of the time, ready in about 0.2 h
+15:01:51 EURUSD candles 328/585 {'ok': 328, 'http 503': 13, 'ReadTimeout': 4, 'ProxyError': 1} pace 18/min, paused 31% of the time, ready in about 0.2 h
+15:03:12 EURUSD candles 328/585 {'ok': 328, 'http 503': 13, 'ReadTimeout': 6, 'ProxyError': 1} pace 17/min, paused 33% of the time, ready in about 0.3 h
+15:04:40 EURUSD candles 328/585 {'ok': 328, 'http 503': 13, 'ReadTimeout': 6, 'ProxyError': 1, 'ConnectionError': 2} pace 16/min, paused 35% of the time, ready in about 0.3 h
+15:05:40 EURUSD candles 489/585 {'ok': 489, 'http 503': 13, 'ReadTimeout': 6, 'ProxyError': 1, 'ConnectionError': 2} pace 22/min, paused 34% of the time, ready in about 0.1 h
+15:06:37 EURUSD candles 585/585 {'ok': 585, 'http 503': 14, 'ReadTimeout': 6, 'ProxyError': 1, 'ConnectionError': 2} pace 25/min, paused 33% of the time, ready in about 0.0 h

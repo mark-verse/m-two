@@ -1,0 +1,5 @@
+# old backups, caches and files that the scripts can rebuild
+*.zip
+*.pkl
+__pycache__/
+*.pyc

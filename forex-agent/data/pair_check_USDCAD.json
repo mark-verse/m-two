@@ -1,0 +1,15 @@
+{
+ "pair": "USDCAD",
+ "candles": "H1",
+ "h4_expected": 16206,
+ "h4_missing": 0,
+ "h4_missing_share": 0.0,
+ "h4_missing_list": [],
+ "h1_expected": 64824,
+ "h1_missing": 0,
+ "h1_missing_share": 0.0,
+ "h1_missing_list": [],
+ "removed_share": 0.0,
+ "removed_share_ok": true,
+ "pass": true
+}

@@ -1,0 +1,16 @@
+{
+ "file": "reports/round1_trades_B.csv",
+ "trades_in_file": 296,
+ "trades_checked": 200,
+ "left_out": 0,
+ "D_pips": -0.4666,
+ "median_pips": -0.05,
+ "worst_pips": 7.83,
+ "best_pips": -29.62,
+ "standard_error": 0.2237,
+ "charge_every_trade_pips": 0.0,
+ "hours_compared": 396,
+ "hours_wrong": 0,
+ "hours_ok": true,
+ "ok": true
+}

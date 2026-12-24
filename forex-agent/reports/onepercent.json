@@ -1,0 +1,66 @@
+{
+ "trades": 296,
+ "trading_days": 1934,
+ "trades_per_day": 0.1531,
+ "average_R": 0.074,
+ "R_per_day": 0.01133,
+ "risk_needed_for_1pct_a_day_pct": 88.3,
+ "trades_per_day_needed_at_0.5pct_risk": 27.0,
+ "by_risk": {
+  "0.5%": {
+   "lost_200_first": 0.0,
+   "doubled_first": 0.0,
+   "average_day_if_never_stopped_pct": 0.0055
+  },
+  "1.0%": {
+   "lost_200_first": 0.0001,
+   "doubled_first": 0.0,
+   "average_day_if_never_stopped_pct": 0.0107
+  },
+  "2.0%": {
+   "lost_200_first": 0.0307,
+   "doubled_first": 0.0062,
+   "average_day_if_never_stopped_pct": 0.0202
+  },
+  "5.0%": {
+   "lost_200_first": 0.3813,
+   "doubled_first": 0.6187,
+   "average_day_if_never_stopped_pct": 0.0418
+  },
+  "10.0%": {
+   "lost_200_first": 0.6357,
+   "doubled_first": 0.3643,
+   "average_day_if_never_stopped_pct": 0.0562
+  },
+  "25.0%": {
+   "lost_200_first": 0.7523,
+   "doubled_first": 0.2477,
+   "average_day_if_never_stopped_pct": -0.0484
+  },
+  "88.3%": {
+   "lost_200_first": 0.6883,
+   "doubled_first": 0.3117,
+   "average_day_if_never_stopped_pct": -4.6253
+  }
+ },
+ "best_possible_any_risk": {
+  "trades of the $1,000 account": {
+   "best_average_day_pct": 0.0563,
+   "at_risk_pct": 10.25,
+   "average_R": 0.074,
+   "trades": 296
+  },
+  "same without its 5 best trades": {
+   "best_average_day_pct": 0.0007,
+   "at_risk_pct": 1.25,
+   "average_R": 0.0071,
+   "trades": 291
+  },
+  "trades of the $100,000 account (auditor's file)": {
+   "best_average_day_pct": 0.0018,
+   "at_risk_pct": 1.25,
+   "average_R": 0.009,
+   "trades": 561
+  }
+ }
+}

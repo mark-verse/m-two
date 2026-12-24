@@ -1,0 +1,128 @@
+EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours: 1500 files to fetch, 2026-12-23 02:34:53 UTC
+02:36:04 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1/1500 {'http 503': 1, 'ConnectionError': 1, 'ok': 1} pace 1/min, paused 57% of the time, ready in about 29.4 h
+02:37:14 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 7/1500 {'http 503': 1, 'ConnectionError': 1, 'ok': 7} pace 3/min, paused 29% of the time, ready in about 8.3 h
+02:38:22 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 13/1500 {'http 503': 1, 'ConnectionError': 1, 'ok': 13} pace 4/min, paused 19% of the time, ready in about 6.6 h
+02:40:15 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 17/1500 {'http 503': 1, 'ConnectionError': 1, 'ok': 17, 'ProxyError': 1} pace 3/min, paused 26% of the time, ready in about 7.8 h
+02:41:29 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 17/1500 {'http 503': 2, 'ConnectionError': 1, 'ok': 17, 'ProxyError': 1} pace 3/min, paused 40% of the time, ready in about 9.6 h
+02:42:54 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 117/1500 {'http 503': 4, 'ConnectionError': 1, 'ok': 117, 'ProxyError': 1} pace 15/min, paused 41% of the time, ready in about 1.6 h
+02:44:16 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 118/1500 {'http 503': 4, 'ConnectionError': 1, 'ok': 118, 'ProxyError': 1, 'ReadTimeout': 1} pace 13/min, paused 43% of the time, ready in about 1.8 h
+02:45:19 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 123/1500 {'http 503': 4, 'ConnectionError': 1, 'ok': 123, 'ProxyError': 1, 'ReadTimeout': 1} pace 12/min, paused 39% of the time, ready in about 1.9 h
+02:46:32 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 123/1500 {'http 503': 5, 'ConnectionError': 1, 'ok': 123, 'ProxyError': 1, 'ReadTimeout': 1} pace 11/min, paused 45% of the time, ready in about 2.2 h
+02:48:52 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 123/1500 {'http 503': 5, 'ConnectionError': 2, 'ok': 123, 'ProxyError': 1, 'ReadTimeout': 1} pace 9/min, paused 52% of the time, ready in about 2.6 h
+02:52:40 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 123/1500 {'http 503': 5, 'ConnectionError': 3, 'ok': 123, 'ProxyError': 1, 'ReadTimeout': 1} pace 7/min, paused 61% of the time, ready in about 3.3 h
+02:57:39 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 127/1500 {'http 503': 6, 'ConnectionError': 3, 'ok': 127, 'ProxyError': 1, 'ReadTimeout': 1} pace 6/min, paused 65% of the time, ready in about 4.1 h
+03:01:55 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 127/1500 {'http 503': 7, 'ConnectionError': 3, 'ok': 127, 'ProxyError': 1, 'ReadTimeout': 1} pace 5/min, paused 70% of the time, ready in about 4.9 h
+EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours: 1373 files to fetch, 2026-12-23 03:21:41 UTC
+03:23:01 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 2/1373 {'ConnectionError': 1, 'ok': 2} pace 1/min, paused 19% of the time, ready in about 15.4 h
+03:24:11 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 2/1373 {'ConnectionError': 1, 'ok': 2, 'http 503': 2} pace 1/min, paused 56% of the time, ready in about 28.6 h
+EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours: 1371 files to fetch, 2026-12-23 03:24:58 UTC
+03:26:06 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 4/1371 {'http 503': 1, 'ok': 4} pace 4/min, paused 15% of the time, ready in about 6.4 h
+03:27:14 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 7/1371 {'http 503': 2, 'ok': 7} pace 3/min, paused 17% of the time, ready in about 7.3 h
+03:28:23 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 7/1371 {'http 503': 2, 'ok': 7, 'ReadTimeout': 1, 'ConnectionError': 1} pace 2/min, paused 30% of the time, ready in about 11.1 h
+03:29:51 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 7/1371 {'http 503': 2, 'ok': 7, 'ReadTimeout': 2, 'ConnectionError': 2} pace 1/min, paused 41% of the time, ready in about 15.8 h
+03:30:51 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 24/1371 {'http 503': 2, 'ok': 24, 'ReadTimeout': 3, 'ConnectionError': 2} pace 4/min, paused 43% of the time, ready in about 5.5 h
+03:31:54 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 107/1371 {'http 503': 3, 'ok': 107, 'ReadTimeout': 3, 'ConnectionError': 2} pace 15/min, paused 39% of the time, ready in about 1.4 h
+03:33:39 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 107/1371 {'http 503': 4, 'ok': 107, 'ReadTimeout': 4, 'ConnectionError': 2} pace 12/min, paused 37% of the time, ready in about 1.7 h
+03:34:50 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 109/1371 {'http 503': 4, 'ok': 109, 'ReadTimeout': 4, 'ConnectionError': 3} pace 11/min, paused 36% of the time, ready in about 1.9 h
+03:36:01 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 114/1371 {'http 503': 4, 'ok': 114, 'ReadTimeout': 4, 'ConnectionError': 3} pace 10/min, paused 32% of the time, ready in about 2.0 h
+03:37:02 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 118/1371 {'http 503': 4, 'ok': 118, 'ReadTimeout': 4, 'ConnectionError': 3} pace 10/min, paused 29% of the time, ready in about 2.1 h
+03:38:06 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 120/1371 {'http 503': 4, 'ok': 120, 'ReadTimeout': 4, 'ConnectionError': 3} pace 9/min, paused 27% of the time, ready in about 2.3 h
+03:39:06 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 187/1371 {'http 503': 5, 'ok': 187, 'ReadTimeout': 4, 'ConnectionError': 3} pace 13/min, paused 28% of the time, ready in about 1.5 h
+03:40:06 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 320/1371 {'http 503': 6, 'ok': 320, 'ReadTimeout': 4, 'ConnectionError': 3} pace 21/min, paused 28% of the time, ready in about 0.8 h
+03:41:28 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 321/1371 {'http 503': 7, 'ok': 321, 'ReadTimeout': 4, 'ConnectionError': 3} pace 19/min, paused 27% of the time, ready in about 0.9 h
+03:42:37 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 323/1371 {'http 503': 7, 'ok': 323, 'ReadTimeout': 4, 'ConnectionError': 3, 'ProxyError': 1} pace 18/min, paused 27% of the time, ready in about 1.0 h
+03:43:43 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 323/1371 {'http 503': 8, 'ok': 323, 'ReadTimeout': 4, 'ConnectionError': 4, 'ProxyError': 1} pace 17/min, paused 29% of the time, ready in about 1.0 h
+03:45:13 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 323/1371 {'http 503': 8, 'ok': 323, 'ReadTimeout': 6, 'ConnectionError': 4, 'ProxyError': 1} pace 16/min, paused 32% of the time, ready in about 1.1 h
+03:46:43 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 323/1371 {'http 503': 8, 'ok': 323, 'ReadTimeout': 7, 'ConnectionError': 5, 'ProxyError': 1} pace 15/min, paused 35% of the time, ready in about 1.2 h
+03:47:53 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 323/1371 {'http 503': 10, 'ok': 323, 'ReadTimeout': 7, 'ConnectionError': 5, 'ProxyError': 1} pace 14/min, paused 37% of the time, ready in about 1.2 h
+03:49:13 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 323/1371 {'http 503': 12, 'ok': 323, 'ReadTimeout': 7, 'ConnectionError': 5, 'ProxyError': 1} pace 13/min, paused 39% of the time, ready in about 1.3 h
+03:50:24 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 324/1371 {'http 503': 13, 'ok': 324, 'ReadTimeout': 7, 'ConnectionError': 5, 'ProxyError': 1} pace 13/min, paused 39% of the time, ready in about 1.4 h
+03:51:32 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 329/1371 {'http 503': 13, 'ok': 329, 'ReadTimeout': 7, 'ConnectionError': 5, 'ProxyError': 1} pace 12/min, paused 38% of the time, ready in about 1.4 h
+03:52:59 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 333/1371 {'http 503': 14, 'ok': 333, 'ReadTimeout': 7, 'ConnectionError': 5, 'ProxyError': 1} pace 12/min, paused 38% of the time, ready in about 1.5 h
+03:54:29 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 333/1371 {'http 503': 14, 'ok': 333, 'ReadTimeout': 8, 'ConnectionError': 6, 'ProxyError': 1} pace 11/min, paused 39% of the time, ready in about 1.5 h
+03:55:54 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 333/1371 {'http 503': 14, 'ok': 333, 'ReadTimeout': 8, 'ConnectionError': 8, 'ProxyError': 1} pace 11/min, paused 40% of the time, ready in about 1.6 h
+03:56:59 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 333/1371 {'http 503': 16, 'ok': 333, 'ReadTimeout': 8, 'ConnectionError': 8, 'ProxyError': 1} pace 10/min, paused 42% of the time, ready in about 1.7 h
+03:58:29 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 333/1371 {'http 503': 18, 'ok': 333, 'ReadTimeout': 8, 'ConnectionError': 8, 'ProxyError': 1} pace 10/min, paused 43% of the time, ready in about 1.7 h
+03:59:42 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 333/1371 {'http 503': 20, 'ok': 333, 'ReadTimeout': 8, 'ConnectionError': 8, 'ProxyError': 1} pace 10/min, paused 45% of the time, ready in about 1.8 h
+04:00:44 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 335/1371 {'http 503': 21, 'ok': 335, 'ReadTimeout': 8, 'ConnectionError': 8, 'ProxyError': 1} pace 9/min, paused 45% of the time, ready in about 1.8 h
+04:02:12 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 335/1371 {'http 503': 21, 'ok': 335, 'ReadTimeout': 9, 'ConnectionError': 9, 'ProxyError': 1} pace 9/min, paused 46% of the time, ready in about 1.9 h
+04:03:41 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 335/1371 {'http 503': 21, 'ok': 335, 'ReadTimeout': 9, 'ConnectionError': 11, 'ProxyError': 1} pace 9/min, paused 47% of the time, ready in about 2.0 h
+04:04:57 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 335/1371 {'http 503': 22, 'ok': 335, 'ReadTimeout': 10, 'ConnectionError': 11, 'ProxyError': 1} pace 8/min, paused 48% of the time, ready in about 2.1 h
+04:06:00 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 335/1371 {'http 503': 24, 'ok': 335, 'ReadTimeout': 10, 'ConnectionError': 11, 'ProxyError': 1} pace 8/min, paused 49% of the time, ready in about 2.1 h
+04:07:08 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 436/1371 {'http 503': 25, 'ok': 436, 'ReadTimeout': 10, 'ConnectionError': 11, 'ProxyError': 1} pace 10/min, paused 48% of the time, ready in about 1.5 h
+04:08:11 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 441/1371 {'http 503': 25, 'ok': 441, 'ReadTimeout': 10, 'ConnectionError': 11, 'ProxyError': 1} pace 10/min, paused 47% of the time, ready in about 1.5 h
+04:09:25 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 447/1371 {'http 503': 25, 'ok': 447, 'ReadTimeout': 10, 'ConnectionError': 11, 'ProxyError': 1} pace 10/min, paused 45% of the time, ready in about 1.5 h
+04:10:34 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 451/1371 {'http 503': 25, 'ok': 451, 'ReadTimeout': 10, 'ConnectionError': 11, 'ProxyError': 1} pace 10/min, paused 44% of the time, ready in about 1.6 h
+04:12:02 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 453/1371 {'http 503': 26, 'ok': 453, 'ReadTimeout': 10, 'ConnectionError': 12, 'ProxyError': 1} pace 10/min, paused 44% of the time, ready in about 1.6 h
+04:13:12 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 453/1371 {'http 503': 27, 'ok': 453, 'ReadTimeout': 11, 'ConnectionError': 12, 'ProxyError': 1} pace 9/min, paused 45% of the time, ready in about 1.6 h
+04:14:30 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 553/1371 {'http 503': 29, 'ok': 553, 'ReadTimeout': 11, 'ConnectionError': 12, 'ProxyError': 1} pace 11/min, paused 44% of the time, ready in about 1.2 h
+04:15:36 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 653/1371 {'http 503': 31, 'ok': 653, 'ReadTimeout': 11, 'ConnectionError': 12, 'ProxyError': 1} pace 13/min, paused 44% of the time, ready in about 0.9 h
+04:16:45 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 653/1371 {'http 503': 31, 'ok': 653, 'ReadTimeout': 13, 'ConnectionError': 12, 'ProxyError': 1} pace 13/min, paused 44% of the time, ready in about 0.9 h
+04:17:50 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 654/1371 {'http 503': 31, 'ok': 654, 'ReadTimeout': 14, 'ConnectionError': 12, 'ProxyError': 1} pace 12/min, paused 44% of the time, ready in about 1.0 h
+04:18:56 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 658/1371 {'http 503': 31, 'ok': 658, 'ReadTimeout': 14, 'ConnectionError': 12, 'ProxyError': 1} pace 12/min, paused 43% of the time, ready in about 1.0 h
+04:20:26 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 658/1371 {'http 503': 31, 'ok': 658, 'ReadTimeout': 15, 'ConnectionError': 12, 'ProxyError': 1} pace 12/min, paused 43% of the time, ready in about 1.0 h
+04:21:56 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 658/1371 {'http 503': 31, 'ok': 658, 'ReadTimeout': 16, 'ConnectionError': 13, 'ProxyError': 1} pace 12/min, paused 44% of the time, ready in about 1.0 h
+04:23:39 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 659/1371 {'http 503': 33, 'ok': 659, 'ReadTimeout': 16, 'ConnectionError': 13, 'ProxyError': 1} pace 11/min, paused 44% of the time, ready in about 1.1 h
+04:25:02 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 659/1371 {'http 503': 34, 'ok': 659, 'ReadTimeout': 17, 'ConnectionError': 13, 'ProxyError': 1} pace 11/min, paused 45% of the time, ready in about 1.1 h
+04:26:14 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 665/1371 {'http 503': 34, 'ok': 665, 'ReadTimeout': 17, 'ConnectionError': 13, 'ProxyError': 1} pace 11/min, paused 44% of the time, ready in about 1.1 h
+04:27:51 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 668/1371 {'http 503': 34, 'ok': 668, 'ReadTimeout': 17, 'ConnectionError': 13, 'ProxyError': 2} pace 11/min, paused 44% of the time, ready in about 1.1 h
+04:29:21 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 668/1371 {'http 503': 34, 'ok': 668, 'ReadTimeout': 19, 'ConnectionError': 13, 'ProxyError': 2} pace 10/min, paused 44% of the time, ready in about 1.1 h
+04:30:21 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 705/1371 {'http 503': 34, 'ok': 705, 'ReadTimeout': 20, 'ConnectionError': 13, 'ProxyError': 2} pace 11/min, paused 44% of the time, ready in about 1.0 h
+04:31:46 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 768/1371 {'http 503': 36, 'ok': 768, 'ReadTimeout': 20, 'ConnectionError': 13, 'ProxyError': 2} pace 11/min, paused 44% of the time, ready in about 0.9 h
+04:33:23 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 768/1371 {'http 503': 37, 'ok': 768, 'ReadTimeout': 20, 'ConnectionError': 15, 'ProxyError': 2} pace 11/min, paused 44% of the time, ready in about 0.9 h
+04:34:53 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 773/1371 {'http 503': 38, 'ok': 773, 'ReadTimeout': 20, 'ConnectionError': 15, 'ProxyError': 2} pace 11/min, paused 44% of the time, ready in about 0.9 h
+04:36:23 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 773/1371 {'http 503': 38, 'ok': 773, 'ReadTimeout': 22, 'ConnectionError': 15, 'ProxyError': 2} pace 11/min, paused 45% of the time, ready in about 0.9 h
+04:37:51 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 773/1371 {'http 503': 38, 'ok': 773, 'ReadTimeout': 22, 'ConnectionError': 17, 'ProxyError': 2} pace 11/min, paused 45% of the time, ready in about 0.9 h
+04:38:56 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 873/1371 {'http 503': 39, 'ok': 873, 'ReadTimeout': 22, 'ConnectionError': 17, 'ProxyError': 2} pace 12/min, paused 45% of the time, ready in about 0.7 h
+04:39:56 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1070/1371 {'http 503': 39, 'ok': 1070, 'ReadTimeout': 22, 'ConnectionError': 17, 'ProxyError': 2} pace 14/min, paused 44% of the time, ready in about 0.4 h
+04:41:19 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1073/1371 {'http 503': 43, 'ok': 1073, 'ReadTimeout': 22, 'ConnectionError': 17, 'ProxyError': 2} pace 14/min, paused 45% of the time, ready in about 0.4 h
+04:42:48 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1073/1371 {'http 503': 43, 'ok': 1073, 'ReadTimeout': 23, 'ConnectionError': 18, 'ProxyError': 2} pace 14/min, paused 45% of the time, ready in about 0.4 h
+04:44:00 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1077/1371 {'http 503': 43, 'ok': 1077, 'ReadTimeout': 23, 'ConnectionError': 18, 'ProxyError': 2} pace 14/min, paused 44% of the time, ready in about 0.4 h
+04:45:43 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1080/1371 {'http 503': 43, 'ok': 1080, 'ReadTimeout': 23, 'ConnectionError': 18, 'ProxyError': 3} pace 13/min, paused 44% of the time, ready in about 0.4 h
+04:47:02 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1081/1371 {'http 503': 45, 'ok': 1081, 'ReadTimeout': 23, 'ConnectionError': 18, 'ProxyError': 3} pace 13/min, paused 45% of the time, ready in about 0.4 h
+04:48:39 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1081/1371 {'http 503': 47, 'ok': 1081, 'ReadTimeout': 23, 'ConnectionError': 18, 'ProxyError': 3} pace 13/min, paused 45% of the time, ready in about 0.4 h
+04:49:40 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1084/1371 {'http 503': 48, 'ok': 1084, 'ReadTimeout': 23, 'ConnectionError': 18, 'ProxyError': 3} pace 13/min, paused 45% of the time, ready in about 0.4 h
+04:50:50 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1089/1371 {'http 503': 48, 'ok': 1089, 'ReadTimeout': 23, 'ConnectionError': 18, 'ProxyError': 3} pace 13/min, paused 44% of the time, ready in about 0.4 h
+04:52:12 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1091/1371 {'http 503': 48, 'ok': 1091, 'ReadTimeout': 23, 'ConnectionError': 18, 'ProxyError': 4} pace 13/min, paused 44% of the time, ready in about 0.4 h
+04:53:42 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1091/1371 {'http 503': 48, 'ok': 1091, 'ReadTimeout': 24, 'ConnectionError': 19, 'ProxyError': 4} pace 12/min, paused 45% of the time, ready in about 0.4 h
+04:55:12 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1091/1371 {'http 503': 48, 'ok': 1091, 'ReadTimeout': 24, 'ConnectionError': 21, 'ProxyError': 4} pace 12/min, paused 45% of the time, ready in about 0.4 h
+04:56:28 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1092/1371 {'http 503': 49, 'ok': 1092, 'ReadTimeout': 24, 'ConnectionError': 21, 'ProxyError': 4} pace 12/min, paused 45% of the time, ready in about 0.4 h
+04:57:29 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1092/1371 {'http 503': 51, 'ok': 1092, 'ReadTimeout': 24, 'ConnectionError': 21, 'ProxyError': 4} pace 12/min, paused 46% of the time, ready in about 0.4 h
+04:58:53 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1097/1371 {'http 503': 51, 'ok': 1097, 'ReadTimeout': 24, 'ConnectionError': 21, 'ProxyError': 4} pace 12/min, paused 45% of the time, ready in about 0.4 h
+05:00:00 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1101/1371 {'http 503': 51, 'ok': 1101, 'ReadTimeout': 24, 'ConnectionError': 21, 'ProxyError': 4} pace 12/min, paused 44% of the time, ready in about 0.4 h
+05:01:16 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1101/1371 {'http 503': 52, 'ok': 1101, 'ReadTimeout': 25, 'ConnectionError': 21, 'ProxyError': 4} pace 11/min, paused 45% of the time, ready in about 0.4 h
+05:02:46 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1101/1371 {'http 503': 52, 'ok': 1101, 'ReadTimeout': 27, 'ConnectionError': 21, 'ProxyError': 4} pace 11/min, paused 45% of the time, ready in about 0.4 h
+05:03:54 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1102/1371 {'http 503': 53, 'ok': 1102, 'ReadTimeout': 27, 'ConnectionError': 21, 'ProxyError': 4} pace 11/min, paused 45% of the time, ready in about 0.4 h
+05:05:04 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1102/1371 {'http 503': 55, 'ok': 1102, 'ReadTimeout': 27, 'ConnectionError': 21, 'ProxyError': 4} pace 11/min, paused 46% of the time, ready in about 0.4 h
+05:06:06 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1107/1371 {'http 503': 55, 'ok': 1107, 'ReadTimeout': 27, 'ConnectionError': 21, 'ProxyError': 4} pace 11/min, paused 45% of the time, ready in about 0.4 h
+05:07:10 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1113/1371 {'http 503': 55, 'ok': 1113, 'ReadTimeout': 27, 'ConnectionError': 21, 'ProxyError': 4} pace 11/min, paused 45% of the time, ready in about 0.4 h
+05:08:25 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1113/1371 {'http 503': 56, 'ok': 1113, 'ReadTimeout': 27, 'ConnectionError': 22, 'ProxyError': 4} pace 11/min, paused 45% of the time, ready in about 0.4 h
+05:09:56 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 1113/1371 {'http 503': 56, 'ok': 1113, 'ReadTimeout': 29, 'ConnectionError': 22, 'ProxyError': 4} pace 11/min, paused 45% of the time, ready in about 0.4 h
+EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours: 258 files to fetch, 2026-12-23 05:10:16 UTC
+05:11:16 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 15/258 {'http 503': 3, 'ok': 15} pace 15/min, paused 66% of the time, ready in about 0.3 h
+05:12:17 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 100/258 {'http 503': 5, 'ok': 100} pace 50/min, paused 52% of the time, ready in about 0.1 h
+05:13:20 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 100/258 {'http 503': 7, 'ok': 100} pace 33/min, paused 55% of the time, ready in about 0.1 h
+05:14:34 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 100/258 {'http 503': 8, 'ok': 100, 'ConnectionError': 1} pace 23/min, paused 62% of the time, ready in about 0.1 h
+05:15:45 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 106/258 {'http 503': 8, 'ok': 106, 'ConnectionError': 1} pace 19/min, paused 49% of the time, ready in about 0.1 h
+05:17:21 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 107/258 {'http 503': 9, 'ok': 107, 'ConnectionError': 1, 'ReadTimeout': 1} pace 15/min, paused 52% of the time, ready in about 0.2 h
+05:18:50 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 107/258 {'http 503': 9, 'ok': 107, 'ConnectionError': 2, 'ReadTimeout': 2} pace 12/min, paused 54% of the time, ready in about 0.2 h
+05:19:58 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 108/258 {'http 503': 9, 'ok': 108, 'ConnectionError': 3, 'ReadTimeout': 2} pace 11/min, paused 53% of the time, ready in about 0.2 h
+05:21:31 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 109/258 {'http 503': 11, 'ok': 109, 'ConnectionError': 3, 'ReadTimeout': 2} pace 10/min, paused 55% of the time, ready in about 0.3 h
+05:22:42 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 111/258 {'http 503': 11, 'ok': 111, 'ConnectionError': 4, 'ReadTimeout': 2} pace 9/min, paused 54% of the time, ready in about 0.3 h
+05:23:46 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 116/258 {'http 503': 11, 'ok': 116, 'ConnectionError': 4, 'ReadTimeout': 2} pace 9/min, paused 49% of the time, ready in about 0.3 h
+05:25:16 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 117/258 {'http 503': 12, 'ok': 117, 'ConnectionError': 4, 'ReadTimeout': 3} pace 8/min, paused 51% of the time, ready in about 0.3 h
+05:26:44 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 117/258 {'http 503': 12, 'ok': 117, 'ConnectionError': 5, 'ReadTimeout': 4} pace 7/min, paused 53% of the time, ready in about 0.3 h
+05:27:45 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 117/258 {'http 503': 14, 'ok': 117, 'ConnectionError': 5, 'ReadTimeout': 4} pace 7/min, paused 55% of the time, ready in about 0.4 h
+05:28:45 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 212/258 {'http 503': 15, 'ok': 212, 'ConnectionError': 5, 'ReadTimeout': 4} pace 11/min, paused 55% of the time, ready in about 0.1 h
+05:29:56 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 217/258 {'http 503': 18, 'ok': 217, 'ConnectionError': 5, 'ReadTimeout': 4} pace 11/min, paused 55% of the time, ready in about 0.1 h
+05:31:14 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 217/258 {'http 503': 18, 'ok': 217, 'ConnectionError': 6, 'ReadTimeout': 5} pace 10/min, paused 56% of the time, ready in about 0.1 h
+05:32:45 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 217/258 {'http 503': 18, 'ok': 217, 'ConnectionError': 6, 'ReadTimeout': 7} pace 10/min, paused 56% of the time, ready in about 0.1 h
+05:34:15 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 217/258 {'http 503': 18, 'ok': 217, 'ConnectionError': 7, 'ReadTimeout': 8} pace 9/min, paused 57% of the time, ready in about 0.1 h
+05:35:49 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 219/258 {'http 503': 19, 'ok': 219, 'ConnectionError': 7, 'ReadTimeout': 8} pace 9/min, paused 55% of the time, ready in about 0.1 h
+05:36:49 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 220/258 {'http 503': 20, 'ok': 220, 'ConnectionError': 7, 'ReadTimeout': 8} pace 8/min, paused 55% of the time, ready in about 0.1 h
+05:37:55 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 223/258 {'http 503': 20, 'ok': 223, 'ConnectionError': 7, 'ReadTimeout': 8} pace 8/min, paused 53% of the time, ready in about 0.1 h
+05:38:58 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 228/258 {'http 503': 20, 'ok': 228, 'ConnectionError': 7, 'ReadTimeout': 8} pace 8/min, paused 51% of the time, ready in about 0.1 h
+05:40:09 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 232/258 {'http 503': 20, 'ok': 232, 'ConnectionError': 7, 'ReadTimeout': 8} pace 8/min, paused 49% of the time, ready in about 0.1 h
+05:41:27 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 236/258 {'http 503': 21, 'ok': 236, 'ConnectionError': 7, 'ReadTimeout': 8} pace 8/min, paused 49% of the time, ready in about 0.0 h
+05:42:57 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 236/258 {'http 503': 21, 'ok': 236, 'ConnectionError': 9, 'ReadTimeout': 8} pace 7/min, paused 49% of the time, ready in about 0.1 h
+05:43:12 EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,NZDUSD hours 258/258 {'http 503': 21, 'ok': 258, 'ConnectionError': 9, 'ReadTimeout': 8} pace 8/min, paused 49% of the time, ready in about 0.0 h

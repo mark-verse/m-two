@@ -1,0 +1,16 @@
+{
+ "file": "/home/user/m-two/forex-agent/reports/exam_trades_uncorrected.csv",
+ "trades_in_file": 204,
+ "trades_checked": 204,
+ "left_out": 0,
+ "D_pips": 0.1316,
+ "median_pips": 0.1569,
+ "worst_pips": 24.02,
+ "best_pips": -47.11,
+ "standard_error": 0.3098,
+ "charge_every_trade_pips": 0.1316,
+ "hours_compared": 407,
+ "hours_wrong": 0,
+ "hours_ok": true,
+ "ok": true
+}

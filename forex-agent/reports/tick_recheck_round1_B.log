@@ -1,0 +1,53 @@
+ticks for the re-check: 396 files to fetch, 2026-12-23 07:49:28 UTC
+07:50:52 ticks for the re-check 0/396 {'ConnectionError': 2, 'ReadTimeout': 1} pace 0/min, paused 47% of the time, ready in about 9.3 h
+07:52:32 ticks for the re-check 2/396 {'ConnectionError': 2, 'ReadTimeout': 2, 'ok': 2, 'ProxyError': 1} pace 1/min, paused 49% of the time, ready in about 10.1 h
+07:53:58 ticks for the re-check 2/396 {'ConnectionError': 2, 'ReadTimeout': 3, 'ok': 2, 'ProxyError': 1, 'http 503': 1} pace 0/min, paused 56% of the time, ready in about 14.8 h
+07:55:07 ticks for the re-check 3/396 {'ConnectionError': 2, 'ReadTimeout': 3, 'ok': 3, 'ProxyError': 1, 'http 503': 2} pace 1/min, paused 53% of the time, ready in about 12.4 h
+07:56:31 ticks for the re-check 4/396 {'ConnectionError': 2, 'ReadTimeout': 3, 'ok': 4, 'ProxyError': 1, 'http 503': 3} pace 1/min, paused 50% of the time, ready in about 11.5 h
+07:57:37 ticks for the re-check 6/396 {'ConnectionError': 2, 'ReadTimeout': 3, 'ok': 6, 'ProxyError': 1, 'http 503': 3} pace 1/min, paused 43% of the time, ready in about 8.8 h
+07:58:39 ticks for the re-check 12/396 {'ConnectionError': 2, 'ReadTimeout': 3, 'ok': 12, 'ProxyError': 1, 'http 503': 3} pace 1/min, paused 38% of the time, ready in about 4.9 h
+08:00:03 ticks for the re-check 16/396 {'ConnectionError': 2, 'ReadTimeout': 3, 'ok': 16, 'ProxyError': 1, 'http 503': 4} pace 2/min, paused 38% of the time, ready in about 4.2 h
+08:01:30 ticks for the re-check 16/396 {'ConnectionError': 4, 'ReadTimeout': 3, 'ok': 16, 'ProxyError': 1, 'http 503': 4} pace 1/min, paused 42% of the time, ready in about 4.8 h
+08:02:59 ticks for the re-check 16/396 {'ConnectionError': 4, 'ReadTimeout': 4, 'ok': 16, 'ProxyError': 1, 'http 503': 5} pace 1/min, paused 44% of the time, ready in about 5.3 h
+08:04:00 ticks for the re-check 16/396 {'ConnectionError': 4, 'ReadTimeout': 4, 'ok': 16, 'ProxyError': 1, 'http 503': 7} pace 1/min, paused 48% of the time, ready in about 5.8 h
+08:05:29 ticks for the re-check 17/396 {'ConnectionError': 4, 'ReadTimeout': 4, 'ok': 17, 'ProxyError': 1, 'http 503': 9} pace 1/min, paused 50% of the time, ready in about 6.0 h
+08:06:58 ticks for the re-check 17/396 {'ConnectionError': 6, 'ReadTimeout': 4, 'ok': 17, 'ProxyError': 1, 'http 503': 9} pace 1/min, paused 51% of the time, ready in about 6.5 h
+08:08:29 ticks for the re-check 17/396 {'ConnectionError': 6, 'ReadTimeout': 6, 'ok': 17, 'ProxyError': 1, 'http 503': 9} pace 1/min, paused 53% of the time, ready in about 7.1 h
+08:09:59 ticks for the re-check 17/396 {'ConnectionError': 7, 'ReadTimeout': 7, 'ok': 17, 'ProxyError': 1, 'http 503': 9} pace 1/min, paused 54% of the time, ready in about 7.6 h
+08:11:14 ticks for the re-check 17/396 {'ConnectionError': 8, 'ReadTimeout': 7, 'ok': 17, 'ProxyError': 1, 'http 503': 10} pace 1/min, paused 55% of the time, ready in about 8.1 h
+08:12:17 ticks for the re-check 19/396 {'ConnectionError': 8, 'ReadTimeout': 7, 'ok': 19, 'ProxyError': 1, 'http 503': 10} pace 1/min, paused 53% of the time, ready in about 7.5 h
+08:13:29 ticks for the re-check 19/396 {'ConnectionError': 8, 'ReadTimeout': 7, 'ok': 19, 'ProxyError': 1, 'http 503': 12} pace 1/min, paused 54% of the time, ready in about 7.9 h
+08:14:37 ticks for the re-check 23/396 {'ConnectionError': 8, 'ReadTimeout': 7, 'ok': 23, 'ProxyError': 1, 'http 503': 12} pace 1/min, paused 52% of the time, ready in about 6.8 h
+08:15:43 ticks for the re-check 27/396 {'ConnectionError': 8, 'ReadTimeout': 7, 'ok': 27, 'ProxyError': 1, 'http 503': 12} pace 1/min, paused 50% of the time, ready in about 6.0 h
+08:17:02 ticks for the re-check 30/396 {'ConnectionError': 8, 'ReadTimeout': 7, 'ok': 30, 'ProxyError': 1, 'http 503': 13} pace 1/min, paused 49% of the time, ready in about 5.6 h
+08:18:32 ticks for the re-check 30/396 {'ConnectionError': 8, 'ReadTimeout': 9, 'ok': 30, 'ProxyError': 1, 'http 503': 13} pace 1/min, paused 50% of the time, ready in about 5.9 h
+08:19:44 ticks for the re-check 31/396 {'ConnectionError': 9, 'ReadTimeout': 9, 'ok': 31, 'ProxyError': 1, 'http 503': 13} pace 1/min, paused 50% of the time, ready in about 5.9 h
+08:22:01 ticks for the re-check 31/396 {'ConnectionError': 9, 'ReadTimeout': 10, 'ok': 31, 'ProxyError': 1, 'http 503': 14} pace 1/min, paused 49% of the time, ready in about 6.4 h
+08:23:08 ticks for the re-check 36/396 {'ConnectionError': 9, 'ReadTimeout': 10, 'ok': 36, 'ProxyError': 1, 'http 503': 14} pace 1/min, paused 48% of the time, ready in about 5.6 h
+08:24:23 ticks for the re-check 41/396 {'ConnectionError': 9, 'ReadTimeout': 10, 'ok': 41, 'ProxyError': 1, 'http 503': 14} pace 1/min, paused 46% of the time, ready in about 5.0 h
+08:25:58 ticks for the re-check 41/396 {'ConnectionError': 10, 'ReadTimeout': 10, 'ok': 41, 'ProxyError': 2, 'http 503': 14} pace 1/min, paused 47% of the time, ready in about 5.3 h
+08:27:28 ticks for the re-check 41/396 {'ConnectionError': 11, 'ReadTimeout': 11, 'ok': 41, 'ProxyError': 2, 'http 503': 14} pace 1/min, paused 47% of the time, ready in about 5.5 h
+08:28:28 ticks for the re-check 207/396 {'ConnectionError': 11, 'ReadTimeout': 11, 'ok': 207, 'ProxyError': 2, 'http 503': 14} pace 5/min, paused 46% of the time, ready in about 0.6 h
+08:29:30 ticks for the re-check 242/396 {'ConnectionError': 11, 'ReadTimeout': 11, 'ok': 242, 'ProxyError': 2, 'http 503': 14} pace 6/min, paused 45% of the time, ready in about 0.4 h
+08:30:45 ticks for the re-check 247/396 {'ConnectionError': 11, 'ReadTimeout': 11, 'ok': 247, 'ProxyError': 2, 'http 503': 14} pace 6/min, paused 44% of the time, ready in about 0.4 h
+08:31:47 ticks for the re-check 249/396 {'ConnectionError': 11, 'ReadTimeout': 12, 'ok': 249, 'ProxyError': 2, 'http 503': 15} pace 6/min, paused 43% of the time, ready in about 0.4 h
+08:32:56 ticks for the re-check 249/396 {'ConnectionError': 12, 'ReadTimeout': 13, 'ok': 249, 'ProxyError': 2, 'http 503': 15} pace 6/min, paused 44% of the time, ready in about 0.4 h
+08:34:24 ticks for the re-check 249/396 {'ConnectionError': 13, 'ReadTimeout': 14, 'ok': 249, 'ProxyError': 2, 'http 503': 15} pace 6/min, paused 45% of the time, ready in about 0.4 h
+08:35:24 ticks for the re-check 266/396 {'ConnectionError': 13, 'ReadTimeout': 15, 'ok': 266, 'ProxyError': 2, 'http 503': 15} pace 6/min, paused 45% of the time, ready in about 0.4 h
+08:36:09 ticks for the re-check 396/396 {'ConnectionError': 13, 'ReadTimeout': 15, 'ok': 396, 'ProxyError': 2, 'http 503': 15} pace 8/min, paused 44% of the time, ready in about 0.0 h
+{
+ "file": "reports/round1_trades_B.csv",
+ "trades_in_file": 296,
+ "trades_checked": 200,
+ "left_out": 0,
+ "D_pips": -0.4666,
+ "median_pips": -0.05,
+ "worst_pips": 7.83,
+ "best_pips": -29.62,
+ "standard_error": 0.2237,
+ "charge_every_trade_pips": 0.0,
+ "hours_compared": 396,
+ "hours_wrong": 0,
+ "hours_ok": true,
+ "ok": true
+}

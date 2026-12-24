@@ -1,0 +1,23 @@
+{
+ "hours_compared": 15794,
+ "match_share": 0.75237,
+ "pass": false,
+ "rows": [
+  {
+   "pair": "AUDUSD",
+   "side": "BID",
+   "hours": 7897,
+   "match": 5961,
+   "worst_pips": 48.2,
+   "hours_only_in_minutes": 0
+  },
+  {
+   "pair": "AUDUSD",
+   "side": "ASK",
+   "hours": 7897,
+   "match": 5922,
+   "worst_pips": 48.2,
+   "hours_only_in_minutes": 0
+  }
+ ]
+}

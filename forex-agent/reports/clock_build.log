@@ -1,0 +1,4 @@
+one-minute files still missing: 0
+empty weekday files: [] asked again: 0 times
+EURUSD {'raw_bid_rows': 4802400, 'raw_ask_rows': 4800960, 'padded_minutes_dropped': 823124, 'impossible_bars_dropped': 0, 'crossed_quotes_dropped': 0, 'locked_hours_cut': 67860, 'one_side_missing': 76320, 'm1_bars': 3884048} ['2012-01-01 22:00:00', '2022-05-31 20:59:00']
+{'pair': 'EURUSD', 'candles': 'M1', 'h4_expected': 16206, 'h4_missing': 0, 'h4_missing_share': 0.0, 'h1_expected': 64824, 'h1_missing': 0, 'h1_missing_share': 0.0, 'removed_share': 0.0, 'removed_share_ok': True, 'pass': True}

@@ -1,0 +1,6 @@
+one-minute files still missing: 0
+empty weekday files: [] asked again: 0 times
+data 2012-01-02 to 2022-05-31, 4 settings, code 57fe52506d1e
+C fails {'trades': 3848, 'bets': 3848, 'net_usd': 50.57, 'profit_factor': 1.0128, 'max_drawdown_usd': 247.61, 'max_drawdown_pct': 19.23, 'hit_820': False, 'score': 0.2042, 'too_big_share': 0.0, 'result': 'ok'} stress -176.55 clocks 179 ['4 stress profit above 0, 820 not hit', '5 beats 198 of 200 wrong clocks']
+ranking [] pairs []
+exit 0

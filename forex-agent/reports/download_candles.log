@@ -1,0 +1,4 @@
+ALL candles: 38431 files to fetch, 2026-12-23 02:28:24 UTC
+02:29:41 ALL candles 4/38431 {'ok': 4} pace 3/min, paused 0% of the time, ready in about 204.4 h
+02:30:51 ALL candles 5/38431 {'ok': 5, 'http 503': 1, 'ConnectionError': 1} pace 2/min, paused 28% of the time, ready in about 312.4 h
+02:33:18 ALL candles 5/38431 {'ok': 5, 'http 503': 1, 'ConnectionError': 2, 'ReadTimeout': 1} pace 1/min, paused 54% of the time, ready in about 626.5 h

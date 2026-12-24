@@ -1,0 +1,8 @@
+rule  signals_backtest  signals_agent  same  stop_distance_max_difference_pips  exits_checked  exits_same  trailing_stop_max_difference_pips
+   T              1100           1084  1084                                0.0            561         561                                0.0
+   R               820            790   790                                0.0            342         342                                0.0
+   F               136            136   136                                0.0            136         136                                0.0
+   B               340            340   340                                0.0            340         340                                0.0
+R waiting rule: 790 of 790 decisions the same
+T: 16 signals only in one of the two, 16 of them in the first days of the data, where the agent still waits for enough history; unexplained: 0
+R: 30 signals only in one of the two, 30 of them in the first days of the data, where the agent still waits for enough history; unexplained: 0
